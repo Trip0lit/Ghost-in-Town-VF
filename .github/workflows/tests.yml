@@ -1,0 +1,44 @@
+name: Tests
+
+# Exécute la suite de tests (dont le contrôle anti-fuite de données personnelles)
+# sur Linux, Windows et macOS à chaque push et pull request.
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: ${{ matrix.os }}, Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            python: '3.11'
+          - os: ubuntu-latest
+            python: '3.13'
+          - os: windows-latest
+            python: '3.13'
+          - os: macos-latest
+            python: '3.13'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Suite de tests complète (avec contrôle anti-fuite)
+        run: python -m unittest discover -s tests -v
+      - name: Vérification CLI & serveur MCP
+        run: |
+          python -m ghost_in_town --help
+          python -m ghost_in_town brokers --help

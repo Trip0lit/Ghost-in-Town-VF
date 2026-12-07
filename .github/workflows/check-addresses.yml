@@ -1,0 +1,129 @@
+name: Vérification DNS MX des adresses brokers
+
+# Vérifie chaque semaine via deux résolveurs DNS publics (Cloudflare + Google DoH)
+# que les domaines des data brokers peuvent toujours recevoir des emails.
+# Aucun broker n'est contacté directement et aucun email n'est envoyé.
+# Un domaine n'est signalé mort que si les deux résolveurs sont d'accord,
+# avec un garde-fou (< 5 % de domaines morts simultanés) contre une panne réseau.
+
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check-mx:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Contrôle DNS MX (Cloudflare + Google DoH)
+        run: |
+          python - <<'EOF' > dead_report.md
+          import concurrent.futures, json, pathlib, sys, urllib.parse, urllib.request
+
+          RESOLVERS = (
+              'https://cloudflare-dns.com/dns-query',
+              'https://dns.google/resolve',
+          )
+
+          def ask(resolver: str, name: str, kind: str) -> dict:
+              url = resolver + '?' + urllib.parse.urlencode({'name': name, 'type': kind})
+              req = urllib.request.Request(
+                  url,
+                  headers={'accept': 'application/dns-json', 'user-agent': 'ghost-in-town-mx-check'},
+              )
+              with urllib.request.urlopen(req, timeout=15) as resp:
+                  return json.load(resp)
+
+          def verdict(resolver: str, domain: str) -> str:
+              try:
+                  mx = ask(resolver, domain, 'MX')
+                  status = mx.get('Status')
+                  if status == 3:
+                      return 'none'
+                  if status == 2:
+                      return 'silent'
+                  if status != 0:
+                      return 'unknown'
+                  servers = [str(a.get('data', '')).split()[-1] for a in mx.get('Answer', []) if a.get('type') == 15]
+                  if servers:
+                      return 'mail' if any(s != '.' for s in servers) else 'none'
+                  a = ask(resolver, domain, 'A')
+                  if a.get('Status') == 0:
+                      return 'mail' if any(ans.get('type') == 1 for ans in a.get('Answer', [])) else 'none'
+                  return 'unknown'
+              except Exception:
+                  return 'unknown'
+
+          def state(domain: str) -> str:
+              seen = [verdict(r, domain) for r in RESOLVERS]
+              if 'mail' in seen:
+                  return 'mail'
+              if all(v in ('none', 'silent') for v in seen):
+                  return 'dead'
+              return 'unknown'
+
+          data_dir = pathlib.Path('ghost_in_town/data')
+          by_domain: dict[str, list[tuple[str, str, str]]] = {}
+          for fname in ('brokers.json', 'curated_brokers.json', 'eu_brokers.json'):
+              p = data_dir / fname
+              if not p.exists():
+                  continue
+              for entry in json.loads(p.read_text(encoding='utf-8')):
+                  em = (entry.get('email') or '').strip().lower()
+                  if '@' not in em:
+                      continue
+                  dom = em.rsplit('@', 1)[-1]
+                  by_domain.setdefault(dom, []).append((fname, entry.get('name', ''), em))
+
+          domains = sorted(by_domain)
+          with concurrent.futures.ThreadPoolExecutor(8) as pool:
+              results = dict(zip(domains, pool.map(state, domains)))
+
+          dead_domains = [d for d, st in results.items() if st == 'dead']
+          mail_ok = sum(1 for st in results.values() if st == 'mail')
+          unknown = sum(1 for st in results.values() if st == 'unknown')
+
+          print(f'## Contrôle DNS MX des catalogues Ghost-in-town\n')
+          print(f'- Domaines vérifiés : **{len(domains)}**')
+          print(f'- Serveur mail actif : **{mail_ok}**')
+          print(f'- Sans serveur mail (morts) : **{len(dead_domains)}**')
+          print(f'- Indéterminés : **{unknown}**\n')
+
+          if len(dead_domains) > max(10, len(domains) // 20):
+              print('> ⚠️ Trop de domaines semblent morts simultanément (panne DNS probable) : aucun signalement créé.')
+              sys.exit(0)
+
+          if dead_domains:
+              print('### Domaines sans serveur mail détectés\n')
+              for dom in dead_domains:
+                  for fname, name, em in by_domain[dom]:
+                      print(f'- `{fname}` — **{name}** (`{em}`)')
+          else:
+              print('Tous les domaines vérifiés répondent correctement.')
+          EOF
+          cat dead_report.md >> "$GITHUB_STEP_SUMMARY"
+          cat dead_report.md
+      - name: Ouvrir une issue si des domaines morts sont détectés
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! grep -q '^### Domaines sans serveur mail détectés' dead_report.md; then
+            echo "Aucun domaine mort détecté."
+            exit 0
+          fi
+          TITLE="Domaines brokers sans serveur mail (contrôle DNS MX)"
+          OPEN=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$TITLE\" in:title" --json number --jq 'length')
+          if [ "$OPEN" != "0" ]; then
+            echo "Une issue est déjà ouverte."
+            exit 0
+          fi
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body-file dead_report.md

@@ -1,0 +1,74 @@
+[
+ {
+  "slug": "4wmarketplace",
+  "name": "4w Marketplace S.r.l.",
+  "medium": "letter",
+  "url": "https://www.4wmarketplace.com/privacy/",
+  "address": "Via B. Quaranta, 40\n20139 Milano\nItaly",
+  "categories": "ads",
+  "language": "en"
+ },
+ {
+  "slug": "adform",
+  "name": "Adform A/S",
+  "medium": "webform",
+  "url": "https://site.adform.com/privacy-center/platform-privacy/rights-to-insights/",
+  "address": "Silkegade 3B\n1113 Copenhagen\nDenmark",
+  "categories": "ads",
+  "language": "en"
+ },
+ {
+  "slug": "amobee",
+  "name": "Amobee, Inc.",
+  "medium": "webform",
+  "url": "https://www.amobee.com/gdpr/",
+  "address": "1st Floor, Hogarth House\n135 High Holborn\nLondon\nWC1V 6PX\nUnited Kingdom",
+  "categories": "ads",
+  "language": "en"
+ },
+ {
+  "slug": "appnexus",
+  "name": "AppNexus Inc.",
+  "medium": "letter",
+  "url": "https://www.appnexus.com/platform-privacy-policy",
+  "address": "28 West 23rd Street\nFloor 4\nNew York\nNY 10010\nUnited States of America",
+  "categories": "ads",
+  "language": "en"
+ },
+ {
+  "slug": "audigent",
+  "name": "Predictive Pop Inc.",
+  "medium": "webform",
+  "url": "https://privacy-center.audigent.com/",
+  "address": "200 Varick St.\nSuite 514\nNew York, NY 10014\nUnited States of America",
+  "categories": "ads",
+  "language": "en"
+ },
+ {
+  "slug": "cuebiq",
+  "name": "Cuebiq Inc.",
+  "medium": "webform",
+  "url": "https://www.cuebiq.com/privacy-request/",
+  "address": "1460 Broadway\nNew York, NY 10036\nUnited States of America",
+  "categories": "ads",
+  "language": "en"
+ },
+ {
+  "slug": "quantcast",
+  "name": "Quantcast International Ltd.",
+  "medium": "webform",
+  "url": "https://www.quantcast.com/privacy/data-subject-rights/",
+  "address": "Beaux Lane House\nLower Mercer Street\n1st Floor\nDublin 2\nIreland",
+  "categories": "ads",
+  "language": "en"
+ },
+ {
+  "slug": "tapjoy",
+  "name": "Tapjoy Ltd.",
+  "medium": "webform",
+  "url": "https://www.tapjoy.com/dataprivacyrequests/",
+  "address": "International Buildings\n5th floor\n71 Kingsway\nLondon\nWC2B 6ST\nUnited Kingdom",
+  "categories": "ads",
+  "language": "en"
+ }
+]

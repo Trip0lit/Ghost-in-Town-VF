@@ -1,0 +1,226 @@
+[
+ {
+  "slug": "sirdata",
+  "name": "Sirdata",
+  "email": "dpo@sirdata.fr",
+  "web": "https://www.sirdata.com/privacy/",
+  "categories": "ads",
+  "language": "fr"
+ },
+ {
+  "slug": "mediapost-fr",
+  "name": "Mediapost (groupe La Poste)",
+  "email": "exercicedesdroits@mediaposte.fr",
+  "web": "https://www.mediaposte.fr/donnees-personnelles/",
+  "categories": "addresses",
+  "language": "fr"
+ },
+ {
+  "slug": "infobel",
+  "name": "Infobel S.A.",
+  "email": "dpo@infobel.com",
+  "web": "https://infobelpro.com/en/privacy-policy",
+  "categories": "addresses",
+  "language": "fr"
+ },
+ {
+  "slug": "solocal",
+  "name": "Solocal (PagesJaunes)",
+  "email": "dpo@solocal.com",
+  "web": "https://www.solocal.com/protection-de-la-vie-privee",
+  "categories": "addresses",
+  "language": "fr"
+ },
+ {
+  "slug": "solocal-marketing-services",
+  "name": "Solocal Marketing Services (Marketing Connect)",
+  "email": "dpo.soms@solocal.com",
+  "web": "https://www.marketingconnect.fr/protection-de-la-vie-privee/",
+  "categories": "addresses",
+  "language": "fr"
+ },
+ {
+  "slug": "ogury",
+  "name": "Ogury",
+  "email": "dpo@ogury.co",
+  "web": "https://www.ogury.com/privacy",
+  "categories": "ads",
+  "language": "en"
+ },
+ {
+  "slug": "acxiom-fr",
+  "name": "Acxiom",
+  "email": "AskPrivacy@acxiom.com",
+  "web": "https://www.acxiom.com/privacy/fr/contact/",
+  "categories": "addresses,ads",
+  "language": "en"
+ },
+ {
+  "slug": "ellisphere",
+  "name": "Ellisphere",
+  "email": "dpo@ellisphere.com",
+  "web": "https://www.ellisphere.com/politique-de-confidentialite/",
+  "categories": "credit agency",
+  "language": "fr"
+ },
+ {
+  "slug": "experian-fr",
+  "name": "Experian",
+  "email": "dataprivacy@experian.com",
+  "web": "https://www.experian.fr/",
+  "categories": "credit agency,addresses",
+  "language": "en"
+ },
+ {
+  "slug": "kompass-fr",
+  "name": "Kompass France",
+  "email": "dpo@kompass.com",
+  "web": "https://fr.kompass.com/privacy-policy/",
+  "categories": "addresses",
+  "language": "fr"
+ },
+ {
+  "slug": "altares",
+  "name": "Altares (Dun & Bradstreet France)",
+  "email": "dpo@altares.com",
+  "web": "https://www.altares.com/fr/politique-de-confidentialite/",
+  "categories": "credit agency,addresses",
+  "language": "fr"
+ },
+ {
+  "slug": "bilendi",
+  "name": "Bilendi",
+  "email": "dpo@bilendi.com",
+  "web": "https://www.bilendi.fr/static/politique-confidentialite",
+  "categories": "addresses,ads",
+  "language": "fr"
+ },
+ {
+  "slug": "toluna",
+  "name": "Toluna",
+  "email": "privacy@toluna.com",
+  "web": "https://www.tolunacorporate.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en"
+ },
+ {
+  "slug": "kantar",
+  "name": "Kantar",
+  "email": "privacy@kantar.com",
+  "web": "https://www.kantar.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en"
+ },
+ {
+  "slug": "lexisnexis-fr",
+  "name": "LexisNexis",
+  "email": "privacy.information@lexisnexis.com",
+  "web": "https://www.lexisnexis.com/global/privacy/privacy-policy.page",
+  "categories": "credit agency,addresses",
+  "language": "en"
+ },
+ {
+  "slug": "cognism",
+  "name": "Cognism",
+  "email": "privacy@cognism.com",
+  "web": "https://www.cognism.com/privacy-policy",
+  "categories": "addresses",
+  "language": "en"
+ },
+ {
+  "slug": "dropcontact",
+  "name": "Dropcontact",
+  "email": "privacy@dropcontact.io",
+  "web": "https://www.dropcontact.com/privacy-policy",
+  "categories": "addresses",
+  "language": "fr"
+ },
+ {
+  "slug": "hunter-io",
+  "name": "Hunter.io",
+  "email": "privacy@hunter.io",
+  "web": "https://hunter.io/privacy-policy",
+  "categories": "addresses",
+  "language": "en"
+ },
+ {
+  "slug": "peopledatalabs",
+  "name": "People Data Labs",
+  "email": "privacy@peopledatalabs.com",
+  "web": "https://www.peopledatalabs.com/privacy-policy",
+  "categories": "addresses",
+  "language": "en"
+ },
+ {
+  "slug": "fullcontact",
+  "name": "FullContact",
+  "email": "privacy@fullcontact.com",
+  "web": "https://www.fullcontact.com/privacy/",
+  "categories": "addresses,ads",
+  "language": "en"
+ },
+ {
+  "slug": "snov-io",
+  "name": "Snov.io",
+  "email": "privacy@snov.io",
+  "web": "https://snov.io/privacy-policy",
+  "categories": "addresses",
+  "language": "en"
+ },
+ {
+  "slug": "leadiq",
+  "name": "LeadIQ",
+  "email": "privacy@leadiq.com",
+  "web": "https://leadiq.com/privacy-policy",
+  "categories": "addresses",
+  "language": "en"
+ },
+ {
+  "slug": "clearbit",
+  "name": "Clearbit (HubSpot)",
+  "email": "privacy@clearbit.com",
+  "web": "https://clearbit.com/privacy",
+  "categories": "addresses",
+  "language": "en"
+ },
+ {
+  "slug": "rtbhouse",
+  "name": "RTB House",
+  "email": "dpo@rtbhouse.com",
+  "web": "https://www.rtbhouse.com/privacy-center/",
+  "categories": "ads",
+  "language": "en"
+ },
+ {
+  "slug": "avanci",
+  "name": "AVANCI",
+  "email": "dpo@avanci.fr",
+  "web": "https://www.avanci.fr",
+  "categories": "addresses,ads",
+  "language": "fr"
+ },
+ {
+  "slug": "idaia-easyfichiers",
+  "name": "IDAIA (EasyFichiers, Cartegie)",
+  "email": "dpo@idaia.group",
+  "web": "https://www.easyfichiers.com",
+  "categories": "addresses",
+  "language": "fr"
+ },
+ {
+  "slug": "itl-fr",
+  "name": "ITL",
+  "email": "rgpd@itl.fr",
+  "web": "https://www.itl.fr",
+  "categories": "addresses",
+  "language": "fr"
+ },
+ {
+  "slug": "zecible-notebleue",
+  "name": "Zecible (Note Bleue SAS)",
+  "email": "confidentialite@notebleue.com",
+  "web": "https://www.zecible.fr",
+  "categories": "addresses,ads",
+  "language": "fr"
+ }
+]

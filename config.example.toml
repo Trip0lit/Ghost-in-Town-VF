@@ -1,0 +1,47 @@
+# Plus simple : remplissez ces réglages depuis l'interface (python -m ghost_in_town ui, onglet Paramètres).
+# Sinon : copiez ce fichier en config.toml (python -m ghost_in_town init) puis remplissez-le.
+# config.toml contient vos données personnelles et votre mot de passe : il est
+# exclu de git par .gitignore, ne le partagez pas.
+
+[identity]
+# Ces informations sont envoyées aux brokers pour qu'ils vous retrouvent dans
+# leurs fichiers. N'indiquez que ce qu'ils sont susceptibles d'avoir déjà.
+full_name = "Prénom Nom"
+email = "vous@gmail.com"
+address = ""                 # ex. "12 rue Exemple, 75011 Paris"
+phone = ""                   # ex. "+33 6 12 34 56 78"
+birth_date = ""              # facultatif, laissez vide si possible
+other_emails = []            # anciennes adresses email
+former_addresses = []        # anciennes adresses postales
+
+[mail]
+# Gmail : activez la validation en deux étapes, puis créez un « mot de passe
+# d'application » sur https://myaccount.google.com/apppasswords
+username = "vous@gmail.com"
+password = ""                # ou laissez vide et définissez GHOST_MAIL_PASSWORD
+smtp_host = "smtp.gmail.com"
+smtp_port = 465
+imap_host = "imap.gmail.com"
+imap_port = 993
+# Dossiers où chercher les réponses (Gmail : ajoutez "[Gmail]/Spam" si besoin)
+folders = ["INBOX"]
+# Range les réponses des entreprises hors de la boîte de réception, dans ce libellé (Gmail) ou dossier
+file_replies = true
+label = "Ghost-in-town"
+
+[schedule]
+daily_limit = 10             # emails max par jour (évite d'être classé comme spammeur)
+reminder_after_days = 35     # relance si pas de réponse (délai légal : 1 mois)
+escalate_after_days = 15     # après la relance, marque « sans réponse » (plainte CNIL possible)
+renew_after_days = 90        # nouvelle demande périodique (les brokers récupèrent des données)
+
+[brokers]
+exclude = []                 # slugs à ne pas contacter, ex. ["criteo"]
+custom_csv = "mes_brokers.csv"   # vos ajouts : colonnes slug,name,email,web,language
+include_eu = false           # pack courtiers européens vérifiés (DE, ES, IT, AT, Nordics)
+include_cppa = false         # pack registre officiel Californie (CPPA, +540 courtiers US)
+include_platforms = false    # pack grandes plateformes (mode « garder mon compte » par défaut)
+
+[report]
+email_summary = true         # alerte par email quand il y a du nouveau (réponses, rebonds…)
+monthly = true               # bilan mensuel envoyé par email au début de chaque mois

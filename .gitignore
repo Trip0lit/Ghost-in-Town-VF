@@ -1,0 +1,16 @@
+config.toml
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+outbox/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+ghost.log
+ghost.lock
+config.tmp
+mes_brokers.csv
+mes_preferences_boite.json
+datarequests_cache.json

@@ -1,0 +1,47 @@
+[
+ {
+  "slug": "bloctel",
+  "name": "Bloctel (anti-démarchage téléphonique France)",
+  "medium": "webform",
+  "url": "https://www.bloctel.gouv.fr/",
+  "address": "",
+  "categories": "addresses",
+  "language": "fr"
+ },
+ {
+  "slug": "liste-robinson",
+  "name": "Liste Robinson UFMD (anti-courrier publicitaire France)",
+  "medium": "webform",
+  "url": "https://www.ufmd.org/liste-robinson/",
+  "address": "",
+  "categories": "addresses",
+  "language": "fr"
+ },
+ {
+  "slug": "pagesjaunes-liste-rouge",
+  "name": "PagesJaunes / PagesBlanches (déréférencement annuaire)",
+  "medium": "webform",
+  "url": "https://www.pagesjaunes.fr/contact/donnees-personnelles",
+  "address": "",
+  "categories": "addresses",
+  "language": "fr"
+ },
+ {
+  "slug": "google-retrait-resultats",
+  "name": "Google Search (retrait d'infos personnelles des résultats)",
+  "medium": "webform",
+  "url": "https://support.google.com/websearch/troubleshooter/9685456",
+  "address": "",
+  "categories": "addresses",
+  "language": "fr"
+ },
+ {
+  "slug": "laposte-donnees",
+  "name": "La Poste (exercice des droits données personnelles)",
+  "medium": "webform",
+  "url": "https://aide.laposte.fr/mesdonneespersonnelles",
+  "address": "",
+  "categories": "addresses",
+  "language": "fr"
+ }
+]

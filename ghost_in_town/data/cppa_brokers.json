@@ -1,0 +1,4862 @@
+[
+ {
+  "slug": "cppa-1000",
+  "name": "01Advertising Inc.",
+  "email": "privacy@01advertising.com",
+  "web": "https://www.01advertising.com/legal/dsar/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1001",
+  "name": "Swarm Holdings, Inc.",
+  "email": "privcy@theswarm.com",
+  "web": "https://www.theswarm.com/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1002",
+  "name": "Acronymix LLC",
+  "email": "privacy@acronymix.com",
+  "web": "https://Acronymix.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1003",
+  "name": "Brooks Integrated Marketing, LLC",
+  "email": "privacy@brooksim.com",
+  "web": "https://www.brooksim.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1004",
+  "name": "Bachmanity, Inc.",
+  "email": "privacy@aviato.co",
+  "web": "https://www.aviato.co/legal/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1005",
+  "name": "AggKnowledge Inc.",
+  "email": "privacy@aggknowledge.ai",
+  "web": "https://www.aggknowledge.ai/privacypolicy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1006",
+  "name": "Global Source Data Solutions Inc",
+  "email": "privacy@gsdsi.com",
+  "web": "https://gsdsi.com/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1007",
+  "name": "EAB Global, Inc.",
+  "email": "legal@eab.com",
+  "web": "https://eab.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1008",
+  "name": "HealthWise Data",
+  "email": "privacy@healthwisedata.com",
+  "web": "https://www.healthwisedata.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1009",
+  "name": "Compact Information Systems, LLC",
+  "email": "privacy.compliance@deepsync.com",
+  "web": "https://privacy.deepsync.com;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1010",
+  "name": "DealerDirect LLC",
+  "email": "dprivacy@forddirect.com",
+  "web": "https://www.forddirectprivacy.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1011",
+  "name": "MedPro Systems, LLC",
+  "email": "privacy@medprosystems.com",
+  "web": "https://www.medprosystems.com/privacy-policy/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1012",
+  "name": "SalesIntel Research, Inc.",
+  "email": "support@salesintel.io",
+  "web": "https://www.salesintel.io",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1013",
+  "name": "Vistar Media Inc.",
+  "email": "privacy@vistarmedia.com",
+  "web": "https://www.vistarmedia.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1014",
+  "name": "True Blue Analytics LLC",
+  "email": "privacy@trueblueanalytics.org",
+  "web": "https://trueblueanalytics.org/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1015",
+  "name": "OWMN, LTD.",
+  "email": "privacy@thebridgecorp.com",
+  "web": "https://www.thebridgecorp.com/our-approach-to-data-privacy/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1016",
+  "name": "BECAUSAL, INC.",
+  "email": "privacy@becausal.com",
+  "web": "https://www.becausal.com/personal-information",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1017",
+  "name": "Aidentified, Inc.",
+  "email": "privacy@aidentified.com",
+  "web": "https://www.aidentified.com/privacy--policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1018",
+  "name": "Lookify.io",
+  "email": "support@lookify.io",
+  "web": "https://lookify.io/ccpa-privacy-statement;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1020",
+  "name": "InfoPay, Inc",
+  "email": "compliance@infopay.com",
+  "web": "https://www.infopay.com/privacy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1021",
+  "name": "Ownco, LLC",
+  "email": "privacy@monitorbase.com",
+  "web": "https://my.monitorbase.com/privacypolicy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1022",
+  "name": "Key Marketing Advantage",
+  "email": "lbridson@keymarketingadvantage.com",
+  "web": "https://keymarketingadvantage.com/do_not_use_my_personal_information;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1023",
+  "name": "Message Digital LLC",
+  "email": "privacy@messagedigital.com",
+  "web": "https://messagedigital.com/my-data",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1024",
+  "name": "Data Axle Inc.",
+  "email": "privacyteam@data-axle.com",
+  "web": "https://www.data-axle.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1025",
+  "name": "Consumerbase, LLC",
+  "email": "privacy@exactdata.com",
+  "web": "https://www.exactdata.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1027",
+  "name": "Buyerlink Inc.",
+  "email": "legal@buyerlink.com",
+  "web": "https://www.buyerlink.co",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1029",
+  "name": "DonorBase, Inc.",
+  "email": "doba_privacy@donorbase.com",
+  "web": "https://donorbase.com;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1030",
+  "name": "AutoWeb, Inc.",
+  "email": "autolegal@autoweb.com",
+  "web": "https://www.autoweb.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1031",
+  "name": "Valassis Communications, Inc.",
+  "email": "valassisprivacy.request@rrd.com",
+  "web": "https://www.rrd.com/privacy-policy/valassis",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1032",
+  "name": "Veeva Systems Inc.",
+  "email": "privacy@veeva.com",
+  "web": "https://veeva.com/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1033",
+  "name": "Unearth Campaigns LLC",
+  "email": "privacy@unearthcampaigns.com",
+  "web": "https://www.unearthcampaigns.com/privacy-policy/#ca",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1035",
+  "name": "Melissa Data Corporation",
+  "email": "compliance+ccpa@melissa.com",
+  "web": "https://www.melissa.com/privacy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1036",
+  "name": "Censia, Inc.",
+  "email": "support@censia.com",
+  "web": "https://www.censia.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1039",
+  "name": "Modigie Inc",
+  "email": "kleclaire@modigie.com",
+  "web": "https://modigie.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1040",
+  "name": "REAL INTENT INC",
+  "email": "privacy@realintent.co",
+  "web": "https://www.realintent.co/privacy-policy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1041",
+  "name": "Precisely Software Incorporated",
+  "email": "privacy@precisely.com",
+  "web": "https://www.precisely.com/legal/california-notice-at-collection-and-privacy-notice",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1042",
+  "name": "Nuwber Inc",
+  "email": "support@nuwber.com",
+  "web": "https://nuwber.com/policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1043",
+  "name": "Explorium Inc.",
+  "email": "contact@explorium.ai",
+  "web": "https://www.explorium.ai/do-not-sell-my-personal-info/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1044",
+  "name": "Samba TV, Inc.",
+  "email": "jagdip.sekhon@samba.tv",
+  "web": "https://www.samba.tv/users/privacy-policy?lang=en;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1045",
+  "name": "Juicebox App, Inc.",
+  "email": "privacy@juicebox.work",
+  "web": "https://juicebox.ai/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1046",
+  "name": "Azira, LLC",
+  "email": "privacy@azira.com",
+  "web": "https://azira.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1047",
+  "name": "L.S Mobile Apps Holdings LTD",
+  "email": "guy.hamawi@lsmapps.com",
+  "web": "https://www.lsmapps.com/ccpa",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1048",
+  "name": "Cision",
+  "email": "dpo@cision.com",
+  "web": "https://portals.dporganizer.com/fa778b0e-817f-4c96-b13d-e2b614470033",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1050",
+  "name": "A Direct Marketing Inc",
+  "email": "data@bookyourdata.com",
+  "web": "https://www.bookyourdata.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1051",
+  "name": "VentiveIQ LLC",
+  "email": "privacy@ventiveiq.com",
+  "web": "https://ventiveiq.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1053",
+  "name": "AnalyticsIQ Inc",
+  "email": "privacy@analyticsiq.com",
+  "web": "https://analytics-iq.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1054",
+  "name": "TripleLift, Inc.",
+  "email": "privacy@triplelift.com",
+  "web": "https://triplelift.com/user-rights-policy-and-opt-out/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1055",
+  "name": "ACH, Address Clearing House",
+  "email": "privacy@achcoop.com",
+  "web": "https://www.achcoop.com/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1056",
+  "name": "M1 Data & Analytics, LLC",
+  "email": "service@m1-data.com",
+  "web": "https://m1-data.com/unsubscribe/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1057",
+  "name": "Alliant Cooperative Data Solutions LLC",
+  "email": "compliance@alliantdata.com",
+  "web": "https://alliantinsight.com/alliant-privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1058",
+  "name": "Definitive Healthcare LLC",
+  "email": "privacy@definitivehc.com",
+  "web": "https://www.definitivehc.com/privacy-center",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1059",
+  "name": "Data Partners, Inc.",
+  "email": "info@datapartners.com",
+  "web": "https://datapartners.com/donotsellmyinformation/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1060",
+  "name": "Statara Solutions LLC",
+  "email": "privacy@statara.com",
+  "web": "https://statara.com/privacy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1061",
+  "name": "TargetSmart Communications LLC",
+  "email": "privacy@targetsmart.com",
+  "web": "https://privacy.targetsmart.com/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1062",
+  "name": "Focus USA, Inc.",
+  "email": "privacy@focus-usa.com",
+  "web": "https://www.focus-usa.com/your-privacy-choices/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1063",
+  "name": "upcell, LLC",
+  "email": "policy@upcell.io",
+  "web": "https://www.upcell.io/data-claim",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1066",
+  "name": "Magnite Inc",
+  "email": "privacy@magnite.com",
+  "web": "https://www.magnite.com/legal/user-choice-portal/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1068",
+  "name": "Simio Cloud, LLC",
+  "email": "privacy@simiocloud.com",
+  "web": "https://simiocloud.com/simiocloud-products-services-privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1069",
+  "name": "Collective Data Solutions, LLC",
+  "email": "legal@collectivedata.io",
+  "web": "https://collectivedata.io",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1070",
+  "name": "DecisionLinks LLC",
+  "email": "support@decisionlinks.com",
+  "web": "https://www.decisionlinks.com/legal-pages/your-privacy-choices;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1072",
+  "name": "Seamless Contacts, Inc.",
+  "email": "privacy@seamlessleads.com",
+  "web": "https://preferences.seamless.ai/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1073",
+  "name": "Quad Graphics, Inc.",
+  "email": "databroker@quad.com",
+  "web": "https://www.quad.com/legal/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1074",
+  "name": "HubSpot, Inc.",
+  "email": "privacy@hubspot.com",
+  "web": "https://legal.hubspot.com/privacy-policy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1075",
+  "name": "Pacific East Research Inc",
+  "email": "privacy@pacificeast.com",
+  "web": "https://www.pacificeast.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1076",
+  "name": "Carry Technologies Inc.",
+  "email": "legal@hightouch.com",
+  "web": "https://preferences.hightouch.com;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1077",
+  "name": "LightBox Parent, L.P.",
+  "email": "privacyinfo@lightboxre.com",
+  "web": "https://www.lightboxre.com/privacy-policy/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1078",
+  "name": "Datonics LLC",
+  "email": "data-broker-ca@datonics.com",
+  "web": "https://datonics.com/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1079",
+  "name": "Crunchbase, Inc.",
+  "email": "legal@crunchbase.com",
+  "web": "https://about.crunchbase.com/terms-of-service/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1080",
+  "name": "MaxMind, Inc.",
+  "email": "tgonzalez@maxmind.com",
+  "web": "https://www.maxmind.com/en/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1081",
+  "name": "MULTIMEDIA LISTS, INC.",
+  "email": "daniel@multimedialists.com",
+  "web": "https://www.multimedialists.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1082",
+  "name": "Vertical Int, Inc.",
+  "email": "privacy@enrichlayer.com",
+  "web": "https://enrichlayer.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1084",
+  "name": "ProspectBase UK Limited",
+  "email": "privacy@prospectbase.com",
+  "web": "https://www.prospectbase.com;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1085",
+  "name": "TechTarget, Inc",
+  "email": "privacy@techtarget.com",
+  "web": "https://techtarget.zendesk.com/hc/en-us/requests/new?ticket_form_id=360004852434",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1086",
+  "name": "Anteriad, LLC",
+  "email": "privacy@anteriad.com",
+  "web": "https://anteriad.com/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1087",
+  "name": "iWave Information Systems",
+  "email": "privacy+california@iwave.com",
+  "web": "https://kindsight.io/privacy-policy/#iwave;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1088",
+  "name": "Zenleads, Inc.",
+  "email": "dpo@apollo.io",
+  "web": "https://www.apollo.io/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1089",
+  "name": "LiveRamp Holdings, Inc.",
+  "email": "consumercare@liveramp.com",
+  "web": "https://www.liveramp.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1090",
+  "name": "Tagis Inc",
+  "email": "legal@amplemarket.com",
+  "web": "https://portal.usepylon.com/amplemarket/forms/privacy-request-form;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1091",
+  "name": "Yobi Ventures, Inc.",
+  "email": "privacy@yobi.ai",
+  "web": "https://www.yobi.ai/opt-out",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1092",
+  "name": "Revenue Roll Inc.",
+  "email": "info@meettie.com",
+  "web": "https://meettie.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1093",
+  "name": "The Segerdahl LLC",
+  "email": "charlesg@sg360.com",
+  "web": "https://sg360.com/do-not-sell-my-info/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1094",
+  "name": "Experian Information Solutions, Inc",
+  "email": "ca_drop_fsd@experian.com",
+  "web": "https://www.experian.com/privacy/us-consumer-data-privacy-policy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1095",
+  "name": "Outlogic, LLC",
+  "email": "privacy@outlogic.io",
+  "web": "https://outlogic.io/opt-out-form/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1096",
+  "name": "Altair Data Resources, Inc",
+  "email": "dpelland@altairci.com",
+  "web": "https://www.altairdata.com/consumer-info",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1097",
+  "name": "Matchbook Data, LLC",
+  "email": "privacy@matchbookdata.com",
+  "web": "https://www.matchbookdata.com/privacy-policy/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1098",
+  "name": "HealthLink Dimensions",
+  "email": "privacy@healthlinkdimensions.com",
+  "web": "https://healthlinkdimensions.com/consumerprivacyrights",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1099",
+  "name": "Online Media Group Inc.",
+  "email": "privacy@omginc.xyz",
+  "web": "https://www.omginc.xyz",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1100",
+  "name": "Predactiv",
+  "email": "privacy@predactiv.com",
+  "web": "https://www.predactiv.cm;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1101",
+  "name": "BDO GCI, LLC",
+  "email": "privacy@bdo-gci.com",
+  "web": "https://www.bdo.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1102",
+  "name": "Altrata, Inc.",
+  "email": "legal@altrata.com",
+  "web": "https://altrata.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1103",
+  "name": "Mobile Technology Corporation",
+  "email": "accounting@onspotdata.com",
+  "web": "https://www.onspotdata.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1104",
+  "name": "Anchor Computer Inc.",
+  "email": "privacyteam@anchorcomputer.com",
+  "web": "https://www.anchorcomputer.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1105",
+  "name": "Stirista, LLC",
+  "email": "info@stirista.com",
+  "web": "https://www.stirista.com/privacy-policy/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1106",
+  "name": "illumin Inc.",
+  "email": "itops@illumin.com",
+  "web": "https://illumin.com/legalcenter/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1107",
+  "name": "PossibleNOW, Inc.",
+  "email": "californiadrop@possiblenowmarketing.com",
+  "web": "https://www.possiblenow.com/privacy-statement-california;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1108",
+  "name": "FourthWall Media, Inc.",
+  "email": "californiadrop@fourthwall.tv",
+  "web": "https://www.fourthwall.tv/privacy-fourthwall;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1109",
+  "name": "First Direct, Inc.",
+  "email": "privacy@firstdirectmarketing.com",
+  "web": "https://compliance.firstdirectmarketing.com/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1110",
+  "name": "Optable Technologies US Inc.",
+  "email": "legal@optable.co",
+  "web": "https://terms.optable.co/privacy/privacy-policies/products-and-services",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1111",
+  "name": "SheerID, Inc.",
+  "email": "privacy@sheerid.com",
+  "web": "https://www.sheerid.com/global-privacy-policy/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1112",
+  "name": "West Publishing Corp",
+  "email": "privacy.enquiries@thomsonreuters.com",
+  "web": "https://www.thomsonreuters.com/en/privacy-statement",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1114",
+  "name": "Health Union, LLC",
+  "email": "privacy@health-union.com",
+  "web": "https://privacyportal.onetrust.com/webform/c402d2db-7536-4212-a23d-ed4a33c1b3b2/e3aec736-7c0a-4313-a3e7-132ff601397a;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1115",
+  "name": "Neptune Ops LLC",
+  "email": "privacy@neptuneops.com",
+  "web": "https://neptuneaii.com/legal/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1117",
+  "name": "StackAdapt Inc.",
+  "email": "privacy@stackadapt.com",
+  "web": "https://stackadapt.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1119",
+  "name": "Bridg, a division of Cardlytics, Inc.",
+  "email": "legalnotices@cardlytics.com",
+  "web": "https://www.bridg.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1120",
+  "name": "GETEMAILS LLC",
+  "email": "support@retention.com",
+  "web": "https://www.retention.com;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1121",
+  "name": "US Data Corporation",
+  "email": "privacy@usdatacorporation.com",
+  "web": "https://www.usdatacorporation.com/do-not-sell-my-info/?utm_source=google_ads&utm_medium=ppc&utm_term=us&gclid=undefined;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1122",
+  "name": "Madhive, Inc.",
+  "email": "privacy@madhive.com",
+  "web": "https://www.madhive.com/legal/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1123",
+  "name": "Endgame Labs, Inc.",
+  "email": "info@endgame.io",
+  "web": "https://docs.endgame.io/trust/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1124",
+  "name": "Fraiser LLC",
+  "email": "privacy@fraiser.org",
+  "web": "https://fraiser.org",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1125",
+  "name": "VRTCAL Markets Inc.",
+  "email": "privacy@vrtcal.com",
+  "web": "https://www.vrtcal.com/docs/PrivacyPolicy-Advertising.pdf;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1126",
+  "name": "Aristotle International, Inc.",
+  "email": "dpo@aristotle.com",
+  "web": "https://www.aristotle.com/privacy/addendum-for-california-residents/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1127",
+  "name": "Merkle Inc.",
+  "email": "americas.dpo@dentsu.com",
+  "web": "https://www.merkle.com/en/privacy-policy.html",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1128",
+  "name": "ZS Associates, Inc.",
+  "email": "dataprivacy@zs.com",
+  "web": "https://www.zs.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1129",
+  "name": "Foursquare Labs, Inc.",
+  "email": "privacyteam@foursquare.com",
+  "web": "https://foursquare.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1130",
+  "name": "Blue Hill Marketing Solutions, Inc",
+  "email": "dataprivacy@liftbasedata.com",
+  "web": "https://www.liftbasedata.com/request-to-know/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1131",
+  "name": "HireTeamMate, Inc.",
+  "email": "privacy@hireez.com",
+  "web": "https://app.hireez.com/ownyourdata",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1132",
+  "name": "ModFx Labs Pvt Ltd",
+  "email": "mandeep@modfxlabs.com",
+  "web": "https://modfxlabs.com/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1133",
+  "name": "Foo Monk, LLC",
+  "email": "privacy@instantly.ai",
+  "web": "https://app.instantly.ai/privacy/info;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1134",
+  "name": "Guidestar Direct, Corp.",
+  "email": "privacy@carneydirect.com",
+  "web": "https://www.carneydirect.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1135",
+  "name": "The Alesco Group LLC",
+  "email": "legal@alescodata.com",
+  "web": "https://www.alescodata.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1136",
+  "name": "Forager.ai, LLC",
+  "email": "privacy@forager.ai",
+  "web": "https://app.forager.ai/privacy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1139",
+  "name": "PitchBook Data Inc",
+  "email": "legal@pitchbook.com",
+  "web": "https://pitchbook.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1140",
+  "name": "Allant Group, LLC",
+  "email": "privacy@allantgroup.com",
+  "web": "https://allantgroup.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1141",
+  "name": "Baron App, Inc.",
+  "email": "safety@cameo.com",
+  "web": "https://legal.cameo.com/privacypolicy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1142",
+  "name": "Consumer Canvas, LLC",
+  "email": "privacy@consumercanvas.net",
+  "web": "https://www.consumercanvas.net/privacy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1143",
+  "name": "Deloitte Consulting LLP",
+  "email": "usprivacyquestions@deloitte.com",
+  "web": "https://datasubject.deloitte.com/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1145",
+  "name": "Redmob LLC",
+  "email": "privacy@redmob.io",
+  "web": "https://redmob.io/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1147",
+  "name": "Intent IQ LLC",
+  "email": "privacy@intentiq.com",
+  "web": "https://www.intentiq.com/opt-out/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1148",
+  "name": "Ray CDP, Inc.",
+  "email": "privacy@raycdp.com",
+  "web": "https://www.rayinsights.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1149",
+  "name": "Blackbaud, Inc",
+  "email": "privacy@blackbaud.com",
+  "web": "https://www.blackbaud.com/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1150",
+  "name": "Site Impact LLC",
+  "email": "dataprivacy@siteimpact.com",
+  "web": "https://www.siteimpact.com/privacypolicy.php",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1151",
+  "name": "Speedeon Data LLC",
+  "email": "accounting@speedeondata.com",
+  "web": "https://www.speedeondata.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1152",
+  "name": "SpyCloud Inc.",
+  "email": "privacy@spycloud.com",
+  "web": "https://spycloud.com/legal/privacy-policy/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1153",
+  "name": "LeadPost LLC",
+  "email": "amanda@leadpost.com",
+  "web": "https://leadpost.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1154",
+  "name": "Lead Intelligence Inc.",
+  "email": "privacy@infutor.com",
+  "web": "https://infutor.com/privacy-center/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1155",
+  "name": "Meltwater News US, Inc.",
+  "email": "privacy@meltwater.com",
+  "web": "https://meltwater.com/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1156",
+  "name": "Pipl, Inc.",
+  "email": "privacy@pipl.com",
+  "web": "https://pipl.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1157",
+  "name": "ROR Partners, LLC",
+  "email": "privacy@rorpartners.com",
+  "web": "https://rorpartners.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1158",
+  "name": "BH Marketing Group LLC",
+  "email": "privacy@usmarketinggrp.com",
+  "web": "https://usmarketinggrp.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1159",
+  "name": "Truthed, Inc",
+  "email": "anita@truthed.com",
+  "web": "https://www.truthed.com/optout",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1160",
+  "name": "Share Local Media, Inc.",
+  "email": "privacy-team@sharelocalmedia.com",
+  "web": "https://www.sharelocalmedia.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1161",
+  "name": "Apollo Interactive, LLC",
+  "email": "requests@apollointeractive.com",
+  "web": "https://www.apollointeractive.com/privacy-policy.php",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1163",
+  "name": "Addapptation, Inc.",
+  "email": "infosec@propensity.com",
+  "web": "https://www.propensity.com/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1164",
+  "name": "Resonate",
+  "email": "ca-drop@resonate.com",
+  "web": "https://www.resonate.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1165",
+  "name": "RELX Inc.",
+  "email": "privacy.inquiries@lexisnexis.com",
+  "web": "https://www.lexisnexis.com/global/privacy/en/privacy-center-us.page",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1166",
+  "name": "Predictive Pop, Inc.",
+  "email": "ca_drop_audigent@experian.com",
+  "web": "https://audigent.com/privacy-center",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1167",
+  "name": "Data Decisions Group",
+  "email": "privacy@datadecisionsgroup.com",
+  "web": "https://datadecisionsgroup.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1168",
+  "name": "PlaceIQ, Inc.",
+  "email": "placeiq.privacy@precisely.com",
+  "web": "https://www.precisely.com/legal/placeiq-california-notice-at-collection-and-privacy-notice",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1169",
+  "name": "Live Data Technologies, Inc.",
+  "email": "support@livedatatechnologies.com",
+  "web": "https://www.livedatatechnologies.com/opt-out",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1170",
+  "name": "Whitepages, Inc",
+  "email": "legal@whitepages.com",
+  "web": "https://www.whitepages.com/privacy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1171",
+  "name": "Informa Group Limited",
+  "email": "groupdpo@informa.com",
+  "web": "https://privacy.informa.com/policies/en/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1173",
+  "name": "WINR Data Pty Ltd",
+  "email": "privacyoffice@winrdata.com",
+  "web": "https://www.winrdata.com/privacy-policy-us/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1174",
+  "name": "Hivestack Technologies Inc.",
+  "email": "privacy@hivestack.com",
+  "web": "https://www.perion.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1176",
+  "name": "CTAM LeadShare Corp.",
+  "email": "compliance@ctam.com",
+  "web": "https://www.smartmove.us/company/privacy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1177",
+  "name": "DTN, LLC",
+  "email": "legal@dtn.com",
+  "web": "https://www.dtn.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1179",
+  "name": "Digital Viking Media Inc",
+  "email": "privacy@digitalvikingmedia.com",
+  "web": "https://www.digitalvikingmedia.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1180",
+  "name": "Peoplefinders, LLC",
+  "email": "customercare@peoplefinders.com",
+  "web": "https://www.peoplefinders.com/about/privacy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1181",
+  "name": "i360, LLC",
+  "email": "privacy@i-360.com",
+  "web": "https://www.i-360.com/ccpa",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1182",
+  "name": "National Opinion Institute, LLC",
+  "email": "privacy@nationalopinioninstitute.com",
+  "web": "https://nationalopinioninstitute.com/ca-privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1183",
+  "name": "Rushmore Labs, LLC",
+  "email": "privacy@rushmorelabs.com",
+  "web": "https://rushmorelabs.com/california-privacy-notice;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1184",
+  "name": "Ripple Effect Strategies",
+  "email": "dylan@ripple-fx.com",
+  "web": "https://www.ripple-roi.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1185",
+  "name": "RealSource, Inc",
+  "email": "privacy@realsourcedata.com",
+  "web": "https://www.realsourcedata.com/privacy-policy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1187",
+  "name": "RampedUp",
+  "email": "privacy@rampedup.io",
+  "web": "https://basic.rampedup.io/app/donotsell",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1188",
+  "name": "Webbula, LLC",
+  "email": "legal@webbula.com",
+  "web": "https://webbula.com/privacy-center/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1189",
+  "name": "Salutary Data LLC.",
+  "email": "privacy@salutarydata.com",
+  "web": "https://salutarydata.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1190",
+  "name": "Slashdot Media, LLC",
+  "email": "roger.abbott@slashdotmedia.com",
+  "web": "https://slashdotmedia.com/privacy-statement/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1191",
+  "name": "Ocean Global Inc",
+  "email": "global@ocean.io",
+  "web": "https://www.ocean.io/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1193",
+  "name": "The Data Group, LLC",
+  "email": "jhenson@thedatagroup.com",
+  "web": "https://thedatagroup.com/california-consumer-privacy-act/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1194",
+  "name": "Hunter Web Services, Inc",
+  "email": "matt@hunter.io",
+  "web": "https://hunter.io/dashboard",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1196",
+  "name": "Gigabite Inc",
+  "email": "privacy@boam.com",
+  "web": "https://boam.ai/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1197",
+  "name": "Civis Analytics, Inc.",
+  "email": "dataprotectionmail@civisanalytics.com",
+  "web": "https://www.civisanalytics.com/legal-pages/supplemental-privacy-notice",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1198",
+  "name": "Marriott International, Inc.",
+  "email": "privacy@marriott.com",
+  "web": "https://www.marriott.com/about/privacy.mi",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1199",
+  "name": "Fideo Intelligence, Inc.",
+  "email": "dpo@fideo.ai",
+  "web": "https://app.fideo.ai/your-privacy-choices",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1200",
+  "name": "Datanyze LLC",
+  "email": "privacy@datanyze.com",
+  "web": "https://www.datanyze.com/privacy-center",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1201",
+  "name": "Austin Consolidated Holdings, Inc.",
+  "email": "usprivacy@equifax.com",
+  "web": "https://www.equifax.com/personal/my-privacy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1202",
+  "name": "Fourleaf LLC",
+  "email": "privacy@fourleafdata.com",
+  "web": "https://www.fourleafdata.com/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1204",
+  "name": "CB Information Services, Inc.",
+  "email": "privacy@cbinsights.com",
+  "web": "https://www.cbinsights.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1205",
+  "name": "Subgraph, Inc",
+  "email": "privacy@subgraph.tech",
+  "web": "https://subgraph.tech/privacy-rights",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1206",
+  "name": "Property Reach, L.P.",
+  "email": "compliance@propertyreach.com",
+  "web": "https://www.propertyreach.com/privacy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1207",
+  "name": "Evorra Ltd",
+  "email": "privacy@evorra.com",
+  "web": "https://evorra.com/privacy-data-policies/product-privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1208",
+  "name": "Black Pearl Group Limited",
+  "email": "privacy@blackpearl.com",
+  "web": "https://www.blackpearl.com/your-privacy-choices",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1209",
+  "name": "Choreograph LLC",
+  "email": "datagovernance@choreograph.com",
+  "web": "https://www.choreograph.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1210",
+  "name": "Uplead LLC",
+  "email": "techteam@uplead.com",
+  "web": "https://www.uplead.com/opt-out/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1211",
+  "name": "Labels & Lists, Inc",
+  "email": "lauren.pembo@l2political.com",
+  "web": "https://www.l2-data.com/wp-content/uploads/2025/08/L2-Privacy-Notice-19Aug25v3.pdf",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1212",
+  "name": "Dice Career Solutions, Inc.",
+  "email": "support@dice.com",
+  "web": "https://www.dice.com/about/ccpa;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1214",
+  "name": "UPS Capital Corporation",
+  "email": "upscprivacyinfosec@ups.com",
+  "web": "https://upscapital.com;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1215",
+  "name": "Lob.com, Inc.",
+  "email": "privacy.inbox@lob.com",
+  "web": "https://www.lob.com/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1217",
+  "name": "Blueprint Audiences",
+  "email": "privacy@blueprintaudiences.com",
+  "web": "https://blueprintaudiences.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1218",
+  "name": "Infinite Media Concepts, Inc.",
+  "email": "unsubscribe@mailinglists.com",
+  "web": "https://mailinglists.com/about/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1219",
+  "name": "Minerva BI Inc",
+  "email": "privacy@minerva.io",
+  "web": "https://preferences.minerva.io/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1220",
+  "name": "Digital Media Solutions, LLC",
+  "email": "compliancedept@dmsgroup.com",
+  "web": "https://dmsunsub.io",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1221",
+  "name": "Project Affinity, Inc.",
+  "email": "privacy@affinity.co",
+  "web": "https://www.affinity.co/legal/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1222",
+  "name": "Wiland, Inc.",
+  "email": "privacy@wiland.com",
+  "web": "https://wiland.com/privacy-choices/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1223",
+  "name": "Summit Resources, LLC",
+  "email": "legal@clientcommand.com",
+  "web": "https://clientcommand.com/client-command-privacy-notice/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1224",
+  "name": "DSPolitical, LLC",
+  "email": "privacy@dspolitical.com",
+  "web": "https://www.dspolitical.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1225",
+  "name": "Edvisors Network, Inc.",
+  "email": "customerservice@edvisors.com",
+  "web": "https://www.edvisors.com/your-privacy-choices/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1226",
+  "name": "Reklaim Ltd.",
+  "email": "finance@reklaimyours.com",
+  "web": "https://www.reklaimyours.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1227",
+  "name": "Windfall Data, Inc.",
+  "email": "privacy@windfall.com",
+  "web": "https://www.windfall.com/your-privacy-choices",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1228",
+  "name": "DataDelivers, LLC",
+  "email": "privacy@datadelivers.com",
+  "web": "https://datadelivers.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1229",
+  "name": "Leadspace Inc",
+  "email": "compliance_privacy@leadspace.com",
+  "web": "https://www.leadspace.com/do-not-sell-form",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1230",
+  "name": "USADATA, Inc",
+  "email": "support@usadata.com",
+  "web": "https://www.usadata.com/ccpa",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1231",
+  "name": "Command Precision Inc.",
+  "email": "privacy@persistent.id",
+  "web": "https://persistent.id/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1232",
+  "name": "Kargo Global LLC",
+  "email": "ccparequest@kargo.com",
+  "web": "https://kargo.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1233",
+  "name": "MediaWallah Inc",
+  "email": "privacy@mediawallah.com",
+  "web": "https://www.mediawallah.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1234",
+  "name": "TSG Holdco, LLC",
+  "email": "tsg@finthrive.com",
+  "web": "https://www.finthrive.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1235",
+  "name": "Specialists Marketing Services, Inc.",
+  "email": "dataprivacyteam@sms-inc.com",
+  "web": "https://sms-inc.com/privacy-notice/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1236",
+  "name": "FinThrive Healthcare, Inc.",
+  "email": "tuhc@finthrive.com",
+  "web": "https://finthrive.com/privacy-policy-overview",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1237",
+  "name": "Intermedia Ventures, LLC",
+  "email": "compliance@intermedia.team",
+  "web": "https://staterecords.org/optout;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1238",
+  "name": "Exact Opco, LLC",
+  "email": "info@exactcustomer.com",
+  "web": "https://www.exactcustomer.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1239",
+  "name": "Adttribution Inc",
+  "email": "hello@adttribution.com",
+  "web": "https://adttribution.com/privacy-policy.php",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1241",
+  "name": "TruthFinder, LLC",
+  "email": "legal@peopleconnect.us",
+  "web": "https://www.truthfinder.com/privacy-center/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1242",
+  "name": "Intelius, LLC",
+  "email": "legal@intelius.com",
+  "web": "https://www.intelius.com/privacy-center",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1243",
+  "name": "Instant Checkmate LLC",
+  "email": "tara.buck@peopleconnect.us",
+  "web": "https://www.instantcheckmate.com/privacy-center",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1244",
+  "name": "J2 Global Canada Inc.",
+  "email": "privacy@ziffdavis.com",
+  "web": "https://www.campaigner.com/legal/privacy-policy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1245",
+  "name": "Enformion, LLC",
+  "email": "support@enformion.com",
+  "web": "https://www.enformion.com/privacy-policy/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1246",
+  "name": "Sterling Data Company LLC",
+  "email": "privacy@sterling.ai",
+  "web": "https://sterling.ai",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1247",
+  "name": "Accurate Append Inc.",
+  "email": "shawn@accurateappend.com",
+  "web": "https://accurateappend.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1249",
+  "name": "Clay Labs, Inc.",
+  "email": "privacy@clay.com",
+  "web": "https://privacy.clay.com/policies",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1250",
+  "name": "Globicom Inc",
+  "email": "aregsakanyan@gmail.com",
+  "web": "https://recordsfinder.com/optout/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1251",
+  "name": "Hunt Club Inc",
+  "email": "scott@huntclub.com",
+  "web": "https://www.huntclub.com/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1252",
+  "name": "Realeflow LLC",
+  "email": "privacy@realeflow.com",
+  "web": "https://www.realeflow.com;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1253",
+  "name": "Demand Science US, LLC",
+  "email": "legal@demandscience.com",
+  "web": "https://demandscience.com/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1254",
+  "name": "Healthcare Inc",
+  "email": "security@healthcare.com",
+  "web": "https://www.healthcare.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1255",
+  "name": "StatSocial",
+  "email": "privacy@statsocial.com",
+  "web": "https://www.statsocial.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1257",
+  "name": "Attribits",
+  "email": "compliance@allgoodmediagroup.com",
+  "web": "https://www.attribits.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1258",
+  "name": "Swoop.com Inc",
+  "email": "privacyrights@swoop.com",
+  "web": "https://swoop.com/your-privacy-choices/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1259",
+  "name": "Lightcast, LLC",
+  "email": "privacy@lightcast.io",
+  "web": "https://privacyportal.onetrust.com/webform/0f61f895-d08d-410f-b96d-ecfd34fd42e3/8d4dfe0d-998d-4c1d-ab6d-4357670fa8e9",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1260",
+  "name": "Adstra LLC",
+  "email": "privacy.officer@adstradata.com",
+  "web": "https://www.adstradata.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1261",
+  "name": "Accudata Integrated Marketing, LLC",
+  "email": "legal@deepsync.com",
+  "web": "https://deepsync.com/accudata/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1262",
+  "name": "Effyis, Inc.",
+  "email": "cwolfe@socialgist.com",
+  "web": "https://www.socialgist.ai/privacy-and-terms",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1263",
+  "name": "Sports Innovation Lab, inc.",
+  "email": "privacy@sportsilab.com",
+  "web": "https://www.sportsilab.com/privacy-choices",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1264",
+  "name": "Helix Campaigns LLC",
+  "email": "info@helixcampaigns.com",
+  "web": "https://www.helixcampaigns.com/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1265",
+  "name": "Task Genie, Inc.",
+  "email": "admin@datalane.com",
+  "web": "https://www.datalane.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1266",
+  "name": "IQVIA Digital Inc.",
+  "email": "privacyofficer@iqvia.com",
+  "web": "https://privacyportal.onetrust.com/webform/07e8dc4d-6686-403e-9b11-39fe7347d2f4/2f999bd2-c826-498c-a504-894eaf543b6f",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1267",
+  "name": "Buxton Company, LLC",
+  "email": "consumerprivacy@buxtonco.com",
+  "web": "https://www.buxtonco.com/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1268",
+  "name": "Quadrant Global Pte. Ltd.",
+  "email": "privacy@quadrant.io",
+  "web": "https://www.quadrant.io/manage-my-data;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1269",
+  "name": "Datamentors LLC",
+  "email": "lchiodo@porchgroupmedia.com",
+  "web": "https://www.porchgroupmedia.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1270",
+  "name": "Circana, LLC",
+  "email": "privacy@circana.com",
+  "web": "https://www.circana.com/the-circana-group-global-privacy-policy-and-notice",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1271",
+  "name": "SEMANTIQ INC",
+  "email": "privacy-inbox@semantiqhealth.com",
+  "web": "https://semantiqhealth.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1272",
+  "name": "DealerX Partners LLC",
+  "email": "privacy@dealerx.com",
+  "web": "https://dealerx.com/privacy-options/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1273",
+  "name": "MarketOps LLC",
+  "email": "privacy@marketops.com",
+  "web": "https://marketops.com/privacy-options/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1274",
+  "name": "NFocus Consulting, Inc.",
+  "email": "consumer@n-focus.com",
+  "web": "https://www.n-focus.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1276",
+  "name": "M&R Strategic Services, Inc.",
+  "email": "privacy@mrss.com",
+  "web": "https://www.mrss.com;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1278",
+  "name": "LeadCrunch",
+  "email": "privacy@getrev.ai",
+  "web": "https://getrev.ai;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1279",
+  "name": "Marketing Architects, Inc.",
+  "email": "privacy@markarch.com",
+  "web": "https://www.marketingarchitects.com/privacy-policy-ProductAndService",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1280",
+  "name": "Dataline, Inc.",
+  "email": "privacy.officer@datalinedata.com",
+  "web": "https://datalinedata.com/privacy-portal/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1281",
+  "name": "Semcasting, Inc.",
+  "email": "jgreer@semcasting.com",
+  "web": "https://privacychoice.com/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1283",
+  "name": "Faraday, Inc.",
+  "email": "ccpa@faraday.io",
+  "web": "https://faraday.ai/privacy-options",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1284",
+  "name": "JDM LIST SERVICES",
+  "email": "chrissy@jdmlistservices.com",
+  "web": "https://jdmlistservices.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1285",
+  "name": "Exa Labs Inc.",
+  "email": "compliance@exa.ai",
+  "web": "https://exa.ai",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1286",
+  "name": "Findem, Inc.",
+  "email": "privacy@findem.ai",
+  "web": "https://www.findem.ai/privacy-policy-platform;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1287",
+  "name": "Online Advertising Network sp. z o.o.",
+  "email": "privacy@oan.pl",
+  "web": "https://oan.pl/do-not-sell-my-personal-info/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1289",
+  "name": "Warmly, Inc.",
+  "email": "privacy@warmly.ai",
+  "web": "https://www.warmly.ai/p/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1290",
+  "name": "Affinity Answers Corporation",
+  "email": "dataprivacy@affinityanswers.com",
+  "web": "https://www.affinityanswers.com/your-privacy-choices/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1291",
+  "name": "Irys, Inc",
+  "email": "privacy@irys.us",
+  "web": "https://irys.us/do-not-sell-ccpa",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1292",
+  "name": "Response America, Inc.",
+  "email": "ncoa@responseamerica.net",
+  "web": "https://responseamerica.net/privacy_dec.html",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1293",
+  "name": "Swordfish AI Inc",
+  "email": "contact@swordfish.ai",
+  "web": "https://swordfish.ai/policy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1294",
+  "name": "Heartbeat.AI Inc",
+  "email": "contact@heartbeat.ai",
+  "web": "https://heartbeat.ai/policy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1295",
+  "name": "Nexxen Inc",
+  "email": "compliance@nexxen.com",
+  "web": "https://nexxen.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1296",
+  "name": "Moody's Corporation",
+  "email": "privacy@moodys.com",
+  "web": "https://www.moodys.com/web/en/us/legal/privacy-policy.html",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1299",
+  "name": "Telesign Corporation",
+  "email": "california-opt-out@telesign.com",
+  "web": "https://www.telesign.com/privacy-requests",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1300",
+  "name": "GrayHair Software LLC",
+  "email": "privacy@grayhairsoftware.com",
+  "web": "https://grayhairsoftware.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1301",
+  "name": "THE LINEA 1 MKT SL",
+  "email": "privacy@tl1mkt.com",
+  "web": "https://Www.tl1mkt.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1302",
+  "name": "Fushia Media, LLC",
+  "email": "lgold@fushiamedia.com",
+  "web": "https://www.fushiamedia.com/request-delete",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1304",
+  "name": "Biointelli Corporation",
+  "email": "privacy@biointelli.net",
+  "web": "https://www.biointelli.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1305",
+  "name": "Complete Medical Lists, Inc.",
+  "email": "tburnell@completemedicallists.com",
+  "web": "https://www.completemedicallists.com/privacy.php;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1306",
+  "name": "Nordic Data Resources AS",
+  "email": "privacy@nordicdataresources.com",
+  "web": "https://www.nordicdataresources.com/netprivacypolicy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1307",
+  "name": "ReallyGreatRate, Inc",
+  "email": "drop@rgrmarketing.com",
+  "web": "https://www.rgrmarketing.com/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1309",
+  "name": "Pludo Inc",
+  "email": "privacy@cashmereai.com",
+  "web": "https://cashmereai.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1311",
+  "name": "PropertyRadar, Inc.",
+  "email": "privacy@propertyradar.com",
+  "web": "https://www.propertyradar.com/privacy-policy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1312",
+  "name": "Famous Birthdays LLC",
+  "email": "privacy@famousbirthdays.com",
+  "web": "https://www.famousbirthdays.com/privacy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1313",
+  "name": "Audience Acuity LLC",
+  "email": "privacy@audienceacuity.com",
+  "web": "https://audienceacuity.com/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1314",
+  "name": "Redi-Data Inc",
+  "email": "privacy@redidata.com",
+  "web": "https://www.redidata.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1315",
+  "name": "El Toro.com, LLC",
+  "email": "privacy@eltoro.com",
+  "web": "https://eltoro.com/your-privacy-choices/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1316",
+  "name": "Trans Union LLC",
+  "email": "privacy@transunion.com",
+  "web": "https://www.transunion.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1317",
+  "name": "DT Client Services, LLC",
+  "email": "info@thedatatrust.com",
+  "web": "https://thedatatrust.com/do-not-sell-my-personal-information/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1319",
+  "name": "Teads Holding Co",
+  "email": "privacy@teads.com",
+  "web": "https://www.outbrain.com/privacy/user-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1320",
+  "name": "Wiza, Inc.",
+  "email": "harrison@wiza.com",
+  "web": "https://www.wiza.co",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1321",
+  "name": "Komodo Health, Inc.",
+  "email": "trust-and-safety@komodohealth.com",
+  "web": "https://www.komodohealth.com/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1322",
+  "name": "BeenVerified, LLC and its subsidiaries and affiliates",
+  "email": "privacy@beenverified.com",
+  "web": "https://www.beenverified.com/svc/optout/search/comprehensive_optouts",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1323",
+  "name": "RevOptimal, LLC",
+  "email": "privacy@revoptimal.com",
+  "web": "https://revoptimal.com/privacy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1324",
+  "name": "First Orion Corp",
+  "email": "snichols@firstorion.com",
+  "web": "https://www.firstorion.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1325",
+  "name": "Rainbarrel USA LLC",
+  "email": "privacy@rbarrel.com",
+  "web": "https://www.rbarrel.com/opt-out",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1327",
+  "name": "SBFE, LLC",
+  "email": "info@sbfe.org",
+  "web": "https://www.sbfe.org/connect/ccpa",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1328",
+  "name": "Connected Investors, LLC",
+  "email": "dataprivacy@connectedinvestors.com",
+  "web": "https://connectedinvestors.com/privacy-policy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1330",
+  "name": "General Motors LLC",
+  "email": "privacy@gm.com",
+  "web": "https://www.gm.com/consumer-privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1331",
+  "name": "Narvar, Inc",
+  "email": "legal@narvar.com",
+  "web": "https://corp.narvar.com/legal/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1332",
+  "name": "Outward Media Inc.",
+  "email": "privacy@outwardmedia.com",
+  "web": "https://outwardmedia.com/privacypolicy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1333",
+  "name": "Elevar, LLC",
+  "email": "privacy@getelevar.com",
+  "web": "https://getelevar.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1334",
+  "name": "BuyersRoad, Inc",
+  "email": "privacy@experience.com",
+  "web": "https://www.experience.com/privacy-notice",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1335",
+  "name": "Experian Marketing Solutions, LLC",
+  "email": "ca_drop_ems@experian.com",
+  "web": "https://consumerprivacy.experian.com;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1336",
+  "name": "Huge Legal Technology Company, Inc",
+  "email": "privacy@hugelegaltech.com",
+  "web": "https://trustandwill.com/security/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1337",
+  "name": "RecruitBot",
+  "email": "privacy@salesbot.io",
+  "web": "https://recruitbot.com/ccpa/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1338",
+  "name": "Azerion US Inc.",
+  "email": "dpo_hybridtheory@azerion.com",
+  "web": "https://www.hybridtheory.com/privacy-notice/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1339",
+  "name": "Path2Response, LLC",
+  "email": "privacyinfo@path2response.com",
+  "web": "https://privacyportal-cdn.onetrust.com/dsarwebform/2de26f06-de6f-45a7-8e1d-7d1148a3f301/draft/7a5dc7d1-cc7e-43a8-9f24-702807deb65b.html",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1340",
+  "name": "Tapad",
+  "email": "ca_drop_tapad@experian.com",
+  "web": "https://tapad.com/global-privacy-notice",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1341",
+  "name": "Datadesk Inc.",
+  "email": "privacy@datadesk.io",
+  "web": "https://datadesk.io/help/do-not-sell-my-personal-info",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1342",
+  "name": "Growing Libraries, LLC",
+  "email": "ian@growinglibraries.com",
+  "web": "https://www.growinglibraries.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1343",
+  "name": "Institutional Shareholder Services Inc.",
+  "email": "dataprotectionofficer@issgovernance.com",
+  "web": "https://www.issgovernance.com/privacy-legal/ccpa/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1344",
+  "name": "Catalist LLC",
+  "email": "privacy@catalist.us",
+  "web": "https://catalist.us/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1346",
+  "name": "Free Data Services, LLC",
+  "email": "privacy@truepeoplesearch.com",
+  "web": "https://www.truepeoplesearch.com/privacy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1347",
+  "name": "Family Tree Now, LLC",
+  "email": "privacy@familytreenow.com",
+  "web": "https://www.familytreenow.com/privacy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1348",
+  "name": "Belardi Ostroy, ALC, LLC",
+  "email": "privacy.officer@belardiwong.com",
+  "web": "https://belardiwong.com/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1349",
+  "name": "Asset International, Inc.",
+  "email": "dataprotectionofficer@iss-stoxx.com",
+  "web": "https://www.issgovernance.com/privacy-legal/ccpa/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1351",
+  "name": "AtData, LLC",
+  "email": "privacy_support@atdata.com",
+  "web": "https://www.atdata.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1352",
+  "name": "ONAUDIENCE LTD",
+  "email": "privacy@onaudience.com",
+  "web": "https://onaudience.com/do-not-sell-my-personal-info/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1355",
+  "name": "Virtual Marketing LLC",
+  "email": "databroker@fusion92.com",
+  "web": "https://www.fusion92.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1356",
+  "name": "Buildertrend Solutions, Inc.",
+  "email": "legal@buildertrend.com",
+  "web": "https://buildertrend.com/privacy-notice/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1357",
+  "name": "Airlines Reporting Corporation",
+  "email": "legalteam@arccorp.com",
+  "web": "https://www2.arccorp.com/site-privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1359",
+  "name": "AdeptID, Inc.",
+  "email": "privacy@adept-id.com",
+  "web": "https://www.adept-id.com/opt-out-preferences/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1360",
+  "name": "ClearCompany, LLC",
+  "email": "privacy@clearcompany.com",
+  "web": "https://www.clearcompany.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1361",
+  "name": "Spokeo, Inc.",
+  "email": "jmatthes@spokeo.com",
+  "web": "https://www.spokeo.com/privacy-policy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1363",
+  "name": "BDEX, LLC",
+  "email": "privacy@bdex.com",
+  "web": "https://www.bdex.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1364",
+  "name": "Unacast, Inc.",
+  "email": "privacy@unacast.com",
+  "web": "https://www.unacast.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1365",
+  "name": "Datafy, LLC",
+  "email": "opt-out@datafy.com",
+  "web": "https://www.datafy.com/opt-out",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1366",
+  "name": "Mississippi Tornado Alley, LLC",
+  "email": "privacy@mtalley.zendesk.com",
+  "web": "https://www.advancedbackgroundchecks.com/privacy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1367",
+  "name": "Versar Data Solutions Inc",
+  "email": "privacy@versium.com",
+  "web": "https://versium.com/california-privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1368",
+  "name": "NEXT WAVE MARKETING STRATEGIES, INC",
+  "email": "privacy_requests@nextwavemarketingstrategies.com",
+  "web": "https://agedleadstore.com;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1369",
+  "name": "Kloudend, Inc.",
+  "email": "privacy@kloudend.com",
+  "web": "https://ipapi.co/donotsell/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1370",
+  "name": "Interactive Data, LLC",
+  "email": "statebasedprivacy@ididata.com",
+  "web": "https://www.ididata.com/idis-privacy-statement/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1371",
+  "name": "PeoplefindersDaaS",
+  "email": "bryce@peoplefindersdaas.com",
+  "web": "https://www.peoplefindersdaas.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1373",
+  "name": "Fetch Rewards, LLC",
+  "email": "privacy@fetch.com",
+  "web": "https://fetch.com/privacy-policy.;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1375",
+  "name": "Blis Global Ltd",
+  "email": "privacy@blis.com",
+  "web": "https://www.blis.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1377",
+  "name": "e.Republic, LLC",
+  "email": "privacy@erepublic.com",
+  "web": "https://erepublic.my.salesforce-sites.com/PrivacyRequest/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1378",
+  "name": "LionShare Marketing, Inc",
+  "email": "ap@lionsharemarketing.com",
+  "web": "https://www.lionsharemarketing.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1383",
+  "name": "ActivImpact, LLC",
+  "email": "privacy@activimpact.ai",
+  "web": "https://activimpact.ai/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1384",
+  "name": "Inmar-OIQ, LLC",
+  "email": "databroker@inmar.com",
+  "web": "https://www.inmar.com/about/privacy-policy/owneriq",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1385",
+  "name": "Peoplewhiz, Inc",
+  "email": "cyrus@peoplewhiz.com",
+  "web": "https://www.peoplewhiz.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1386",
+  "name": "Postie, Inc",
+  "email": "legal@postie.com",
+  "web": "https://postie.com/your-privacy-choices/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1387",
+  "name": "Insightbridge LLC",
+  "email": "membersupport@mylife.com",
+  "web": "https://www.mylife.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1388",
+  "name": "iLeads.com, LLC",
+  "email": "remove@ileads.com",
+  "web": "https://ileads.com/submitrequest/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1389",
+  "name": "Plunge, LLC",
+  "email": "privacy@plungedigital.com",
+  "web": "https://www.plungedigital.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1391",
+  "name": "AWL Holdings, LLC",
+  "email": "onlineops@awl.com",
+  "web": "https://privacyportal-eu.onetrust.com/webform/031dc37f-2093-4055-9d04-22f83329fe9f/a4fb8ed6-8389-4a17-a3be-ca808c6b300e",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1392",
+  "name": "Trestle Solutions, Inc.",
+  "email": "privacy@trestleiq.com",
+  "web": "https://trestleiq.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1393",
+  "name": "Spy Labs AdCo, LLC",
+  "email": "info@spydialer.com",
+  "web": "https://spydialer.com/privacy.aspx",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1394",
+  "name": "Datasys Group, Inc.",
+  "email": "privacy@datasys.com",
+  "web": "https://datasys.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1395",
+  "name": "We Inform LLC",
+  "email": "support@weinform.org",
+  "web": "https://www.weinform.org;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1396",
+  "name": "The People Searchers LLC",
+  "email": "support@peoplesearcher.com",
+  "web": "http://peopesearcher.cm;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1397",
+  "name": "Infomatics LLC",
+  "email": "support@privatereports.com",
+  "web": "https://privatereports.com;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1398",
+  "name": "Truth Now LLC",
+  "email": "support@checksecrets.com",
+  "web": "https://checksecrets.com;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1399",
+  "name": "Private Records LLC",
+  "email": "support@privaterecords.net",
+  "web": "https://www.privaterecords.net;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1400",
+  "name": "ExlService.com, LLC",
+  "email": "privacy@exlservice.com",
+  "web": "https://www.exlservice.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1401",
+  "name": "TrueData Solutions, Inc.",
+  "email": "privacy@truedata.co",
+  "web": "https://www.truedata.co/wp-content/uploads/2026/01/TD-Privacy-Policy-effective-16-Jan-2026.pdf",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1402",
+  "name": "Place Exchange, Inc.",
+  "email": "privacy@placeexchange.com",
+  "web": "https://www.placeexchange.com/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1403",
+  "name": "Dresden Direct inc.",
+  "email": "phil@dresdendirect.com",
+  "web": "http://dresdendirect.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1405",
+  "name": "BIGDBM",
+  "email": "privacy@bigdbm.com",
+  "web": "https://optout.bigdbm.com/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1406",
+  "name": "Visual Visitor L.L.C.",
+  "email": "privacy@visualvisitor.com",
+  "web": "https://www.visualvisitor.com/legal-agreements/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1407",
+  "name": "IDMAP Inc",
+  "email": "michael.belsky@idmap.ai",
+  "web": "https://idmap.ai/privacy-policy.html",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1410",
+  "name": "Commerce Signals, Inc.",
+  "email": "info@commercesignals.com",
+  "web": "https://www.commercesignals.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1414",
+  "name": "PostPilot, Inc.",
+  "email": "operations@postpilot.com",
+  "web": "https://www.postpilot.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1415",
+  "name": "Snovio Inc",
+  "email": "v.budkevych@snov.io",
+  "web": "https://snov.io/do-not-sell-my-personal-information;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1417",
+  "name": "Preqin Ltd",
+  "email": "preqin.dp@blackrock.com",
+  "web": "https://www.preqin.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1418",
+  "name": "T-Mobile USA, Inc.",
+  "email": "mmp-privacy@t-mobile.com",
+  "web": "https://www.t-mobile.com/advertising-solutions",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1419",
+  "name": "Disco Technology Inc",
+  "email": "privacy@disconetwork.com",
+  "web": "https://disconetwork.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1420",
+  "name": "Pop Acta Media, LLC",
+  "email": "legal@popacta.com",
+  "web": "https://popacta.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1421",
+  "name": "Innovative Database Solutions, Inc.",
+  "email": "justin@idatabasesolutions.com",
+  "web": "https://idatabasesolutions.com/personal-information-request-all-other-states/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1422",
+  "name": "Cybba Inc.",
+  "email": "privacy@cybba.com",
+  "web": "https://cybba.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1423",
+  "name": "Revelio Labs, Inc.",
+  "email": "hannah@reveliolabs.com",
+  "web": "https://www.reveliolabs.com/privacy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1426",
+  "name": "WealthFeed, Inc.",
+  "email": "privacy@wealthfeed.com",
+  "web": "https://www.wealthfeed.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1427",
+  "name": "LexisNexis Risk Solutions FL Inc.",
+  "email": "consumer.documents@lexisnexisrisk.com",
+  "web": "https://risk.lexisnexis.com/state-privacy-act-notice;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1428",
+  "name": "Autodata Solutions, Inc.",
+  "email": "jdpowerprivacy@jdpa.com",
+  "web": "https://www.jdpower.com/privacy/california",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1429",
+  "name": "Decide Technologies Inc.",
+  "email": "privacy@decide.co",
+  "web": "https://decide.co/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1430",
+  "name": "Babel Street, Inc.",
+  "email": "privacy@babelstreet.com",
+  "web": "https://www.babelstreet.com/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1431",
+  "name": "PaeDae, Inc.",
+  "email": "privacy@infillion.com",
+  "web": "https://infillion.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1432",
+  "name": "VideoAmp, Inc.",
+  "email": "privacy@videoamp.com",
+  "web": "https://www.videoamp.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1433",
+  "name": "BB Direct Inc",
+  "email": "melodyrongstad@bbdirect.com",
+  "web": "https://www.bbdirect.com/about/privacy-compliance.html",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1436",
+  "name": "LoopMe Ltd",
+  "email": "optout@loopme.com",
+  "web": "https://loopme.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1439",
+  "name": "Qualfon",
+  "email": "consumerprivacy@qualfon.com",
+  "web": "https://www.qualfon.com/privacy-policy/consumer-privacy-choices/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1440",
+  "name": "GetVector, Inc.",
+  "email": "security@vector.co",
+  "web": "https://www.vector.co/opt-out",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1441",
+  "name": "Randall-Reilly, LLC",
+  "email": "privacy@fusable.com",
+  "web": "https://fusable.com/legal/website-terms-and-privacy-notice/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1443",
+  "name": "VisitIQ LLC",
+  "email": "james.dunay@visitiq.io",
+  "web": "https://visitiq.io/opt-out/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1444",
+  "name": "Giant Partners, Inc.",
+  "email": "nikki@giantpartners.com",
+  "web": "https://www.giantpartners.com;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1445",
+  "name": "Complete Mailing Lists LLC",
+  "email": "ewoolf@completemailinglists.com",
+  "web": "https://completemailinglists.com/do-not-sell-my-information",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1448",
+  "name": "Audience Mix LLC",
+  "email": "privacy@audiencemix.net",
+  "web": "https://www.audiencemix.net/do-no-sell-or-share-my-personal-informat",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1450",
+  "name": "Milestone Marketing Solutions",
+  "email": "accounting@milestonemarketingsolutions.com",
+  "web": "https://www.milestonemarketingsolutions.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1452",
+  "name": "DealerSocket, LLC (US)",
+  "email": "dealersocketprivacy@solera.com",
+  "web": "https://dealersocket.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1453",
+  "name": "Affinity Solutions Inc.",
+  "email": "privacy@affinitysolutions.com",
+  "web": "https://affinitysolutions-privacy.my.onetrust.com/webform/a564cfa1-53bf-4c10-bf95-cd907432d7e8/7e4e6bf3-6562-454e-8c73-6a7bd1f4b336",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1454",
+  "name": "Pen-Link, Ltd.",
+  "email": "privacy@penlink.com",
+  "web": "https://www.penlink.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1455",
+  "name": "NumLookup LLC.",
+  "email": "hello@numlookup.com",
+  "web": "https://www.numlookup.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1456",
+  "name": "Electronic Voice Services, Inc.",
+  "email": "richard@evs7.com",
+  "web": "https://www.telephonelists.biz/privacy-notice-for-residents-of-california;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1457",
+  "name": "Cadent LLC",
+  "email": "privacy@cadent.tv",
+  "web": "https://www.cadent.tv",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1458",
+  "name": "Vendelux, Inc.",
+  "email": "ben@vendelux.com",
+  "web": "https://vendelux.com/privacy-center/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1459",
+  "name": "Round Sky, Inc.",
+  "email": "legal@roundsky.com",
+  "web": "https://www.roundsky.com/supplemental-privacy-notice/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1460",
+  "name": "EquiMine Inc.",
+  "email": "ops@equimine.com",
+  "web": "https://www.batchleads.io",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1461",
+  "name": "33 Mile Radius LLC",
+  "email": "operations@ignitevisibility.com",
+  "web": "https://www.33mileradius.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1462",
+  "name": "JMR Media Consulting, Inc.",
+  "email": "jon@jmr-media.com",
+  "web": "https://jmr-media.com/privacy-notice",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1465",
+  "name": "Qurium Solutions, Inc.",
+  "email": "dj.merino@supplier.io",
+  "web": "https://supplier.io/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1466",
+  "name": "RelPro, Inc.",
+  "email": "info@relpro.com",
+  "web": "https://relpro.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1467",
+  "name": "Source Path Digital",
+  "email": "privacy@sourcepathdigital.com",
+  "web": "https://sourcepathdigital.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1468",
+  "name": "eContext.ai LLC",
+  "email": "privacy@complementics.com",
+  "web": "https://www.complementics.com/optout-donotsell",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1469",
+  "name": "Bushwick Growbots LLC",
+  "email": "operations@growbots.com",
+  "web": "https://growbots.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1470",
+  "name": "Tauxbe Data Inc.",
+  "email": "sourcing@tauxbe.com",
+  "web": "https://www.tauxbe.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1471",
+  "name": "Inbound Insight, LLC",
+  "email": "privacy@inboundinsight.com",
+  "web": "https://inboundinsight.com/ccpa;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1472",
+  "name": "MH Sub I, LLC",
+  "email": "privacy@internetbrands.com",
+  "web": "https://www.internetbrands.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1474",
+  "name": "Intentsify, LLC",
+  "email": "legal@intentsify.io",
+  "web": "https://intentsify.io/privacy-policy/consumer-data-privacy-policy/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1476",
+  "name": "Lead411 Corporation",
+  "email": "tom@lead411.io",
+  "web": "https://www.lead411.com/your-privacy-choices/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1477",
+  "name": "Exact Match Marketing Inc",
+  "email": "datarequest@exactmatch.io",
+  "web": "https://exactmatchmarketing.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1478",
+  "name": "Blue Action Inc.",
+  "email": "info@blueaction.io",
+  "web": "https://blueaction.io/do-not-sell/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1480",
+  "name": "PMG Worldwide, LLC",
+  "email": "dataprivacy@pmg.com",
+  "web": "https://www.pmg.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1481",
+  "name": "Koddi, Inc",
+  "email": "dataprivacy@koddi.com",
+  "web": "https://koddi.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1482",
+  "name": "Strategic Data Intelligence, LLC",
+  "email": "m.curtis@sdintelligence.com",
+  "web": "https://www.strategicdataintelligence.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1483",
+  "name": "Leidos Digital Solutions, Inc.",
+  "email": "privacy@leidos.com",
+  "web": "https://www.leidosiq.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1484",
+  "name": "Rich Media LLC",
+  "email": "jeff@richmediallc.com",
+  "web": "https://richmediallc.com/privacy-policy/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1486",
+  "name": "EverView HoldCo, Inc",
+  "email": "privacy@evertrue.com",
+  "web": "https://www.evertrue.com/privacy-policy/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1487",
+  "name": "Innovation Brands Corp",
+  "email": "privacy@proxima.ai",
+  "web": "https://www.proxima.ai",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1488",
+  "name": "Clarivate",
+  "email": "drgdsr@clarivate.com",
+  "web": "https://privacyportal.onetrust.com/webform/7636e208-dda4-4218-8026-e1bc155873fc/draft/8651c266-68d4-43a8-b7ca-7bd8398843d6;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1489",
+  "name": "Malvern Media Inc.",
+  "email": "info@malvernmedia.com",
+  "web": "https://www.malvernmedia.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1494",
+  "name": "Neustar Information Services, Inc.",
+  "email": "ns_privacy@transunion.com",
+  "web": "https://www.transunion.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1499",
+  "name": "Subdirect LLC",
+  "email": "privacy@360mediadirect.com",
+  "web": "https://360-media-direct.privacy.saymine.io/360_Media_Direct",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1500",
+  "name": "Integrated Direct Marketing, LLC",
+  "email": "ccpa@idm.us.com",
+  "web": "https://www.idm.us.com/do-not-sell-my-personal-information/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1501",
+  "name": "Agile Education Marketing, LLC",
+  "email": "personal_data_opt_out@agile-ed.com",
+  "web": "https://agile-ed.com/california-privacy-rights/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1502",
+  "name": "Disqus",
+  "email": "privacy@disqus.com",
+  "web": "https://www.Disqus.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1503",
+  "name": "MV Digital Group, LLC",
+  "email": "support@cinqdi.com",
+  "web": "https://www.cinqdi.com/privacy-policy/#section-rights",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1504",
+  "name": "Intalytics, Inc.",
+  "email": "privacy@kalibrate.com",
+  "web": "https://kalibrate.com/data-subject-access-request-form/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1507",
+  "name": "Dun and Bradstreet Inc.",
+  "email": "privacyofficer@dnb.com",
+  "web": "https://www.dnb.com/en-us/why-dnb/data-transparency.html;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1508",
+  "name": "Converge Marketing LLC",
+  "email": "privacy@convergemarketing.com",
+  "web": "https://www.convergemarketing.com/privacy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1509",
+  "name": "Adprime Media LLC",
+  "email": "privacy@adprime.com",
+  "web": "https://www.adprime.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1510",
+  "name": "Paramount Lists, Inc.",
+  "email": "ccpa@paramountdirectmarketing.com",
+  "web": "https://www.paramountdirectmarketing.com/privacy-policy.php",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1511",
+  "name": "Graze Social PBC",
+  "email": "devin@graze.social",
+  "web": "https://www.graze.social/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1512",
+  "name": "Mobilewalla, Inc.",
+  "email": "jclark@mobilewalla.com",
+  "web": "https://www.mobilewalla.com/global-opt-out-request",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1513",
+  "name": "Great Lakes List, Inc.",
+  "email": "ccpa@greatlakeslists.com",
+  "web": "https://greatlakeslists.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1514",
+  "name": "Vi Technologies, Inc.",
+  "email": "privacy@vi.co",
+  "web": "https://www.vi.co",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1515",
+  "name": "AGR Marketing Solutions LLC",
+  "email": "info@agrmarketingsolutions.com",
+  "web": "https://www.agrmarketingsolutions.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1516",
+  "name": "KB Synergy Inc",
+  "email": "info@kbsynergy.com",
+  "web": "https://kbsynergy.com/privacy-policy-ccpa-do-not-sell-my-information/#do-not-sell",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1517",
+  "name": "Grassroots Analytics",
+  "email": "operations@grassrootsanalytics.com",
+  "web": "https://www.grassrootsanalytics.com/california-consumer-privacy-act-ccpa",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1518",
+  "name": "ListKit LLC",
+  "email": "andre@listkit.io",
+  "web": "https://www.listkit.io/privacy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1519",
+  "name": "Viant US LLC",
+  "email": "privacy@viantinc.com",
+  "web": "https://www.viantinc.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1522",
+  "name": "Scalable Commerce LLC",
+  "email": "privacyinfo@kidslivesafe.com",
+  "web": "https://www.kidslivesafe.com/help-center/privacy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1523",
+  "name": "Convex Labs LLC",
+  "email": "support@convexlabs.io",
+  "web": "https://www.convex.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1524",
+  "name": "LizDev,Inc",
+  "email": "privacyanddatacompliancereview@lizdev.com",
+  "web": "https://lizdev.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1525",
+  "name": "ListsOnline.com, Inc.",
+  "email": "privacy@everleads.com",
+  "web": "https://www.everleads.com/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1529",
+  "name": "Dealfront Finland Oy",
+  "email": "dpo@leadfeeder.com",
+  "web": "https://www.leadfeeder.com/privacy/privacy-notice/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1530",
+  "name": "SciLeads Ltd",
+  "email": "privacy@scileads.com",
+  "web": "https://scileads.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1531",
+  "name": "Anne Lewis Strategies LLC",
+  "email": "info@missionwired.com",
+  "web": "https://info.missionwired.com/coop-optout",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1532",
+  "name": "CHECKPEOPLE, LLC",
+  "email": "compliance@checkpeople.com",
+  "web": "https://checkpeople.com/privacy-rights",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1533",
+  "name": "INFORMATION.COM, LLC",
+  "email": "compliance@information.com",
+  "web": "https://information.com/privacy-rights/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1534",
+  "name": "UNMASK, LLC",
+  "email": "compliance@unmask.com",
+  "web": "https://unmask.com/privacy-rights/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1535",
+  "name": "FREEPEOPLESEARCH.COM, LLC",
+  "email": "compliance@freepeoplesearch.com",
+  "web": "https://freepeoplesearch.com/privacy-rights/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1536",
+  "name": "USPeopleSearch.com, LLC",
+  "email": "compliance@uspeoplesearch.com",
+  "web": "https://uspeoplesearch.com/privacy-rights/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1537",
+  "name": "LearnMore, LLC",
+  "email": "compliance@learnmore.com",
+  "web": "https://learnmore.com/privacy-rights/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1539",
+  "name": "DonorBureau LLC",
+  "email": "ccpa@donorbureau.com",
+  "web": "https://donorbureau.com/california-privacy-rights-for-california-residents-only/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1540",
+  "name": "Four Corner Media Corp",
+  "email": "john@fourcornerhome.com",
+  "web": "https://fourcornerhome.com/data-privacy-form/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1542",
+  "name": "Inmar Brand Solutions, Inc.",
+  "email": "privacy_office@inmar.com",
+  "web": "https://www.inmar.com/about/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1543",
+  "name": "Digital Safety Products, LLC",
+  "email": "privacyinfo@spyfly.com",
+  "web": "https://www.spyfly.com/help-center/privacy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1544",
+  "name": "Jun Group Productions, LLC",
+  "email": "ccpa@jungroup.com",
+  "web": "https://jungroup.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1545",
+  "name": "PublicRecordCom, LLC",
+  "email": "compliance@publicrecord.com",
+  "web": "https://publicrecord.com/privacy-rights/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1546",
+  "name": "AdsWizz, Inc.",
+  "email": "ccpa-drop@adswizz.com",
+  "web": "https://www.adswizz.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1548",
+  "name": "National Data Analytics, LLC",
+  "email": "privacyinfo@publicdatacheck.com",
+  "web": "https://publicdatacheck.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1549",
+  "name": "iSpot.tv, Inc.",
+  "email": "privacy@ispot.tv",
+  "web": "https://www.ispot.tv/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1551",
+  "name": "Information Data Resources, LLC",
+  "email": "privacyinfo@publicinfoservices.com",
+  "web": "https://www.publicinfoservices.com/help-center/privacy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1553",
+  "name": "Civil Data Research, LLC",
+  "email": "privacyinfo@searchpublicrecords.com",
+  "web": "https://www.searchpublicrecords.com/help-center/privacy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1554",
+  "name": "AdvisorTarget, LLC",
+  "email": "privacy@broadridge.com",
+  "web": "https://www.finsum.com/what-we-do/your-privacy-choices",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1557",
+  "name": "Veraset, LLC",
+  "email": "tax@veraset.com",
+  "web": "https://www.veraset.com/legal/do-not-sell-request#consumer-opt-out-do-not-sell-request",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1558",
+  "name": "Date Detective Inc",
+  "email": "info@date-detective.app",
+  "web": "https://www.date-detective.app/agreements/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1561",
+  "name": "Nachal Inc.",
+  "email": "privacy@getliminal.com",
+  "web": "https://getliminal.com/privacypolicy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1562",
+  "name": "Connection Holdings",
+  "email": "amanda@connectionholdings.com",
+  "web": "https://Connectionholdings.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1563",
+  "name": "Astoria Company",
+  "email": "bizdev@astoriacompany.com",
+  "web": "https://astoriacompany.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1565",
+  "name": "Coast Technology, LLC",
+  "email": "info@dealershiptoolkit.com",
+  "web": "https://coasttechnology.com/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1566",
+  "name": "Above Data, Inc.",
+  "email": "privacy@abovedata.io",
+  "web": "https://www.abovedata.io/opt-out/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1567",
+  "name": "Think Data Group Inc",
+  "email": "barry.gold@thinkdatagroup.com",
+  "web": "https://thinkdatagroup.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1569",
+  "name": "Biscred",
+  "email": "privacy@biscred.com",
+  "web": "https://www.biscred.com/do-not-sell-my-information;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1570",
+  "name": "Tunnl, LLC",
+  "email": "notice@tunnldata.com",
+  "web": "https://tunnldata.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1571",
+  "name": "Deep Root Analytics, LLC",
+  "email": "notice@deeprootanalytics.com",
+  "web": "https://deeprootanalytics.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1572",
+  "name": "FI Navigator Corporation",
+  "email": "privacy@fi-navigator.com",
+  "web": "https://www.fi-navigator.com/remove/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1573",
+  "name": "Xcelerated Data LLC",
+  "email": "privacy@xcelerated.com",
+  "web": "https://xcelerated.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1574",
+  "name": "Cuebiq Group, LLC",
+  "email": "legal@cuebiq.com",
+  "web": "https://cuebiq.com/privacy-request/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1575",
+  "name": "BV Insights LLC",
+  "email": "jp.sardi@brightmountainmedia.com",
+  "web": "https://big-village.com/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1576",
+  "name": "SMARTe Inc",
+  "email": "privacy@smarteprivacy.com",
+  "web": "https://www.smarte.pro",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1577",
+  "name": "Fifty Technology Ltd",
+  "email": "privacy@fifty.io",
+  "web": "https://fifty.io/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1578",
+  "name": "Enigma Technologies, Inc.",
+  "email": "privacy@enigma.com",
+  "web": "https://enigma.com/company/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1579",
+  "name": "Orgio, Inc.",
+  "email": "privacy@theorg.com",
+  "web": "https://theorg.com/do-not-sell",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1580",
+  "name": "Steppingblocks, Inc.",
+  "email": "privacy@steppingblocks.com",
+  "web": "https://www.steppingblocks.com/privacy-ccpa",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1581",
+  "name": "Sabio Inc",
+  "email": "privacy@sabio.inc",
+  "web": "https://www.sabioctv.com/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1582",
+  "name": "Mogean, Inc.",
+  "email": "reid@mogean.com",
+  "web": "https://mogean.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1583",
+  "name": "Traackr, Inc.",
+  "email": "legal@traackr.com",
+  "web": "https://www.traackr.com/legal/privacy-policy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1584",
+  "name": "CDK Global, LLC",
+  "email": "james.kinzer@cdk.com",
+  "web": "https://cdkglobal.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1585",
+  "name": "LocateSmarter, LLC",
+  "email": "teri.ettelson@locatesmarter.com",
+  "web": "https://locatesmarter.com/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1586",
+  "name": "Lead Me Media LLC",
+  "email": "californiaregistry@leadmemedia.com",
+  "web": "https://leadmemedia.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1587",
+  "name": "Crisil Irvena US LLC",
+  "email": "privacy1@crisil.com",
+  "web": "https://www.crisil.com/content/crisilcom/en/home/crisil-privacy-notice.html",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1588",
+  "name": "App Science, Inc",
+  "email": "privacy@appscience.inc",
+  "web": "https://www.appscience.ai/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1589",
+  "name": "CITYDATA Inc.",
+  "email": "business@citydata.ai",
+  "web": "https://www.citydata.ai/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1594",
+  "name": "S&P Global Inc",
+  "email": "privacy@spglobal.com",
+  "web": "https://www.spglobal.com/en",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1595",
+  "name": "H1 Insights, Inc.",
+  "email": "inquiries@h1.co",
+  "web": "https://www.h1.co",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1597",
+  "name": "Plug Chargers LLC",
+  "email": "blakehogan@plug-industries.com",
+  "web": "https://www.plug-industries.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1598",
+  "name": "Claritas LLC",
+  "email": "rhonda.rich@claritas.com",
+  "web": "https://www.claritas.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1599",
+  "name": "ZipStorm, Inc.",
+  "email": "legal@seekout.com",
+  "web": "https://www.seekout.com/privacy/choices",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1605",
+  "name": "Kontext Data",
+  "email": "info@kontextdata.com",
+  "web": "https://www.kontextdata.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1606",
+  "name": "eLocal USA, LLC",
+  "email": "privacy@elocal.com",
+  "web": "https://www.elocal.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1607",
+  "name": "Podible Inc",
+  "email": "privacy@podscribe.com",
+  "web": "https://podscribe.com/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1616",
+  "name": "Aniline, Inc.",
+  "email": "jen@aniline.io",
+  "web": "https://salesassistiq.ai/about",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1618",
+  "name": "Opensend Inc",
+  "email": "privacy@opensend.com",
+  "web": "https://opensend.com/privacy-polic",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1619",
+  "name": "Skydeo Inc.",
+  "email": "privacy@skydeo.com",
+  "web": "https://skydeo.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1622",
+  "name": "Enlyft Inc.",
+  "email": "chirag@enlyft.com",
+  "web": "https://enlyft.com/tech/check-email;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1625",
+  "name": "New Mexico Data Insights",
+  "email": "privacy@eleris.com",
+  "web": "https://newmexicodatainsights.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1627",
+  "name": "PrivCo Holding Inc",
+  "email": "legal@privco.com",
+  "web": "https://www.privco.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1629",
+  "name": "Urban Science Applications, Inc.",
+  "email": "usdatabroker@urbanscience.com",
+  "web": "https://www.urbanscience.com/privacy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1631",
+  "name": "MobileFuse LLC",
+  "email": "privacy@mobilefuse.com",
+  "web": "https://mobilefuse.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1633",
+  "name": "GrowthCode, LLC",
+  "email": "jonathon@growthcode.io",
+  "web": "https://growthcode.io/do-not-sell-or-share-my-personal-information",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1643",
+  "name": "Dataman Group Inc",
+  "email": "dale@datamangroup.com",
+  "web": "https://www.datamangroup.com/privacy/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1653",
+  "name": "Draup, Inc.",
+  "email": "privacy@draup.com",
+  "web": "https://www.draup.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1659",
+  "name": "ZeroToOne.AI Inc.",
+  "email": "legal@zerotoone.ai",
+  "web": "https://www.zerotoone.ai/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1660",
+  "name": "R.L. Polk & Co.",
+  "email": "privacy@mobilityglobal.com",
+  "web": "https://www.mobiityglobal.com;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1664",
+  "name": "RevenueBase, Inc",
+  "email": "privacy@revenuebase.ai",
+  "web": "https://revenuebase.ai/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1666",
+  "name": "Quorum Analytics, LLC",
+  "email": "ccpa@quorum.us",
+  "web": "https://www.quorum.us/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1683",
+  "name": "Fog Data Science LLC",
+  "email": "privacy@fogdatascience.com",
+  "web": "https://www.fogdatascience.com/opt-out;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1715",
+  "name": "Voxtur Data Services",
+  "email": "chad.brown@benutech.com",
+  "web": "https://www.benutech.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1721",
+  "name": "Networx Systems Inc.",
+  "email": "privacy@networx.com",
+  "web": "https://www.networx.com/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1728",
+  "name": "Populi LLC",
+  "email": "populidrop@definitivehc.com",
+  "web": "https://www.definitivehc.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1730",
+  "name": "Monocl AB",
+  "email": "monocldrop@definitivehc.com",
+  "web": "https://account.monocl.com;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1733",
+  "name": "Sprout Social, Inc.",
+  "email": "dpo@sproutsocial.com",
+  "web": "https://sproutsocial.com/legal/privacy-policy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1744",
+  "name": "WURL, LLC",
+  "email": "dataprotection@wurl.com",
+  "web": "https://www.wurl.com/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1746",
+  "name": "DealMachine Operations Inc.",
+  "email": "support@dealmachine.com",
+  "web": "https://privacyrequest.dealmachine.com/remove;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1751",
+  "name": "Kind Skiptracing, Inc",
+  "email": "compliance@kindskiptracing.com",
+  "web": "https://kindskiptracing.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1752",
+  "name": "Quorum Data, Inc",
+  "email": "karl@quorum.inc",
+  "web": "https://quorum.inc/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1753",
+  "name": "Cox Automotive, Inc.",
+  "email": "consumer-privacy-ops@coxautoinc.com",
+  "web": "https://www.coxautoinc.com/privacy-statement/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1757",
+  "name": "LEAD ENHANCE LLC",
+  "email": "info@lead-enhance.com",
+  "web": "https://bathroom-remodel-today.com/privacy/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1758",
+  "name": "VIZIO Services, LLC",
+  "email": "privacy@vizio.com",
+  "web": "https://privacyportal-cdn.onetrust.com/dsarwebform/41aebd10-58ee-4c98-9dd5-aa66c9be664a/0099df9c-c0aa-4bf7-bd5f-7f4ff46768f6.html;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1762",
+  "name": "Captiv8 Inc.",
+  "email": "privacy@captiv8.io",
+  "web": "https://captiv8.io/policy/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1763",
+  "name": "Solar Connect, LLC",
+  "email": "legal@homeupgradepros.us",
+  "web": "https://www.bluefireleads.com/privacy-policy.php",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1766",
+  "name": "Social Catfish, LLC",
+  "email": "privacyrequests@socialcatfish.com",
+  "web": "https://socialcatfish.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1776",
+  "name": "Obra, Inc.",
+  "email": "hello@obrajobs.com",
+  "web": "https://www.obra.co",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1780",
+  "name": "AdSwapper Inc",
+  "email": "ops@adswapper.co",
+  "web": "https://www.toptopleads.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1782",
+  "name": "Delivr.ai Inc.",
+  "email": "gk@delivr.ai",
+  "web": "https://www.delivr.ai",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1827",
+  "name": "Peanuts SaaS Studio SAS",
+  "email": "valentin@findymail.com",
+  "web": "https://www.findymail.com/ccpa/",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1860",
+  "name": "Upwork, Inc.",
+  "email": "marketingtechnology@upwork.com",
+  "web": "https://www.upwork.com/legal#privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1861",
+  "name": "MobileMonkey, Inc",
+  "email": "invoices@customers.ai",
+  "web": "https://customers.ai/privacy-policy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1864",
+  "name": "Brightquery Inc",
+  "email": "dnguyen@brightquery.com",
+  "web": "https://brightquery.com/pages/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1869",
+  "name": "Lempire SAS",
+  "email": "privacy@lempire.co",
+  "web": "https://www.lemlist.com/legal/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1872",
+  "name": "MMS Inc",
+  "email": "privacy@mmslists.com",
+  "web": "https://www.mmslists.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1874",
+  "name": "LogicTree, Inc.",
+  "email": "marc@logictree.com",
+  "web": "https://www.data247.com/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1879",
+  "name": "Commercial Real Estate Exchange, Inc.",
+  "email": "privacy@crexi.com",
+  "web": "https://www.crexi.com;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1880",
+  "name": "SenioROI, LLC",
+  "email": "jack.marks@senioroi.com",
+  "web": "https://senioroi.com/privacy-request/;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1890",
+  "name": "Common Room, Inc.",
+  "email": "compliance@commonroom.io",
+  "web": "https://www.commonroom.io/privacy-policy;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1894",
+  "name": "Feedzai, Inc.",
+  "email": "privacy@feedzai.com",
+  "web": "https://www.feedzai.com/legal/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1907",
+  "name": "Haines & Co.",
+  "email": "awilliams@haines.com",
+  "web": "https://www.haines.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1923",
+  "name": "Alpine Digital Group, Inc.",
+  "email": "compliance@alpinedigitalgroup.com",
+  "web": "https://alpinedigitalgroup.com/privacy-rights",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1930",
+  "name": "B.I Science (2009) Ltd",
+  "email": "privacy@biscience.com",
+  "web": "https://biscience.com/privacy-policy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1931",
+  "name": "Urban Cyber Security Inc.",
+  "email": "privacy@urban-vpn.com",
+  "web": "https://www.urban-vpn.com/about-us/privacy",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1935",
+  "name": "BMG Services, LLC",
+  "email": "srumsey@bulldogmedia.com",
+  "web": "https://www.bulldogmediagroup.com;",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ },
+ {
+  "slug": "cppa-1940",
+  "name": "Tracerfy LLC",
+  "email": "compliance@tracerfy.com",
+  "web": "https://www.tracerfy.com",
+  "categories": "addresses,ads",
+  "language": "en",
+  "source": "cppa"
+ }
+]

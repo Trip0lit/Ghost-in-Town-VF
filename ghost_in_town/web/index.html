@@ -1,0 +1,2622 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghost-in-town</title>
+<style>
+:root {
+  --bg: #fdfdfb;
+  --sidebar: #fafaf7;
+  --panel: #ffffff;
+  --card: #f4f4f0;
+  --card-hover: #eeeee8;
+  --ink: #151514;
+  --muted: #6e6e68;
+  --muted-2: #9b9b94;
+  --line: #eaeae4;
+  --line-strong: #ddddD5;
+  --lime: #9be85e;
+  --lime-hover: #8be049;
+  --lime-soft: #edfbe0;
+  --lime-ink: #151514;
+  --ok: #22863a;
+  --ok-soft: #e7f6eb;
+  --warn: #b45309;
+  --warn-soft: #fef3e2;
+  --bad: #c81e1e;
+  --bad-soft: #fdecec;
+  --info: #1d4ed8;
+  --info-soft: #e8f0fe;
+  --dot-blue: #2563eb;
+  --dot-rose: #e11d48;
+  --dot-green: #22c55e;
+  --dot-amber: #f59e0b;
+  --radius-sm: 10px;
+  --radius: 16px;
+  --radius-lg: 20px;
+  --pill: 999px;
+  --shadow-float: 0 4px 20px rgba(21, 21, 20, .05), 0 1px 3px rgba(21, 21, 20, .04);
+  --shadow-card: 0 1px 2px rgba(21, 21, 20, .03);
+}
+[data-theme="dark"] {
+  --bg: #121211;
+  --sidebar: #161614;
+  --panel: #1b1b19;
+  --card: #22221f;
+  --card-hover: #292925;
+  --ink: #f3f3ef;
+  --muted: #a1a19a;
+  --muted-2: #73736d;
+  --line: #2a2a26;
+  --line-strong: #3a3a34;
+  --lime: #9be85e;
+  --lime-hover: #abf075;
+  --lime-soft: rgba(155, 232, 94, .14);
+  --lime-ink: #121211;
+  --ok: #6ee794;
+  --ok-soft: rgba(110, 231, 148, .13);
+  --warn: #fbbf24;
+  --warn-soft: rgba(251, 191, 36, .14);
+  --bad: #f87171;
+  --bad-soft: rgba(248, 113, 113, .14);
+  --info: #93c5fd;
+  --info-soft: rgba(147, 197, 253, .14);
+  --shadow-float: 0 6px 24px rgba(0, 0, 0, .35);
+  --shadow-card: none;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 14.5px/1.55 "Inter", "SF Pro Text", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- App Shell (Sidebar + Main) ---------- */
+.shell { display: grid; grid-template-columns: 248px minmax(0, 1fr); min-height: 100vh; }
+.sidebar {
+  background: var(--sidebar);
+  border-right: 1px solid var(--line);
+  padding: 18px 14px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+.brand-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2px 8px 4px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 15.5px;
+  letter-spacing: -.025em;
+  color: var(--ink);
+  cursor: pointer;
+}
+.brand-mark {
+  width: 28px; height: 28px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--bg);
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+.brand-mark svg { width: 16px; height: 16px; }
+.nav-group { display: flex; flex-direction: column; gap: 2px; }
+.nav-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+  padding: 0 10px 6px;
+}
+.nav-item {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  border-radius: 10px;
+  padding: 8px 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: left;
+  transition: background .12s ease, color .12s ease;
+}
+.nav-item:hover { background: var(--card); color: var(--ink); }
+.nav-item.active { background: var(--card-hover); color: var(--ink); font-weight: 600; }
+.nav-item .ico { width: 16px; height: 16px; display: inline-grid; place-items: center; flex: none; opacity: .78; }
+.nav-item.active .ico { opacity: 1; }
+.nav-item .ico svg { width: 15px; height: 15px; }
+.nav-item .cnt {
+  margin-left: auto;
+  font-size: 12.5px;
+  color: var(--muted-2);
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+}
+.nav-item.active .cnt { color: var(--muted); }
+.nav-item .cnt.alert {
+  background: var(--lime);
+  color: var(--lime-ink);
+  padding: 0 7px;
+  border-radius: var(--pill);
+  font-weight: 600;
+  font-size: 11.5px;
+  line-height: 18px;
+}
+.dot { width: 7px; height: 7px; border-radius: 50%; flex: none; display: inline-block; }
+.dot-blue { background: var(--dot-blue); }
+.dot-rose { background: var(--dot-rose); }
+.dot-green { background: var(--dot-green); }
+.dot-amber { background: var(--dot-amber); }
+.sidebar-foot {
+  margin-top: auto;
+  padding: 10px 10px 0;
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--muted-2);
+}
+
+/* ---------- Topbar + Workspace ---------- */
+.workspace { display: flex; flex-direction: column; min-width: 0; }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+  padding: 12px 32px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.topbar-spacer { flex: 1; }
+.avatar-pill {
+  width: 32px; height: 32px;
+  border-radius: 9px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 12.5px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.icon-btn {
+  width: 32px; height: 32px;
+  border-radius: 9px;
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.icon-btn:hover { color: var(--ink); background: var(--card); }
+.icon-btn svg { width: 15px; height: 15px; }
+.icon-btn.menu-btn { display: none; }
+
+main { width: 100%; max-width: 1120px; margin: 0 auto; padding: 28px 32px 72px; }
+
+/* ---------- Typography ---------- */
+h1 {
+  font-size: 28px;
+  font-weight: 750;
+  letter-spacing: -.035em;
+  line-height: 1.15;
+  margin: 0 0 6px;
+}
+h2 {
+  font-size: 16.5px;
+  font-weight: 700;
+  letter-spacing: -.02em;
+  margin: 0 0 10px;
+}
+h3 { font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--muted-2); margin: 16px 0 8px; }
+.sub { color: var(--muted); font-size: 14.5px; margin: 0 0 22px; }
+.hl {
+  background: var(--lime);
+  color: var(--lime-ink);
+  padding: 1px 10px 2px;
+  border-radius: 10px;
+  display: inline-block;
+}
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: var(--pill);
+  margin-bottom: 12px;
+}
+
+/* ---------- Omni Search Pill (Signature Model #1) ---------- */
+.omni-wrap { margin-bottom: 14px; position: relative; }
+.omni-results {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  background: var(--panel);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-float);
+  padding: 10px;
+  z-index: 30;
+  max-height: 420px;
+  overflow: auto;
+}
+.omni-group-title {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+  padding: 6px 10px 4px;
+}
+.omni-hit {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  border-radius: 10px;
+  padding: 8px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font: inherit;
+  color: var(--ink);
+  cursor: pointer;
+  text-align: left;
+}
+.omni-hit:hover { background: var(--card); }
+.seg {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--pill);
+  padding: 3px;
+}
+.seg button {
+  background: transparent;
+  border: 0;
+  border-radius: var(--pill);
+  padding: 6px 14px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 550;
+  color: var(--muted);
+  cursor: pointer;
+}
+.seg button:hover { color: var(--ink); }
+.seg button.active {
+  background: var(--panel);
+  color: var(--ink);
+  font-weight: 650;
+  box-shadow: 0 1px 2px rgba(21, 21, 20, .08);
+}
+.omni-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--panel);
+  border: 1px solid var(--line-strong);
+  border-radius: 18px;
+  padding: 12px 18px;
+  box-shadow: var(--shadow-float);
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.omni-box:focus-within { border-color: var(--ink); }
+.omni-box svg { width: 18px; height: 18px; color: var(--muted-2); flex: none; }
+.omni-box input {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--ink);
+  outline: none;
+  width: 100%;
+}
+.omni-box input::placeholder { color: var(--muted-2); font-weight: 400; }
+.omni-meta {
+  font-size: 13.5px;
+  color: var(--muted);
+  margin: 10px 4px 18px;
+}
+.quick-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+.dashed-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 14px;
+  border-radius: 12px;
+  border: 1px dashed var(--line-strong);
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 13.5px;
+  cursor: pointer;
+  transition: border-color .12s ease, color .12s ease, background .12s ease;
+}
+.dashed-pill:hover { border-color: var(--ink); color: var(--ink); background: var(--card); }
+
+/* ---------- Buttons ---------- */
+button.btn, a.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 550;
+  border: 1px solid var(--line-strong);
+  background: var(--panel);
+  color: var(--ink);
+  padding: 8px 15px;
+  border-radius: var(--pill);
+  cursor: pointer;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background .12s ease, border-color .12s ease, transform .08s ease;
+}
+button.btn:hover, a.btn:hover { background: var(--card); border-color: var(--muted-2); }
+button.btn:active { transform: translateY(1px); }
+button.primary, a.btn.primary {
+  background: var(--lime);
+  border-color: var(--lime);
+  color: var(--lime-ink);
+  font-weight: 650;
+}
+button.primary:hover, a.btn.primary:hover {
+  background: var(--lime-hover);
+  border-color: var(--lime-hover);
+}
+button.danger { color: var(--bad); border-color: color-mix(in srgb, var(--bad) 30%, var(--line)); }
+button:disabled { opacity: .48; cursor: default; transform: none; }
+button.small, a.btn.small { padding: 5px 12px; font-size: 12.5px; }
+.link {
+  background: none; border: 0; color: var(--ink); cursor: pointer;
+  padding: 0; font: inherit; font-weight: 600; text-align: left;
+  text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 3px;
+}
+.link:hover { text-decoration-color: var(--ink); }
+.link.small { font-size: 12.5px; font-weight: 500; color: var(--muted); }
+.link.small:hover { color: var(--ink); }
+a { color: var(--ink); text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
+a:hover { text-decoration-color: var(--ink); }
+
+/* ---------- Panels, Editorial Cards & Tiles ---------- */
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow-card);
+}
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.tile {
+  background: var(--card);
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  padding: 15px 16px;
+  transition: background .12s ease, border-color .12s ease;
+}
+.tile:hover { background: var(--card-hover); border-color: var(--line); }
+.tile .l {
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+  margin-bottom: 8px;
+}
+.tile .n {
+  font-size: 28px;
+  font-weight: 750;
+  letter-spacing: -.03em;
+  line-height: 1.05;
+  font-variant-numeric: tabular-nums;
+}
+.tile .bar-note {
+  margin-top: 8px;
+  padding-left: 8px;
+  border-left: 2px solid var(--lime);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.save-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+.save-card {
+  background: var(--card);
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  cursor: pointer;
+  transition: background .12s ease, border-color .12s ease, transform .12s ease;
+}
+.save-card:hover { background: var(--card-hover); border-color: var(--line-strong); transform: translateY(-1px); }
+.save-card .meta-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+}
+.save-card .title { font-size: 15px; font-weight: 650; letter-spacing: -.015em; color: var(--ink); }
+.save-card .note {
+  padding-left: 10px;
+  border-left: 2.5px solid var(--lime);
+  font-size: 13px;
+  color: var(--muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.save-card.warn .note { border-left-color: var(--dot-amber); }
+.save-card.bad .note { border-left-color: var(--dot-rose); }
+.save-card.info .note { border-left-color: var(--dot-blue); }
+
+.grid { display: grid; gap: 16px; }
+.cols-2 { grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); }
+.kpi-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 18px; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+
+/* ---------- Forms & Controls ---------- */
+input, select, textarea {
+  font: inherit;
+  font-size: 14px;
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  padding: 8px 12px;
+  width: 100%;
+  transition: border-color .12s ease;
+}
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--ink); }
+textarea { min-height: 76px; resize: vertical; }
+input[type=checkbox] { width: 16px; height: 16px; accent-color: var(--ink); cursor: pointer; }
+label.f { display: block; margin-bottom: 14px; }
+label.f > span { display: block; font-size: 12.5px; font-weight: 550; color: var(--muted); margin-bottom: 5px; }
+fieldset {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px 20px 8px;
+  margin: 0 0 16px;
+  background: var(--panel);
+}
+legend { font-weight: 700; font-size: 14px; letter-spacing: -.01em; padding: 0 8px; }
+
+/* ---------- Badges, Lists, Tables ---------- */
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.hint { font-size: 13px; color: var(--muted); }
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  padding: 2px 9px;
+  border-radius: var(--pill);
+  white-space: nowrap;
+  font-weight: 600;
+}
+.s-sent, .s-reminded { background: var(--info-soft); color: var(--info); }
+.s-replied { background: var(--warn-soft); color: var(--warn); }
+.s-done { background: var(--lime-soft); color: var(--ok); }
+.s-no_response, .s-bounced { background: var(--bad-soft); color: var(--bad); }
+.s-none { background: var(--card); color: var(--muted); }
+.m-todo { background: var(--warn-soft); color: var(--warn); }
+.m-id_wall { background: var(--bad-soft); color: var(--bad); }
+.m-done { background: var(--lime-soft); color: var(--ok); }
+.m-ignored { background: var(--card); color: var(--muted); }
+
+.banner {
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  margin-bottom: 18px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border: 1px solid var(--line);
+}
+.banner.warn { background: var(--warn-soft); color: var(--warn); border-color: color-mix(in srgb, var(--warn) 22%, transparent); }
+.banner.info { background: var(--lime-soft); color: var(--ink); border-color: color-mix(in srgb, var(--lime) 50%, transparent); }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--muted-2);
+  font-weight: 650;
+  position: sticky;
+  top: 0;
+  background: var(--panel);
+  z-index: 2;
+}
+tr:last-child td { border-bottom: 0; }
+tbody tr:hover td { background: color-mix(in srgb, var(--card) 55%, transparent); }
+tr.off td { opacity: .48; }
+tr.mb-group td { background: var(--sidebar); font-size: 12.5px; font-weight: 700; padding: 11px 12px 7px; letter-spacing: -.01em; }
+tr.mb-group .hint { font-weight: 400; }
+tr.sensitive > td:first-child { box-shadow: inset 3px 0 0 var(--dot-amber); }
+.table-wrap { overflow: auto; max-height: 68vh; border-radius: 12px; }
+
+.list { list-style: none; margin: 0; padding: 0; }
+.list li { padding: 11px 0; border-bottom: 1px solid var(--line); display: flex; gap: 10px; align-items: baseline; }
+.list li:last-child { border-bottom: 0; }
+.list .grow { flex: 1; min-width: 0; }
+.list li.sel { background: var(--card); border-radius: 10px; padding: 11px 10px; margin: 0 -10px; border-bottom-color: transparent; }
+.ellipsis { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.empty { color: var(--muted-2); padding: 12px 0; font-size: 14px; }
+
+/* ---------- Thread & Logs ---------- */
+.split { display: grid; grid-template-columns: minmax(280px, 360px) 1fr; gap: 18px; align-items: start; }
+.thread { display: flex; flex-direction: column; gap: 12px; }
+.msg {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px 16px;
+  background: var(--bg);
+}
+.msg.out { border-left: 3px solid var(--lime); }
+.msg.in { border-left: 3px solid var(--dot-amber); background: var(--panel); }
+.msg.bounce { border-left: 3px solid var(--dot-rose); background: var(--bad-soft); }
+.msg.manual { border-left: 3px solid var(--ok); }
+.action-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--lime);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  margin-bottom: 16px;
+}
+.action-card.warn { border-left-color: var(--dot-amber); }
+.action-card.bad { border-left-color: var(--dot-rose); }
+.action-card.info { border-left-color: var(--dot-blue); }
+.action-card.ok { border-left-color: var(--ok); }
+.action-kicker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+  margin-bottom: 4px;
+}
+.action-title { font-size: 16px; font-weight: 700; letter-spacing: -.015em; margin: 0 0 6px; }
+.action-desc { font-size: 13.5px; color: var(--muted); margin: 0 0 12px; line-height: 1.5; }
+.action-summary {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  margin: 8px 0 12px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.action-steps { margin: 0 0 12px; padding-left: 18px; font-size: 13.5px; color: var(--muted); }
+.action-steps li { margin-bottom: 3px; }
+.msg header { all: unset; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 6px; }
+.msg .meta { color: var(--muted); font-size: 12.5px; }
+.msg pre {
+  white-space: pre-wrap; word-wrap: break-word; margin: 8px 0 0;
+  font: 13.5px/1.55 inherit; max-height: 280px; overflow: auto;
+}
+pre.out {
+  white-space: pre-wrap; word-wrap: break-word; background: var(--card); border-radius: 12px;
+  padding: 14px; margin: 0; font: 12.5px/1.55 ui-monospace, SFMono-Regular, Consolas, monospace;
+  max-height: 360px; overflow: auto;
+}
+details summary { cursor: pointer; color: var(--muted); font-size: 13px; font-weight: 550; }
+details summary:hover { color: var(--ink); }
+
+.shield {
+  display: inline-flex; align-items: center; gap: 4px; font-size: 11.5px; font-weight: 600;
+  color: var(--warn); background: var(--warn-soft); border-radius: var(--pill);
+  padding: 2px 8px 2px 6px; vertical-align: 1px; cursor: help; white-space: nowrap;
+}
+.shield svg { width: 12px; height: 12px; flex: none; }
+
+/* ---------- Infobulle riche au survol (popover) ---------- */
+.help-pop-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.help-pop-trigger {
+  text-decoration: underline dotted var(--muted-2);
+  text-underline-offset: 3px;
+  font-weight: 550;
+}
+.help-q {
+  display: inline-grid;
+  place-items: center;
+  width: 16px; height: 16px;
+  border-radius: 50%;
+  background: var(--card-2);
+  border: 1px solid var(--line-strong);
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: help;
+}
+.help-pop {
+  position: absolute;
+  left: 0;
+  top: calc(100% + 10px);
+  z-index: 45;
+  width: min(460px, calc(100vw - 48px));
+  background: var(--panel);
+  color: var(--ink);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-float);
+  padding: 16px 18px;
+  font-size: 13px;
+  line-height: 1.5;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-4px);
+  transition: opacity .14s ease, transform .14s ease, visibility .14s ease;
+  pointer-events: none;
+}
+.help-pop::before {
+  content: "";
+  position: absolute;
+  left: 0; right: 0;
+  top: -14px;
+  height: 14px;
+}
+.help-pop-wrap:hover .help-pop,
+.help-pop-wrap:focus-within .help-pop {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+.help-pop h4 {
+  margin: 0 0 4px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -.01em;
+}
+.help-pop p, .help-pop ol { margin: 0 0 10px; color: var(--muted); }
+.help-pop ol { padding-left: 18px; }
+.help-pop li { margin-bottom: 3px; }
+.help-pop .pop-sec {
+  padding-top: 10px;
+  margin-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.help-pop .pop-cmd {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 6px 9px;
+  margin: 6px 0 8px;
+}
+.help-pop .pop-cmd code {
+  flex: 1;
+  font-size: 11.5px;
+  background: transparent;
+  padding: 0;
+  word-break: break-all;
+}
+
+.status-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; background: var(--line-strong); }
+.status-dot.on { background: var(--lime); box-shadow: 0 0 0 4px var(--lime-soft); animation: pulse 1.2s infinite; }
+@keyframes pulse { 50% { opacity: .4; } }
+
+dialog {
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  background: var(--panel);
+  color: var(--ink);
+  width: min(740px, calc(100% - 32px));
+  padding: 22px;
+  box-shadow: var(--shadow-float);
+}
+dialog::backdrop { background: rgba(21, 21, 20, .42); backdrop-filter: blur(4px); }
+
+.toast {
+  position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%);
+  background: var(--ink); color: var(--bg);
+  padding: 10px 18px; border-radius: var(--pill); font-size: 13.5px; font-weight: 550;
+  z-index: 60; max-width: calc(100% - 32px); box-shadow: var(--shadow-float);
+}
+.hidden { display: none !important; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 960px) {
+  .shell { grid-template-columns: 1fr; }
+  .sidebar {
+    position: fixed; left: 0; top: 0; bottom: 0; width: 260px; z-index: 40;
+    transform: translateX(-105%); transition: transform .2s ease; box-shadow: var(--shadow-float);
+  }
+  .sidebar.open { transform: translateX(0); }
+  .icon-btn.menu-btn { display: inline-grid; }
+  .topbar { padding: 12px 16px; }
+  main { padding: 20px 16px 60px; }
+  .split { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .two { grid-template-columns: 1fr; }
+  h1 { font-size: 24px; }
+}
+</style>
+</head>
+<body>
+<div class="shell">
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="brand-row">
+      <div class="brand" data-view="dashboard">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 20V10a7 7 0 0 1 14 0v10l-2.3-1.6L14.3 20 12 18.4 9.7 20l-2.4-1.6z"/>
+            <circle cx="9.5" cy="10.5" r=".9" fill="currentColor"/><circle cx="14.5" cy="10.5" r=".9" fill="currentColor"/>
+          </svg>
+        </span>
+        Ghost-in-town
+      </div>
+    </div>
+
+    <div id="nav" style="display:flex;flex-direction:column;gap:16px">
+      <div class="nav-group">
+        <button class="nav-item active" data-view="dashboard">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>
+          Tableau de bord
+        </button>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-label">Data brokers</div>
+        <button class="nav-item" data-view="brokers">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg></span>
+          Catalogue <span class="cnt" id="nav-cnt-brokers"></span>
+        </button>
+        <button class="nav-item" data-view="requests" data-scope="brokers">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+          Suivi brokers <span class="cnt" id="nav-cnt-req-brokers"></span>
+        </button>
+        <button class="nav-item" data-view="reports" data-scope="brokers">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14v4"/><path d="M12 10v8"/><path d="M17 6v12"/></svg></span>
+          Bilans brokers
+        </button>
+        <button class="nav-item" data-filter="manual_todo" data-scope="brokers">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
+          À faire soi-même <span class="cnt" id="side-manual">0</span>
+        </button>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-label">Ma boîte mail</div>
+        <button class="nav-item" data-view="mailbox">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+          Analyse &amp; sélection <span class="cnt" id="nav-cnt-mailbox"></span>
+        </button>
+        <button class="nav-item" data-view="requests" data-scope="mailbox">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+          Suivi boîte mail <span class="cnt" id="nav-cnt-req-mailbox"></span>
+        </button>
+        <button class="nav-item" data-view="reports" data-scope="mailbox">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14v4"/><path d="M12 10v8"/><path d="M17 6v12"/></svg></span>
+          Bilan boîte mail
+        </button>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-label">À traiter · Tous</div>
+        <button class="nav-item" data-filter="replied" data-scope="all">Réponses à lire <span class="cnt" id="side-replied">0</span></button>
+        <button class="nav-item" data-filter="bounced" data-scope="all">Rebonds / vrai mail <span class="cnt" id="side-bounced">0</span></button>
+        <button class="nav-item" data-filter="no_response" data-scope="all">Plaintes CNIL <span class="cnt" id="side-cnil">0</span></button>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-label">Statuts · Tous</div>
+        <button class="nav-item" data-filter="done" data-scope="all"><span class="dot dot-green"></span> Terminées <span class="cnt" id="side-done">0</span></button>
+        <button class="nav-item" data-filter="sent" data-scope="all"><span class="dot dot-blue"></span> En attente <span class="cnt" id="side-waiting">0</span></button>
+        <button class="nav-item" data-filter="replied" data-scope="all"><span class="dot dot-amber"></span> En discussion <span class="cnt" id="side-disc">0</span></button>
+        <button class="nav-item" data-filter="bounced" data-scope="all"><span class="dot dot-rose"></span> En échec <span class="cnt" id="side-fail">0</span></button>
+      </div>
+
+      <div class="nav-group">
+        <button class="nav-item" data-view="settings">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span>
+          Paramètres
+        </button>
+      </div>
+    </div>
+
+    <div class="sidebar-foot">
+      <span id="app-ver">RGPD · Local</span>
+      <span id="side-last">—</span>
+    </div>
+  </aside>
+
+  <!-- WORKSPACE -->
+  <div class="workspace">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" id="btn-menu" title="Menu" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <span class="status-dot" id="run-dot"></span>
+      <span class="hint" id="top-status" style="font-size:13px">Prêt</span>
+      <div class="topbar-spacer"></div>
+      <button class="btn small" id="btn-check" title="Lit les réponses et rebonds et les range dans votre libellé sans rien envoyer">Relever &amp; ranger</button>
+      <button class="btn small primary" id="btn-run" title="Relève les réponses et envoie jusqu'à votre limite quotidienne">Lancer maintenant →</button>
+      <button class="icon-btn" id="btn-theme" title="Basculer thème clair / sombre" aria-label="Thème">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="avatar-pill" id="user-avatar" data-goto="settings" title="Paramètres">G</button>
+    </header>
+
+    <main>
+      <!-- TABLEAU DE BORD -->
+      <section id="view-dashboard">
+        <div class="omni-wrap">
+          <div class="omni-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="omni-search" autocomplete="off" placeholder="Rechercher partout : un fil, une entreprise de votre boîte mail ou un broker…">
+          </div>
+          <div id="omni-results" class="omni-results hidden"></div>
+          <p class="omni-meta" id="last-run">Chargement de votre activité…</p>
+        </div>
+
+        <div class="quick-bar">
+          <button class="dashed-pill" data-goto="mailbox">+ Analyser ma boîte mail</button>
+          <button class="dashed-pill" data-goto="brokers">+ Ajouter une entreprise</button>
+        </div>
+
+        <div id="setup-banner" class="banner warn hidden">
+          <span><strong>Configuration à terminer.</strong> Renseignez votre identité et votre accès email pour commencer.</span>
+          <button class="btn small primary" data-goto="settings">Ouvrir les paramètres →</button>
+        </div>
+
+        <div style="margin-bottom:20px">
+          <h1 id="hello">Vos données, <span class="hl">enfin</span> sous contrôle</h1>
+        </div>
+
+        <div class="tiles" id="tiles"></div>
+
+        <div style="margin-bottom:24px">
+          <h2>À faire maintenant</h2>
+          <p class="hint" style="margin:-4px 0 14px">Réponses prioritaires, adresses en rebond à réparer, plaintes CNIL et démarches manuelles.</p>
+          <div id="todo"></div>
+        </div>
+
+        <div style="margin-bottom:24px">
+          <h2>Activité récente</h2>
+          <p class="hint" style="margin:-4px 0 14px">Les derniers échanges enregistrés avec les entreprises.</p>
+          <div class="save-cards" id="recent"></div>
+        </div>
+
+        <div class="panel">
+          <details id="run-details">
+            <summary><strong>Journal du dernier passage</strong></summary>
+            <pre class="out" id="run-output" style="margin-top:10px">—</pre>
+          </details>
+        </div>
+      </section>
+
+      <!-- MA BOÎTE MAIL -->
+      <section id="view-mailbox" class="hidden">
+        <span class="kicker">✦ Analyse locale · En-têtes uniquement</span>
+        <h1>Ma boîte mail</h1>
+        <p class="sub">Retrouvez les entreprises qui ont votre adresse à partir de vos en-têtes IMAP (expéditeur, objet, date, lien de désinscription).</p>
+        <div id="mb-setup" class="banner warn hidden">
+          <span><strong>Accès email à configurer.</strong> L'analyse utilise le même accès que les demandes.</span>
+          <button class="btn small primary" data-goto="settings">Ouvrir les paramètres →</button>
+        </div>
+        <div class="panel" style="margin-bottom:16px">
+          <h2>1. Analyser la boîte</h2>
+          <div class="row">
+            <label class="row hint" style="gap:6px">Emails à lire
+              <select id="mb-limit" style="width:auto"><option value="0">Tous</option><option value="20000">Les 20 000 plus récents</option><option value="5000">Les 5 000 plus récents</option><option value="1000">Les 1 000 plus récents</option></select></label>
+            <button class="btn primary" id="mb-scan">Analyser ma boîte mail →</button>
+            <span class="hint" id="mb-job"></span>
+          </div>
+          <p class="hint" id="mb-last" style="margin:10px 0 0"></p>
+        </div>
+
+        <div class="panel" style="margin-bottom:16px">
+          <h2>2. Choisir les entreprises à contacter</h2>
+          <p class="hint" style="margin-top:-4px">Cochez <strong>Contacter</strong> pour envoyer la demande d'effacement (art. 17 et 21 RGPD).
+            Cochez <strong>Garder</strong> pour vos comptes à conserver. Les comptes marqués <span class="shield"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V6z"/></svg>Sensible</span> ne sont jamais cochés d'office.</p>
+          <div class="row" style="margin-bottom:10px">
+            <input id="mb-search" placeholder="Rechercher un nom ou un domaine…" style="flex:1;min-width:200px">
+            <select id="mb-filter" style="width:auto">
+              <option value="all">Toutes</option><option value="todo">À contacter</option><option value="forte">Compte : probabilité forte</option>
+              <option value="moyenne">Compte : probabilité moyenne</option><option value="faible">Probabilité faible</option>
+              <option value="sensitive">Sensibles</option>
+              <option value="keep">Gardées</option><option value="added">Déjà ajoutées ou contactées</option></select>
+            <select id="mb-sector" style="width:auto"><option value="">Toutes les catégories</option></select>
+            <select id="mb-age" style="width:auto">
+              <option value="">Toutes dates</option>
+              <option value="dormant2">Dormants (&gt; 2 ans)</option>
+              <option value="dormant1">Anciens (&gt; 1 an)</option>
+              <option value="recent6">Récents (&lt; 6 mois)</option>
+            </select>
+            <button class="btn small" id="mb-all-on">Cocher les affichées</button>
+            <button class="btn small" id="mb-all-off">Décocher</button>
+          </div>
+          <p class="hint" id="mb-count"></p>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Contacter</th><th>Garder</th><th>Entreprise</th><th>Emails</th><th>Compte probable</th><th>Adresse de contact</th><th>État</th></tr></thead>
+            <tbody id="mb-rows"></tbody></table></div>
+        </div>
+
+        <div class="panel" style="margin-bottom:16px;border-color:var(--lime)">
+          <h2>3. Valider l'envoi</h2>
+          <p id="mb-summary"></p>
+          <p class="hint" id="mb-job3" style="margin-top:-6px"></p>
+          <details style="margin:8px 0 12px"><summary>Voir le courrier envoyé</summary><pre class="out" id="mb-letter" style="margin-top:8px"></pre></details>
+          <div class="row"><input id="mb-confirm" placeholder="Tapez VALIDER" style="width:200px"><button class="btn primary" id="mb-add">Ajouter les entreprises cochées →</button></div>
+        </div>
+
+        <div class="panel" id="mb-fu-panel" style="margin-bottom:16px">
+          <h2>4. Suivi des demandes envoyées <span class="hint" id="mb-fu-count" style="font-weight:400"></span></h2>
+          <p class="hint" style="margin-top:-4px">Entreprises validées depuis votre boîte mail : réponses reçues, rebonds à corriger et prochaines relances.</p>
+          <div id="mb-followup"></div>
+        </div>
+
+        <div class="panel" style="margin-bottom:16px">
+          <h2>5. Se désinscrire des newsletters</h2>
+          <p class="hint" style="margin-top:-4px"><strong>Automatique</strong> : lien officiel « en un clic » ou email de désinscription. <strong>Lien</strong> : page web à ouvrir vous-même.</p>
+          <div class="row" style="margin-bottom:10px"><button class="btn small" id="mb-nl-all">Cocher toutes les automatiques</button><button class="btn small" id="mb-nl-none">Tout décocher</button></div>
+          <div class="table-wrap"><table>
+            <thead><tr><th></th><th>Expéditeur</th><th>Newsletters</th><th>Méthode</th><th>Résultat</th></tr></thead>
+            <tbody id="mb-nl-rows"></tbody></table></div>
+          <div class="row" style="margin-top:12px"><input id="mb-nl-confirm" placeholder="Tapez VALIDER" style="width:200px"><button class="btn primary" id="mb-nl-go">Se désinscrire →</button></div>
+        </div>
+
+        <div class="panel">
+          <h2>6. Comptes à supprimer vous-même <span class="hint" id="mb-acc-count" style="font-weight:400"></span></h2>
+          <p class="hint" style="margin-top:-4px">Services où un compte a très probablement été créé. Le plus rapide reste souvent de s'y connecter et de fermer le compte.</p>
+          <div class="row" style="margin-bottom:10px">
+            <select id="mb-acc-sector" style="width:auto"><option value="">Toutes les catégories</option></select>
+            <button class="btn small" id="mb-dl-csv">Télécharger (Excel)</button>
+            <button class="btn small" id="mb-dl-md">Télécharger (liste à cocher)</button>
+          </div>
+          <p id="mb-google" class="hint"></p>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Fait</th><th>Service</th><th>Probabilité</th><th>Indices</th><th>Supprimer</th><th>Demande RGPD</th></tr></thead>
+            <tbody id="mb-acc-rows"></tbody></table></div>
+        </div>
+      </section>
+
+      <!-- BROKERS -->
+      <section id="view-brokers" class="hidden">
+        <h1>Brokers &amp; démarches</h1>
+        <p class="sub">Activez ou désactivez les entreprises à contacter. Les ajouts vérifiés FR/B2B partent en priorité.</p>
+        <div class="banner warn" id="risk-banner">
+          <span><strong>⚠ Entreprises marquées « compte ».</strong> Elles proposent un service grand public : désactivées par défaut pour éviter de supprimer un compte actif.</span>
+          <button class="btn small" id="risk-show">Voir ces entreprises</button>
+        </div>
+        <div class="panel" id="manual-panel" style="margin-bottom:16px">
+          <h2>À faire soi-même <span class="hint" id="m-count" style="font-weight:400"></span></h2>
+          <p class="hint" style="margin-top:-4px">Démarches essentielles France (Bloctel, Liste Robinson, PagesJaunes…) et entreprises imposant un formulaire ou un courrier.</p>
+          <ul class="list" id="manual-list"></ul>
+          <details style="margin-top:12px"><summary>+ Ajouter une démarche manuelle (formulaire ou courrier)</summary>
+            <div class="two" style="margin-top:12px">
+              <label class="f"><span>Entreprise</span><input id="mt-name" placeholder="Exemple SAS"></label>
+              <label class="f"><span>Type</span><select id="mt-medium"><option value="webform">Formulaire web</option><option value="letter">Courrier postal</option></select></label>
+              <label class="f"><span>Lien du formulaire</span><input id="mt-url" placeholder="https://…"></label>
+              <label class="f"><span>Adresse postale (courrier)</span><textarea id="mt-address" style="min-height:44px"></textarea></label>
+            </div>
+            <button class="btn small primary" id="mt-add">Ajouter la démarche</button>
+          </details>
+        </div>
+        <div class="panel" style="margin-bottom:16px">
+          <div class="row">
+            <input id="b-search" placeholder="Rechercher un nom, un email, une catégorie…" style="flex:1;min-width:220px">
+            <select id="b-filter" style="width:auto">
+              <option value="all">Toutes</option>
+              <option value="on">Activées</option>
+              <option value="off">Désactivées</option>
+              <option value="fr">Françaises</option>
+              <option value="eu">Pack UE</option>
+              <option value="cppa">Pack CPPA (US)</option>
+              <option value="platform">Grandes plateformes</option>
+              <option value="custom">Mes ajouts</option>
+              <option value="contacted">Déjà contactées</option>
+              <option value="risk">⚠ Peuvent supprimer un compte</option>
+            </select>
+            <button class="btn small" id="b-all-on">Activer les affichées</button>
+            <button class="btn small" id="b-all-off">Désactiver les affichées</button>
+          </div>
+          <p class="hint" id="b-count" style="margin:10px 0 0"></p>
+        </div>
+        <div class="panel table-wrap" style="margin-bottom:16px;padding:0">
+          <table>
+            <thead><tr><th style="width:80px">Actif</th><th>Entreprise</th><th>Email</th><th>Catégories</th><th>Statut</th></tr></thead>
+            <tbody id="b-rows"></tbody>
+          </table>
+        </div>
+        <div class="panel">
+          <h2>Ajouter une entreprise</h2>
+          <div class="two">
+            <label class="f"><span>Nom</span><input id="n-name" placeholder="Exemple SAS"></label>
+            <label class="f"><span>Email du DPO / service données personnelles</span><input id="n-email" placeholder="dpo@exemple.fr"></label>
+            <label class="f"><span>Site web (facultatif)</span><input id="n-web" placeholder="https://exemple.fr"></label>
+            <label class="f"><span>Langue du courrier</span><select id="n-lang"><option value="fr">Français</option><option value="en">Anglais</option></select></label>
+          </div>
+          <button class="btn primary" id="n-add">Ajouter →</button>
+        </div>
+      </section>
+
+      <!-- SUIVI -->
+      <section id="view-requests" class="hidden">
+        <div class="row" style="justify-content:space-between;align-items:flex-end;margin-bottom:18px">
+          <div>
+            <h1 id="req-title">Suivi des échanges</h1>
+            <p class="sub" id="req-sub" style="margin:0">Consultez chaque fil, répondez directement avec un modèle juridique, ou réparez une adresse invalide.</p>
+          </div>
+          <div class="seg" id="req-scope-seg">
+            <button data-rscope="all">Tous</button>
+            <button data-rscope="brokers" class="active">Data brokers</button>
+            <button data-rscope="mailbox">Ma boîte mail</button>
+          </div>
+        </div>
+        <div class="split">
+          <div class="panel">
+            <div class="row" style="margin-bottom:10px">
+              <input id="r-search" placeholder="Rechercher…" style="flex:1">
+              <select id="r-filter" style="width:auto">
+                <option value="">Tous</option><option value="queued">En file d'attente</option><option value="sent">En attente</option><option value="reminded">Relancées</option>
+                <option value="replied">Réponse reçue</option><option value="done">Terminées</option>
+                <option value="no_response">Sans réponse</option><option value="bounced">Adresse invalide</option>
+                <option value="manual_todo">À faire soi-même</option><option value="manual_done">Démarches faites</option>
+              </select>
+            </div>
+            <ul class="list" id="r-list" style="max-height:72vh;overflow:auto;padding:0 10px"></ul>
+          </div>
+          <div id="thread-panel" class="panel">
+            <p class="empty">Sélectionnez une entreprise pour afficher l'historique des échanges.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- BILANS -->
+      <section id="view-reports" class="hidden">
+        <div class="row" style="justify-content:space-between;align-items:flex-end;margin-bottom:18px">
+          <div>
+            <h1 id="rep-title">Bilans mensuels</h1>
+            <p class="sub" id="rep-sub" style="margin:0">Suivez l'avancement mois par mois pour vos brokers, votre boîte mail ou l'ensemble.</p>
+          </div>
+          <div class="seg" id="rep-scope-seg">
+            <button data-mscope="all">Global</button>
+            <button data-mscope="brokers" class="active">Data brokers</button>
+            <button data-mscope="mailbox">Ma boîte mail</button>
+          </div>
+        </div>
+        <div class="row" style="margin-bottom:18px">
+          <select id="m-select" style="width:auto"></select>
+          <button class="btn small" id="m-copy">Copier le bilan texte</button>
+        </div>
+        <div id="report"></div>
+      </section>
+
+      <!-- PARAMETRES -->
+      <section id="view-settings" class="hidden">
+        <h1>Paramètres</h1>
+        <p class="sub">Tout reste stocké localement sur votre ordinateur (`config.toml` et Gestionnaire d'identification Windows).</p>
+        <form id="settings-form" autocomplete="off">
+          <fieldset>
+            <legend>Votre identité</legend>
+            <p class="hint">N'indiquez que les éléments que les brokers d'adresses/crédit sont susceptibles de détenir.</p>
+            <div class="two">
+              <label class="f"><span>Nom complet *</span><input name="identity.full_name" required></label>
+              <label class="f"><span>Email *</span><input name="identity.email" type="email" required></label>
+              <label class="f"><span>Adresse postale</span><input name="identity.address"></label>
+              <label class="f"><span>Téléphone</span><input name="identity.phone"></label>
+              <label class="f"><span>Anciennes adresses email (une par ligne)</span><textarea name="identity.other_emails"></textarea></label>
+              <label class="f"><span>Anciennes adresses postales (une par ligne)</span><textarea name="identity.former_addresses"></textarea></label>
+              <label class="f"><span>Date de naissance (déconseillé sauf nécessité)</span><input name="identity.birth_date"></label>
+            </div>
+            <label class="row" style="margin:6px 0 12px"><input type="checkbox" name="identity.minimize_for_ads">
+              Minimiser mes données pour les régies publicitaires et Ma boîte mail (envoyer uniquement nom + email, sans adresse postale ni téléphone)</label>
+          </fieldset>
+          <fieldset>
+            <legend>Accès email</legend>
+            <div class="hint" style="margin:0 0 14px">Gmail : créez un
+              <span class="help-pop-wrap" tabindex="0">
+                <a class="help-pop-trigger" href="https://myaccount.google.com/apppasswords" target="_blank" rel="noopener noreferrer">mot de passe d'application</a><span class="help-q" aria-hidden="true">?</span>
+                <div class="help-pop" role="tooltip">
+                  <h4>1. Qu'est-ce qu'un mot de passe d'application ?</h4>
+                  <p>C'est un <strong>code unique de 16 lettres</strong> généré par Google uniquement pour Ghost-in-town. Vous ne donnez jamais votre vrai mot de passe Gmail, et vous pouvez le révoquer en 1 clic à tout moment.</p>
+
+                  <div class="pop-sec">
+                    <h4>2. Comment le créer sur Gmail ?</h4>
+                    <ol>
+                      <li>Activez la <strong>validation en 2 étapes</strong> sur votre compte Google (obligatoire).</li>
+                      <li>Ouvrez <a href="https://myaccount.google.com/apppasswords" target="_blank" rel="noopener noreferrer">myaccount.google.com/apppasswords ↗</a>, nommez-le <code>Ghost-in-town</code> puis cliquez sur <strong>Créer</strong>.</li>
+                      <li>Copiez le code de 16 lettres affiché.</li>
+                    </ol>
+                  </div>
+
+                  <div class="pop-sec">
+                    <h4>3. Comment le chiffrer sur votre ordinateur (recommandé) ?</h4>
+                    <p>Pour éviter de le stocker en clair dans <code>config.toml</code>, enregistrez-le dans le coffre chiffré de votre système :</p>
+                    <p style="margin-bottom:4px"><strong>Sur Windows</strong> (Gestionnaire d'identification · chiffré DPAPI) :</p>
+                    <ol style="margin-bottom:6px">
+                      <li>Menu Démarrer → <strong>Gestionnaire d'identification</strong> → <strong>Informations d'identification Windows</strong> → <strong>Ajouter des informations d'identification génériques</strong>.</li>
+                      <li>Adresse : <code>Ghost-in-town</code> · Utilisateur : votre Gmail · Mot de passe : le code de 16 lettres.</li>
+                    </ol>
+                    <div class="pop-cmd">
+                      <code id="pw-cmdkey">cmdkey /generic:Ghost-in-town /user:votre@gmail.com /pass</code>
+                      <button type="button" class="btn small" id="pw-copy-cmd">Copier</button>
+                    </div>
+                    <p style="margin:8px 0 4px"><strong>Sur macOS</strong> (Trousseau d'accès / Keychain · chiffré par votre session) :</p>
+                    <ol style="margin-bottom:6px">
+                      <li>Ouvrez le <strong>Terminal</strong> et collez cette commande (le code vous sera demandé sans s'afficher) :</li>
+                    </ol>
+                    <div class="pop-cmd">
+                      <code id="pw-mac-cmd">security add-generic-password -U -s Ghost-in-town -a votre@gmail.com -w</code>
+                      <button type="button" class="btn small" id="pw-copy-mac">Copier</button>
+                    </div>
+                    <p style="margin:0">Si un mot de passe était déjà dans <code>config.toml</code>, cliquez ensuite sur <em>effacer de config.toml</em> : Ghost-in-town le lira automatiquement depuis le coffre chiffré Windows ou macOS.</p>
+                  </div>
+                </div>
+              </span>
+              et rangez-le idéalement dans le <strong>gestionnaire d'identification Windows</strong> (adresse <code>Ghost-in-town</code>).</div>
+            <div class="two">
+              <label class="f"><span>Identifiant (adresse Gmail) *</span><input name="mail.username"></label>
+              <label class="f"><span>Mot de passe d'application <em id="pw-state"></em> <button type="button" class="link small hidden" id="pw-clear">effacer de config.toml</button></span><input name="mail.password" type="password" placeholder="laisser vide pour ne pas changer"></label>
+            </div>
+            <details style="margin-bottom:12px"><summary>Serveurs (autre fournisseur que Gmail)</summary>
+              <div class="two" style="margin-top:10px">
+                <label class="f"><span>Serveur SMTP</span><input name="mail.smtp_host"></label>
+                <label class="f"><span>Port SMTP</span><input name="mail.smtp_port" type="number"></label>
+                <label class="f"><span>Serveur IMAP</span><input name="mail.imap_host"></label>
+                <label class="f"><span>Port IMAP</span><input name="mail.imap_port" type="number"></label>
+                <label class="f"><span>Dossiers à surveiller (un par ligne)</span><textarea name="mail.folders"></textarea></label>
+              </div>
+            </details>
+            <label class="row" style="margin-bottom:6px"><input type="checkbox" name="mail.file_replies">
+              Ranger automatiquement les réponses et rebonds hors de la boîte de réception</label>
+            <label class="f" style="max-width:340px;margin-left:26px"><span>Nom exact du libellé Gmail / dossier IMAP</span><input name="mail.label" placeholder="Ghost-in-town"></label>
+            <div class="row" style="margin-bottom:12px">
+              <button type="button" class="btn small" id="s-test">Tester la connexion</button>
+              <span id="s-test-result" class="hint"></span>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Rythme</legend>
+            <div class="two">
+              <label class="f"><span>Emails maximum par jour</span><input name="schedule.daily_limit" type="number" min="1" max="100"></label>
+              <label class="f"><span>Relance sans réponse après (jours)</span><input name="schedule.reminder_after_days" type="number" min="30" max="120"></label>
+              <label class="f"><span>Marquer « sans réponse » après la relance (jours)</span><input name="schedule.escalate_after_days" type="number" min="7" max="90"></label>
+              <label class="f"><span>Renouveler la demande tous les (jours)</span><input name="schedule.renew_after_days" type="number" min="30" max="365"></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Catalogues &amp; packs de courtiers</legend>
+            <p class="hint">En plus de la base France/RGPD activée par défaut (datarequests.org + brokers FR/B2B vérifiés), vous pouvez activer ces catalogues complémentaires (ils partent après les brokers français) :</p>
+            <label class="row" style="margin-bottom:8px"><input type="checkbox" name="brokers.include_eu">
+              Pack <strong>Courtiers européens vérifiés</strong> (Allemagne, Espagne, Italie, Autriche, pays nordiques)</label>
+            <label class="row" style="margin-bottom:8px"><input type="checkbox" name="brokers.include_cppa">
+              Pack <strong>Registre officiel Californie (CPPA)</strong> — +540 data brokers internationaux (dédupliqués)</label>
+            <label class="row" style="margin-bottom:8px"><input type="checkbox" name="brokers.include_platforms">
+              Pack <strong>Grandes plateformes</strong> (réseaux sociaux, e-commerce — désactivées par défaut, mode <em>Garder le compte</em>)</label>
+          </fieldset>
+          <fieldset>
+            <legend>Compréhension des réponses (IA facultative)</legend>
+            <p class="hint">Par défaut, Ghost-in-town utilise un moteur local amélioré (100 % hors-ligne). Vous pouvez activer une IA (locale via <strong>Ollama</strong>, ou <strong>Gemini</strong> / <strong>API compatible OpenAI</strong>) pour comprendre finement chaque réponse, générer un résumé en français et extraire automatiquement le bon lien d'action.</p>
+            <div class="two">
+              <label class="f"><span>Moteur d'analyse</span>
+                <select name="ai.provider" id="ai-provider">
+                  <option value="none">Aucune — règles locales améliorées (100 % hors-ligne)</option>
+                  <option value="ollama">Ollama (IA 100 % locale sur votre ordinateur)</option>
+                  <option value="gemini">Google Gemini (API cloud)</option>
+                  <option value="openai_compat">API compatible OpenAI (Mistral, LM Studio, OpenAI…)</option>
+                </select>
+              </label>
+              <label class="f" id="ai-model-wrap"><span>Modèle (laisser vide = valeur par défaut)</span>
+                <input name="ai.model" id="ai-model" placeholder="ex. llama3.2 ou gemini-3.5-flash-lite">
+              </label>
+              <label class="f" id="ai-endpoint-wrap"><span>Adresse du serveur</span>
+                <input name="ai.endpoint" id="ai-endpoint" placeholder="http://127.0.0.1:11434">
+              </label>
+              <label class="f" id="ai-key-wrap"><span>Clé API <em id="ai-key-state"></em> <button type="button" class="link small hidden" id="ai-key-clear">effacer de config.toml</button></span>
+                <input name="ai.api_key" type="password" placeholder="laisser vide pour ne pas changer (ou Gestionnaire Windows : Ghost-in-town-AI)">
+              </label>
+            </div>
+            <div class="row" style="margin-bottom:12px">
+              <button type="button" class="btn small" id="s-ai-test">Tester l'IA</button>
+              <button type="button" class="btn small" id="s-reanalyze-all">Ré-analyser toutes les réponses existantes</button>
+              <span id="s-ai-result" class="hint"></span>
+            </div>
+            <details id="learned-details" style="margin-top:8px">
+              <summary>Règles apprises localement (<span id="learned-cnt">0</span>)</summary>
+              <p class="hint" style="margin:6px 0">Expressions génériques (2 à 12 mots, sans donnée personnelle) apprises au moteur hors-ligne.</p>
+              <ul class="list" id="learned-list"></ul>
+              <div class="row" style="margin-top:8px"><button type="button" class="btn small" id="learned-copy">Copier les règles partageables</button></div>
+            </details>
+          </fieldset>
+          <fieldset>
+            <legend>Rapports par email</legend>
+            <label class="row" style="margin-bottom:10px"><input type="checkbox" name="report.monthly"> Bilan mensuel au début de chaque mois</label>
+            <label class="row" style="margin-bottom:12px"><input type="checkbox" name="report.email_summary"> Alerte quand il y a du nouveau (réponse, rebond, absence de réponse)</label>
+          </fieldset>
+          <div class="row"><button class="btn primary" type="submit">Enregistrer →</button><button type="button" class="btn" id="s-backup">Sauvegarder mes données (JSON)</button><button type="button" class="btn" id="btn-dry" title="Écrit les prochains emails dans le dossier outbox sans rien envoyer">Simulation (sans envoi)</button><span id="s-saved" class="hint"></span></div>
+        </form>
+      </section>
+    </main>
+  </div>
+</div>
+
+<dialog id="letter-dialog">
+  <h2 id="letter-title">Courrier à envoyer</h2>
+  <p class="hint" id="letter-hint"></p>
+  <pre class="out" id="letter-text"></pre>
+  <div class="row" style="margin-top:14px;justify-content:flex-end">
+    <button class="btn small" id="letter-copy">Copier</button>
+    <button class="btn small" id="letter-download">Télécharger (.txt)</button>
+    <button class="btn small" id="letter-print">Imprimer / PDF</button>
+    <button class="btn small primary" id="letter-close">Fermer</button>
+  </div>
+</dialog>
+
+<script>
+const TOKEN = "__GHOST_TOKEN__";
+const STATUS = { sent: "En attente", reminded: "Relancée", replied: "Réponse reçue", done: "Terminée",
+                 no_response: "Sans réponse", bounced: "Adresse invalide" };
+const KIND = { request: "Demande envoyée", reminder: "Relance envoyée", reply: "Réponse", bounce: "Rebond",
+               manual_done: "Démarche faite", manual_added: "Démarche ajoutée",
+               manual_reopened: "Formulaire redemandé" };
+const MSTATUS = { todo: "À faire soi-même", id_wall: "Mur ID · CNIL", done: "Fait", ignored: "Ignorée" };
+const MEDIUM = { webform: "Formulaire", letter: "Courrier" };
+const MEVENT = { added: "Démarche ajoutée", done: "Démarche faite", reopened: "Formulaire demandé à nouveau", id_wall: "Formulaire exigeant une pièce d'identité" };
+const CATCLASS = { deleted: "s-done", no_data: "s-done", moved: "s-replied", confirm_link: "s-replied", more_info: "s-replied", id: "s-replied", refused: "s-bounced", form: "s-replied", ack: "s-none", other: "s-replied" };
+const CATSHORT = { deleted: "Suppression déclarée", no_data: "Aucune donnée", moved: "Nouvelle adresse", confirm_link: "Lien à cliquer", more_info: "Infos demandées", id: "Pièce d'identité", refused: "Refus", form: "Formulaire", ack: "Accusé", other: "À lire" };
+const AI_LABELS = { rules: "Règles locales", learned: "Règle apprise", ollama: "IA Ollama", gemini: "IA Gemini", openai_compat: "IA OpenAI", manual: "Manuel" };
+const CNIL = "https://www.cnil.fr/fr/adresser-une-plainte";
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const safeUrl = u => { const s = String(u ?? "").trim(); return /^https?:\/\//i.test(s) ? s : ""; };
+const fmtDate = d => d ? new Date(d.length === 10 ? d + "T12:00" : d).toLocaleDateString("fr-FR", { day: "numeric", month: "short", year: "numeric" }) : "—";
+const badge = s => `<span class="badge s-${esc(s || "none")}">${esc(STATUS[s] || "Pas encore contactée")}</span>`;
+const mbadge = st => `<span class="badge m-${esc(st)}">${esc(MSTATUS[st] || st)}</span>`;
+
+/* ---------- thème clair / sombre ---------- */
+try {
+  const savedTheme = localStorage.getItem("ghost.theme");
+  if (savedTheme === "dark") document.documentElement.setAttribute("data-theme", "dark");
+} catch (e) {}
+$("#btn-theme").onclick = () => {
+  const dark = document.documentElement.getAttribute("data-theme") === "dark";
+  document.documentElement.setAttribute("data-theme", dark ? "light" : "dark");
+  try { localStorage.setItem("ghost.theme", dark ? "light" : "dark"); } catch (e) {}
+};
+$("#btn-menu").onclick = () => $("#sidebar").classList.toggle("open");
+
+async function api(path, body) {
+  const opts = { headers: { "X-Ghost-Token": TOKEN } };
+  if (body !== undefined) { opts.method = "POST"; opts.headers["Content-Type"] = "application/json"; opts.body = JSON.stringify(body); }
+  let res;
+  try { res = await fetch(path, opts); } catch (e) { toast("L'application ne répond pas : la fenêtre Ghost-in-town a-t-elle été fermée ?"); throw e; }
+  const data = await res.json().catch(() => ({}));
+  if (res.status === 403) { toast("Session expirée : rechargez la page."); throw new Error("token"); }
+  if (!res.ok) { toast(data.error || "Erreur"); throw new Error(data.error); }
+  return data;
+}
+function toast(msg) {
+  const t = document.createElement("div"); t.className = "toast"; t.textContent = msg;
+  document.body.appendChild(t); setTimeout(() => t.remove(), 4200);
+}
+
+/* ---------- navigation ---------- */
+const loaders = {};
+let reqScope = "brokers";
+let repScope = "brokers";
+function show(view, scope) {
+  $("#sidebar").classList.remove("open");
+  if (view === "requests" && scope) reqScope = scope;
+  if (view === "reports" && scope) repScope = scope;
+  document.querySelectorAll("main > section").forEach(s => s.classList.toggle("hidden", s.id !== "view-" + view));
+  document.querySelectorAll("#nav button[data-view]").forEach(b => {
+    const sameView = b.dataset.view === view;
+    const sc = b.dataset.scope;
+    const active = sameView && (!sc || (view === "requests" ? sc === reqScope : view === "reports" ? sc === repScope : true));
+    b.classList.toggle("active", active);
+  });
+  try { localStorage.setItem("ghost.view", view); } catch (e) {}
+  loaders[view] && loaders[view]();
+}
+document.addEventListener("click", e => {
+  const nav = e.target.closest("[data-view]"); if (nav) show(nav.dataset.view, nav.dataset.scope);
+  const go = e.target.closest("[data-goto]"); if (go) show(go.dataset.goto, go.dataset.scope);
+  const th = e.target.closest("[data-thread]"); if (th) { reqScope = "all"; show("requests", "all"); openThread(th.dataset.thread); }
+  const fl = e.target.closest("[data-filter]"); if (fl) { $("#r-filter").value = fl.dataset.filter; $("#r-search").value = ""; show("requests", fl.dataset.scope || "all"); }
+  if (!e.target.closest(".omni-wrap")) $("#omni-results").classList.add("hidden");
+});
+
+/* ---------- omni search unifiée ---------- */
+let omniTimer = null;
+$("#omni-search").addEventListener("input", e => {
+  const q = e.target.value.trim();
+  clearTimeout(omniTimer);
+  if (q.length < 2) { $("#omni-results").classList.add("hidden"); return; }
+  omniTimer = setTimeout(async () => {
+    const r = await api("/api/search?q=" + encodeURIComponent(q));
+    let html = "";
+    if (r.threads.length) {
+      html += `<div class="omni-group-title">Fils de suivi</div>` + r.threads.map(x =>
+        `<button class="omni-hit" data-omni-thread="${esc(x.slug)}"><span><strong>${esc(x.name)}</strong> <span class="badge s-none">${x.origin === "mailbox" ? "Boîte mail" : "Broker"}</span><div class="hint">${esc(x.email)}</div></span>${badge(x.status)}</button>`).join("");
+    }
+    if (r.mailbox.length) {
+      html += `<div class="omni-group-title">Ma boîte mail</div>` + r.mailbox.map(x =>
+        `<button class="omni-hit" data-omni-mb="${esc(x.domain)}"><span><strong>${esc(x.name)}</strong> <span class="hint">${esc(x.domain)} · ${esc(x.sector)}</span></span>${x.ghost_status ? badge(x.ghost_status === "queued" ? null : x.ghost_status) : `<span class="badge s-none">Boîte mail</span>`}</button>`).join("");
+    }
+    if (r.brokers.length) {
+      html += `<div class="omni-group-title">Data brokers</div>` + r.brokers.map(x =>
+        `<button class="omni-hit" data-omni-broker="${esc(x.name)}"><span><strong>${esc(x.name)}</strong> <span class="hint">${esc(x.email)}</span></span>${x.status ? badge(x.status) : `<span class="badge s-none">${x.enabled ? "Activé" : "Désactivé"}</span>`}</button>`).join("");
+    }
+    $("#omni-results").innerHTML = html || `<div class="empty" style="padding:8px 10px">Aucun résultat pour « ${esc(q)} ».</div>`;
+    $("#omni-results").classList.remove("hidden");
+  }, 160);
+});
+$("#omni-search").addEventListener("keydown", e => { if (e.key === "Escape") $("#omni-results").classList.add("hidden"); });
+$("#omni-results").addEventListener("click", e => {
+  const th = e.target.closest("[data-omni-thread]");
+  if (th) { $("#omni-results").classList.add("hidden"); reqScope = "all"; show("requests", "all"); openThread(th.dataset.omniThread); return; }
+  const mb = e.target.closest("[data-omni-mb]");
+  if (mb) { $("#omni-results").classList.add("hidden"); $("#mb-search").value = mb.dataset.omniMb; show("mailbox"); return; }
+  const br = e.target.closest("[data-omni-broker]");
+  if (br) { $("#omni-results").classList.add("hidden"); $("#b-search").value = br.dataset.omniBroker; show("brokers"); }
+});
+
+/* ---------- tableau de bord ---------- */
+let pollTimer = null;
+function updateSidebarCounts(s) {
+  const c = s.counts || {};
+  $("#nav-cnt-brokers").textContent = s.enabled || "";
+  $("#nav-cnt-req-brokers").textContent = s.brokers_contacted || "";
+  $("#nav-cnt-mailbox").textContent = s.mailbox_total || "";
+  $("#nav-cnt-req-mailbox").textContent = s.mailbox_contacted || "";
+  const setCnt = (id, n, highlight = false) => {
+    const el = $(id); if (!el) return;
+    el.textContent = n;
+    el.classList.toggle("alert", highlight && n > 0);
+  };
+  setCnt("#side-replied", s.todo_replies.length, true);
+  setCnt("#side-bounced", s.todo_bounced.length, true);
+  const cnilTotal = s.todo_cnil.length + (s.todo_id_wall || []).length;
+  setCnt("#side-cnil", cnilTotal, false);
+  setCnt("#side-manual", s.todo_manual.length, false);
+  setCnt("#side-done", c.done || 0);
+  setCnt("#side-waiting", (c.sent || 0) + (c.reminded || 0));
+  setCnt("#side-disc", c.replied || 0);
+  setCnt("#side-fail", (c.bounced || 0) + (c.no_response || 0));
+  $("#app-ver").textContent = `v${s.version} · Local`;
+  $("#side-last").textContent = s.last_run ? fmtDate(s.last_run) : "jamais";
+  if (s.name) {
+    const initials = s.name.trim().split(/\s+/).map(x => x[0]).slice(0, 2).join("").toUpperCase();
+    $("#user-avatar").textContent = initials || "G";
+  }
+}
+
+loaders.dashboard = async () => {
+  const s = await api("/api/state");
+  updateSidebarCounts(s);
+  const first = s.name ? s.name.split(" ")[0] : "";
+  $("#hello").innerHTML = first
+    ? `Bonjour ${esc(first)}, vos données <span class="hl">enfin</span> sous contrôle`
+    : `Vos données, <span class="hl">enfin</span> sous contrôle`;
+  $("#setup-banner").classList.toggle("hidden", s.configured);
+  $("#last-run").textContent = (s.last_run ? `Dernier passage le ${new Date(s.last_run).toLocaleString("fr-FR")}` : "Aucun passage pour l'instant")
+    + ` · ${s.enabled} entreprises activées · ${s.due} demande(s) prête(s) (${s.daily_limit}/jour max).`;
+  const c = s.counts;
+  const idWalls = s.todo_id_wall || [];
+  const tiles = [
+    ["Contactées", s.contacted, `${s.enabled} activées`],
+    ["En attente", (c.sent || 0) + (c.reminded || 0), "relance auto à J+35"],
+    ["Terminées", c.done || 0, "suppressions déclarées"],
+    ["À traiter", (c.replied || 0) + s.todo_bounced.length, `${c.replied || 0} rép. · ${s.todo_bounced.length} rebond(s)`],
+    ["CNIL possible", (c.no_response || 0) + idWalls.length, idWalls.length ? `${c.no_response || 0} sans rép. · ${idWalls.length} mur ID` : "sans réponse après relance"],
+    ["À faire soi-même", s.todo_manual.length, `${s.manual_done} déjà faite(s)`],
+  ];
+  $("#tiles").innerHTML = tiles.map(([l, n, note]) =>
+    `<div class="tile"><div class="l">${l}</div><div class="n">${n}</div><div class="bar-note">${esc(note)}</div></div>`).join("");
+
+  let todo = "";
+  const more = (items, status) => items.length > 5 ? `<div style="margin-top:8px"><button class="link small" data-filter="${status}">Voir les ${items.length} →</button></div>` : "";
+  if (s.todo_bounced.length) todo += `<div class="panel" style="margin-bottom:14px;border-color:color-mix(in srgb, var(--bad) 35%, var(--line))">
+    <div class="row" style="justify-content:space-between;margin-bottom:8px">
+      <h2 style="margin:0">Adresses invalides — trouver le vrai mail (${s.todo_bounced.length})</h2>
+      ${s.todo_bounced.length > 1 ? `<button class="btn small primary" id="btn-find-all-bounced">Chercher tous les rebonds →</button>` : ""}
+    </div>
+    <ul class="list">${s.todo_bounced.slice(0, 8).map(r => bounceItemHtml(r)).join("")}</ul>${more(s.todo_bounced, "bounced")}</div>`;
+
+  if (s.todo_replies.length) todo += `<div class="panel" style="margin-bottom:14px">
+    <h2 style="margin-bottom:6px">Réponses à lire (${s.todo_replies.length})</h2>
+    <ul class="list">${s.todo_replies.slice(0, 5).map(r => `<li><span class="badge ${CATCLASS[r.latest_category] || "s-replied"}">${esc(CATSHORT[r.latest_category] || "Réponse")}</span><span class="grow ellipsis"><button class="link" data-thread="${esc(r.slug)}">${esc(r.broker_name)}</button> <span class="hint">— ${esc(r.latest_summary || r.note || r.reply_subject)}</span></span><span class="hint">${fmtDate(r.replied_at)}</span></li>`).join("")}</ul>${more(s.todo_replies, "replied")}</div>`;
+
+  if (s.todo_cnil.length || idWalls.length) todo += `<div class="panel" style="margin-bottom:14px">
+    <h2 style="margin-bottom:6px">Recours CNIL prêt (${s.todo_cnil.length + idWalls.length})</h2>
+    <ul class="list">${s.todo_cnil.slice(0, 5).map(r => `<li><span class="badge s-no_response">CNIL</span><span class="grow"><button class="link" data-thread="${esc(r.slug)}">${esc(r.broker_name)}</button></span><button class="btn small" data-complaint="${esc(r.slug)}">Dossier CNIL</button></li>`).join("")}${idWalls.slice(0, 5).map(t => `<li><span class="badge m-id_wall">Mur ID</span><span class="grow"><button class="link" data-thread="${esc(t.slug)}">${esc(t.name)}</button> <span class="hint">— formulaire exigeant une pièce d'identité</span></span><button class="btn small" data-complaint="${esc(t.slug)}">Dossier CNIL</button></li>`).join("")}</ul>${more(s.todo_cnil, "no_response")}</div>`;
+
+  if (s.todo_manual.length) todo += `<div class="panel" style="margin-bottom:14px">
+    <h2 style="margin-bottom:6px">Démarches à faire soi-même (${s.todo_manual.length})</h2>
+    <ul class="list">${s.todo_manual.slice(0, 5).map(t => `<li><span class="badge m-todo">${MEDIUM[t.medium]}</span><span class="grow ellipsis"><button class="link" data-thread="${esc(t.slug)}">${esc(t.name)}</button>${t.origin === "reply" ? ' <span class="hint">— demandé dans sa réponse</span>' : ""}</span><span class="row" style="gap:6px">${manualAction(t, true)}</span></li>`).join("")}</ul>
+    ${s.todo_manual.length > 5 ? `<div style="margin-top:8px"><button class="link small" data-goto="brokers">Voir les ${s.todo_manual.length} démarches →</button></div>` : ""}</div>`;
+
+  $("#todo").innerHTML = todo || `<div class="panel"><p class="empty" style="margin:0">Rien à faire pour l'instant — Ghost-in-town s'occupe du reste.</p></div>`;
+
+  $("#recent").innerHTML = s.recent.length ? s.recent.slice(0, 8).map(m => {
+    const tone = m.kind === "bounce" ? "bad" : (m.kind === "reply" ? "warn" : (m.kind === "manual_done" ? "" : "info"));
+    return `<div class="save-card ${tone}" data-thread="${esc(m.slug)}">
+      <div class="meta-top"><span>${esc(KIND[m.kind] || m.kind)}</span><span>${fmtDate(m.at)}</span></div>
+      <div class="title ellipsis">${esc(m.broker_name)}</div>
+      <div class="note">${esc(m.subject || "Échange enregistré")}</div>
+    </div>`;
+  }).join("") : `<p class="empty">Aucun échange enregistré pour l'instant.</p>`;
+  renderRun(s.run, s.last_run_report);
+};
+
+function bounceItemHtml(r) {
+  const sug = r.suggestion || {};
+  const sugEmail = sug.email || "";
+  const sugForm = safeUrl(sug.form_url);
+  const sugHint = sugEmail
+    ? `Suggestion trouvée (${esc(sug.source || "site")}) : <strong>${esc(sugEmail)}</strong>`
+    : (sugForm ? `Aucun email trouvé, mais un formulaire existe sur le site.` : (sug.checked_at ? `Aucune nouvelle adresse trouvée le ${fmtDate(sug.checked_at)} — saisissez-la à la main ou désactivez.` : ""));
+  return `<li style="flex-direction:column;align-items:stretch;gap:8px" data-bounce-slug="${esc(r.slug)}">
+    <div class="row" style="justify-content:space-between">
+      <span><span class="badge s-bounced">Rebond</span> <button class="link" data-thread="${esc(r.slug)}">${esc(r.broker_name)}</button> <span class="hint">${esc(r.email)}</span></span>
+      <span class="row" style="gap:6px">
+        <button class="btn small" data-bfind="${esc(r.slug)}">Trouver le vrai mail</button>
+        <button class="link small" data-bdisable="${esc(r.slug)}">désactiver</button>
+      </span>
+    </div>
+    ${sugHint ? `<div class="hint">${sugHint}</div>` : ""}
+    <div class="row" style="gap:8px">
+      <input class="b-new-email" value="${esc(sugEmail)}" placeholder="nouvelle-adresse@domaine.com" style="flex:1;min-width:210px">
+      <button class="btn small primary" data-bapply="${esc(r.slug)}" data-bsource="${esc(sug.source || "corrigée")}">Enregistrer et relancer</button>
+      ${sugForm ? `<button class="btn small" data-bform="${esc(r.slug)}" data-burl="${esc(sugForm)}">Passer en formulaire</button>` : ""}
+    </div>
+  </li>`;
+}
+
+document.addEventListener("click", async e => {
+  if (e.target.id === "btn-find-all-bounced") {
+    e.target.disabled = true; e.target.textContent = "Recherche en cours…";
+    try {
+      const r = await api("/api/bounced/find", {});
+      const ok = (r.results || []).filter(x => x.email || x.form_url).length;
+      toast(`Recherche terminée : ${ok} piste(s) trouvée(s) sur ${(r.results || []).length}.`);
+      loaders.dashboard();
+    } finally { e.target.disabled = false; }
+    return;
+  }
+  const bf = e.target.closest("[data-bfind]");
+  if (bf) {
+    bf.disabled = true; bf.textContent = "Recherche…";
+    try {
+      const r = await api("/api/bounced/find", { slug: bf.dataset.bfind });
+      if (r.email) toast(`Adresse trouvée : ${r.email} (${r.source})`);
+      else if (r.form_url) toast("Aucun email trouvé, mais un formulaire de confidentialité a été détecté.");
+      else toast("Aucune nouvelle adresse trouvée automatiquement.");
+      const view = document.querySelector("#nav .active")?.dataset.view;
+      if (view === "requests" && currentSlug === bf.dataset.bfind) openThread(currentSlug);
+      else if (loaders[view]) loaders[view]();
+    } finally { bf.disabled = false; }
+    return;
+  }
+  const ba = e.target.closest("[data-bapply]");
+  if (ba) {
+    const box = ba.closest("[data-bounce-slug]") || $("#thread-panel");
+    const email = box.querySelector(".b-new-email")?.value?.trim() || "";
+    if (!email) return toast("Saisissez une adresse email valide.");
+    await api("/api/bounced/apply", { slug: ba.dataset.bapply, email, source: ba.dataset.bsource || "corrigée" });
+    toast("Nouvelle adresse enregistrée : la demande repartira au prochain passage.");
+    const view = document.querySelector("#nav .active")?.dataset.view;
+    if (view === "requests" && currentSlug) openThread(currentSlug);
+    else if (loaders[view]) loaders[view]();
+    return;
+  }
+  const bform = e.target.closest("[data-bform]");
+  if (bform) {
+    await api("/api/bounced/to-form", { slug: bform.dataset.bform, url: bform.dataset.burl });
+    toast("Ajoutée dans « À faire soi-même » (formulaire) et désactivée par email.");
+    const view = document.querySelector("#nav .active")?.dataset.view;
+    if (loaders[view]) loaders[view]();
+    return;
+  }
+  const bdis = e.target.closest("[data-bdisable]");
+  if (bdis) {
+    await api("/api/brokers/enable", { slugs: [bdis.dataset.bdisable], enabled: false });
+    toast("Entreprise désactivée.");
+    const view = document.querySelector("#nav .active")?.dataset.view;
+    if (loaders[view]) loaders[view]();
+  }
+});
+
+function renderRun(run, lastReport) {
+  $("#run-dot").classList.toggle("on", run.running);
+  $("#top-status").textContent = run.running ? (run.dry_run ? "Simulation en cours…" : "Passage en cours…") : "Prêt";
+  $("#btn-run").disabled = $("#btn-dry").disabled = $("#btn-check").disabled = run.running;
+  $("#btn-run").textContent = run.running && !run.dry_run ? "En cours…" : "Lancer maintenant →";
+  $("#btn-dry").textContent = run.running && run.dry_run ? "En cours…" : "Simulation";
+  const out = run.running ? "Passage en cours…" : (run.output || lastReport || "—");
+  $("#run-output").textContent = out;
+  if (run.running) $("#run-details").open = true;
+}
+async function startRun(dry, checkOnly = false) {
+  try { await api("/api/run", { dry_run: dry, check_only: checkOnly }); } catch (e) { return; }
+  show("dashboard");
+  pollRun();
+}
+function pollRun() {
+  clearInterval(pollTimer);
+  pollTimer = setInterval(async () => {
+    const r = await api("/api/run");
+    renderRun(r);
+    if (!r.running) { clearInterval(pollTimer); toast(r.ok ? "Passage terminé." : "Passage terminé avec des erreurs."); loaders.dashboard().then(() => renderRun(r)); }
+  }, 1500);
+}
+$("#btn-check").onclick = () => startRun(false, true);
+$("#btn-run").onclick = () => startRun(false);
+$("#btn-dry").onclick = () => startRun(true);
+
+/* ---------- brokers ---------- */
+let BROKERS = [];
+loaders.brokers = async () => { BROKERS = (await api("/api/brokers")).brokers; renderBrokers(); loadManual(); };
+
+/* ---------- démarches à faire soi-même ---------- */
+function manualAction(t, withDone = false) {
+  if (t.status === "id_wall") {
+    return `<button class="btn small primary" data-complaint="${esc(t.slug)}">Dossier CNIL →</button>`;
+  }
+  const u = safeUrl(t.url);
+  const open = t.medium === "webform"
+    ? (u ? `<a class="btn small" href="${esc(u)}" target="_blank" rel="noopener noreferrer">Ouvrir ↗</a>` : "")
+    : `<button class="btn small" data-letter="${esc(t.slug)}">Courrier</button>`;
+  const idWallBtn = (t.medium === "webform" && t.status === "todo")
+    ? ` <button class="btn small" data-midwall="${esc(t.slug)}" title="Le formulaire exige une photo de pièce d'identité : bascule par email ou dossier CNIL">Exige une ID</button>`
+    : "";
+  return open + (withDone && t.status === "todo" ? ` <button class="btn small primary" data-mdone="${esc(t.slug)}">Fait</button>` : "") + idWallBtn;
+}
+async function loadManual() {
+  const { tasks } = await api("/api/manual");
+  const todo = tasks.filter(t => t.status === "todo").length;
+  $("#m-count").textContent = `· ${todo} à faire · ${tasks.filter(t => t.status === "done").length} faite(s)`;
+  $("#manual-list").innerHTML = tasks.map(t => `<li style="flex-wrap:wrap">
+    <span class="grow" style="min-width:220px"><strong>${esc(t.name)}</strong>
+      <span class="badge s-none">${MEDIUM[t.medium]}</span> ${mbadge(t.status)}${t.account_risk ? ' <span class="badge s-replied" title="Service grand public : la demande peut supprimer votre compte.">⚠ compte</span>' : ""}
+      <div class="hint">${t.reason ? esc(t.reason) + " · " : ""}${t.done_at ? "fait le " + fmtDate(t.done_at) : "jamais fait"}${t.next_due ? " · à refaire le " + fmtDate(t.next_due) : ""}</div></span>
+    <span class="row" style="gap:6px">${manualAction(t, true)}
+      <button class="link small" data-mtoggle="${esc(t.slug)}" data-on="${t.status === "ignored" ? 1 : 0}">${t.status === "ignored" ? "réactiver" : "ignorer"}</button>
+      ${t.origin === "custom" ? `<button class="link small" data-mdel="${esc(t.slug)}">supprimer</button>` : ""}</span></li>`).join("")
+    || `<li class="empty">Aucune démarche.</li>`;
+}
+async function manualDone(slug) {
+  const note = prompt("Note (facultatif), ex. « formulaire envoyé, confirmation reçue » :", "");
+  if (note === null) return;
+  await api("/api/manual/done", { slug, note });
+  toast("Démarche enregistrée.");
+  const view = document.querySelector("#nav .active")?.dataset.view; loaders[view] && loaders[view]();
+}
+let DOC_FILENAME = "document.txt";
+function showDoc(title, hintHtml, text, filename) {
+  $("#letter-title").textContent = title; $("#letter-hint").innerHTML = hintHtml;
+  $("#letter-text").textContent = text; DOC_FILENAME = filename; $("#letter-dialog").showModal();
+}
+async function showLetter(slug) {
+  const l = await api("/api/manual/letter?slug=" + encodeURIComponent(slug));
+  showDoc("Courrier à envoyer", "Imprimez-le, signez-le et envoyez-le (idéalement en recommandé AR), puis cliquez sur « Fait ».",
+          l.text, `courrier-${slug}.txt`);
+}
+async function showComplaint(slug) {
+  const c = await api("/api/complaint?slug=" + encodeURIComponent(slug));
+  showDoc("Dossier de plainte CNIL",
+    `1. Relisez le texte ci-dessous. 2. Ouvrez le <a href="${esc(safeUrl(c.cnil_url))}" target="_blank" rel="noopener noreferrer">formulaire de plainte de la CNIL</a> et collez la lettre. 3. Joignez l'annexe des échanges en PDF via « Imprimer / PDF ».`,
+    c.text, c.filename);
+}
+document.addEventListener("click", e => { const b = e.target.closest("[data-complaint]"); if (b) showComplaint(b.dataset.complaint); });
+$("#letter-download").onclick = () => {
+  const url = URL.createObjectURL(new Blob([$("#letter-text").textContent], { type: "text/plain;charset=utf-8" }));
+  const a = Object.assign(document.createElement("a"), { href: url, download: DOC_FILENAME });
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+};
+document.addEventListener("click", async e => {
+  const d = e.target.closest("[data-mdone]"); if (d) return manualDone(d.dataset.mdone);
+  const l = e.target.closest("[data-letter]"); if (l) return showLetter(l.dataset.letter);
+  const idw = e.target.closest("[data-midwall]");
+  if (idw) {
+    if (!confirm("Ce formulaire exige une photo de pièce d'identité ?\n\nFermez son onglet : Ghost-in-town va poursuivre par email (si une adresse existe) ou préparer un dossier de plainte CNIL.")) return;
+    const r = await api("/api/manual/id-wall", { slug: idw.dataset.midwall });
+    toast(r.message || "Signalement enregistré.");
+    if (r.mode === "id_wall") showComplaint(r.slug);
+    else if (r.body) showDoc("Poursuite par email (art. 12.6 RGPD)", `Adresse : <strong>${esc(r.email)}</strong>. Copiez ce message ou ouvrez le fil pour l'envoyer.`, r.body, `refus-id-${r.slug}.txt`);
+    const view = document.querySelector("#nav .active")?.dataset.view; loaders[view] && loaders[view]();
+    return;
+  }
+  const tg = e.target.closest("[data-mtoggle]");
+  if (tg) {
+    const enable = tg.dataset.on === "1";
+    if (enable && !confirm("Réactiver cette démarche ?")) return;
+    await api("/api/manual/enable", { slug: tg.dataset.mtoggle, enabled: enable }); return loadManual();
+  }
+  const del = e.target.closest("[data-mdel]");
+  if (del && confirm("Supprimer cette démarche ?")) { await api("/api/manual/delete", { slug: del.dataset.mdel }); loadManual(); }
+});
+$("#letter-close").onclick = () => $("#letter-dialog").close();
+$("#letter-copy").onclick = async () => { try { await navigator.clipboard.writeText($("#letter-text").textContent); toast("Texte copié."); } catch (e) { toast("Copie impossible."); } };
+$("#letter-print").onclick = () => { const w = window.open("", "_blank"); if (!w) return toast("Autorisez les fenêtres pour imprimer.");
+  w.document.write(`<pre style="font:14px/1.5 Georgia,serif;white-space:pre-wrap;margin:40px">${esc($("#letter-text").textContent)}</pre>`); w.document.close(); w.print(); };
+$("#mt-add").onclick = async () => {
+  await api("/api/manual/add", { name: $("#mt-name").value, medium: $("#mt-medium").value, url: $("#mt-url").value, address: $("#mt-address").value });
+  ["#mt-name", "#mt-url", "#mt-address"].forEach(x => $(x).value = ""); toast("Démarche ajoutée."); loadManual();
+};
+
+function visibleBrokers() {
+  const q = $("#b-search").value.trim().toLowerCase(), f = $("#b-filter").value;
+  return BROKERS.filter(b => {
+    if (q && !(b.name + " " + b.email + " " + b.categories + " " + b.slug + " " + (b.source || "")).toLowerCase().includes(q)) return false;
+    return f === "all" || (f === "on" && b.enabled) || (f === "off" && !b.enabled) || (f === "fr" && b.language === "fr")
+      || (f === "eu" && b.source === "eu") || (f === "cppa" && b.source === "cppa") || (f === "platform" && b.source === "platform")
+      || (f === "custom" && b.source === "custom") || (f === "contacted" && b.status) || (f === "risk" && b.account_risk);
+  });
+}
+function renderBrokers() {
+  const list = visibleBrokers();
+  const on = BROKERS.filter(b => b.enabled).length;
+  $("#b-count").textContent = `${on} activée(s) sur ${BROKERS.length} · ${list.length} affichée(s).`;
+  $("#b-rows").innerHTML = list.map(b => {
+    const expU = safeUrl(b.export_url), delU = safeUrl(b.delete_url);
+    const platLinks = (expU || delU)
+      ? `<div class="hint">${expU ? `<a href="${esc(expU)}" target="_blank" rel="noopener noreferrer">Exporter mes données ↗</a>` : ""}${expU && delU ? " · " : ""}${delU ? `<a href="${esc(delU)}" target="_blank" rel="noopener noreferrer">Fermer le compte ↗</a>` : ""}</div>`
+      : "";
+    const modeCtrl = b.account_risk
+      ? `<div style="margin-top:4px"><select class="b-mode" data-bmode="${esc(b.slug)}" style="width:auto;padding:2px 8px;font-size:11.5px;border-radius:999px" title="Mode de demande RGPD pour ce service grand public"><option value="keep_account" ${b.mode === "keep_account" ? "selected" : ""}>Garder le compte (pub/tiers)</option><option value="full" ${b.mode !== "keep_account" ? "selected" : ""}>Effacement total</option></select></div>`
+      : "";
+    const srcTag = b.source === "cppa" ? ' <span class="badge s-none">CPPA</span>'
+      : (b.source === "eu" ? ' <span class="badge s-none">UE</span>'
+        : (b.source === "platform" ? ' <span class="badge s-none">Plateforme</span>' : ""));
+    return `<tr class="${b.enabled ? "" : "off"}">
+    <td><input type="checkbox" data-toggle="${esc(b.slug)}" ${b.enabled ? "checked" : ""} title="Contacter cette entreprise"></td>
+    <td><strong>${esc(b.name)}</strong>${b.account_risk ? ' <span class="badge s-replied" title="Service grand public : choisissez « Garder le compte » pour ne supprimer que le ciblage pub/tiers.">⚠ compte</span>' : ""}${b.language === "fr" ? ' <span class="badge s-none">FR</span>' : ""}${srcTag}${b.source === "custom" ? ' <span class="badge s-none">ajout</span> <button class="link small" data-del="' + esc(b.slug) + '">supprimer</button>' : ""}
+      ${safeUrl(b.web) ? `<div class="hint ellipsis" style="max-width:260px"><a href="${esc(safeUrl(b.web))}" target="_blank" rel="noopener noreferrer">${esc(safeUrl(b.web).replace(/^https?:\/\//, ""))}</a></div>` : ""}${platLinks}${modeCtrl}</td>
+    <td class="hint">${esc(b.email)}</td>
+    <td class="hint">${esc((b.categories || "").replaceAll(",", ", "))}</td>
+    <td>${b.status ? `<button class="link" data-thread="${esc(b.slug)}">${badge(b.status)}</button>` : badge(null)}</td></tr>`;
+  }).join("")
+    || `<tr><td colspan="5" class="empty">Aucune entreprise ne correspond.</td></tr>`;
+}
+$("#b-search").oninput = renderBrokers;
+$("#b-filter").onchange = renderBrokers;
+$("#b-rows").addEventListener("change", async e => {
+  const bmode = e.target.dataset.bmode;
+  if (bmode) {
+    await api("/api/brokers/mode", { slug: bmode, mode: e.target.value });
+    const b = BROKERS.find(x => x.slug === bmode);
+    if (b) b.mode = e.target.value;
+    toast(e.target.value === "keep_account" ? "Mode « Garder le compte » activé : seules les données pub/tiers seront visées." : "Mode « Effacement total » sélectionné.");
+    return;
+  }
+  const tog = e.target.dataset.toggle;
+  if (tog) {
+    const b = BROKERS.find(x => x.slug === tog);
+    if (e.target.checked && b.account_risk) {
+      const msg = b.mode === "keep_account"
+        ? `${b.name} est en mode « Garder le compte » : la lettre demandera uniquement d'arrêter le ciblage pub et d'effacer les données tierces sans fermer votre compte.\n\nActiver ?`
+        : `Attention : ${b.name} propose aussi un service grand public et est en mode « Effacement total ».\n\nSi vous y avez un compte, cette demande peut entraîner sa SUPPRESSION (vous pouvez basculer en mode « Garder le compte »).\n\nActiver quand même ?`;
+      if (!confirm(msg)) { e.target.checked = false; return; }
+    }
+    await api("/api/brokers/enable", { slugs: [tog], enabled: e.target.checked }); b.enabled = e.target.checked; renderBrokers();
+  }
+});
+$("#b-rows").addEventListener("click", async e => {
+  const del = e.target.dataset.del;
+  if (del && confirm("Supprimer cette entreprise de vos ajouts ?")) { await api("/api/brokers/delete", { slug: del }); loaders.brokers(); }
+});
+async function bulk(enabled) {
+  const todo = visibleBrokers().filter(b => b.enabled !== enabled);
+  const skipped = enabled ? todo.filter(b => b.account_risk).length : 0;
+  const slugs = todo.filter(b => !(enabled && b.account_risk)).map(b => b.slug);
+  if (!slugs.length) return toast(skipped ? "Les entreprises « compte » s'activent une par une." : `Déjà ${enabled ? "activées" : "désactivées"}.`);
+  const note = skipped ? `\n\n${skipped} entreprise(s) « compte » resteront désactivées.` : "";
+  if (!confirm(`${enabled ? "Activer" : "Désactiver"} ${slugs.length} entreprise(s) ?${note}`)) return;
+  await api("/api/brokers/enable", { slugs, enabled });
+  toast(`${slugs.length} entreprise(s) ${enabled ? "activée(s)" : "désactivée(s)"}.`);
+  loaders.brokers();
+}
+$("#risk-show").onclick = () => { $("#b-filter").value = "risk"; $("#b-search").value = ""; renderBrokers(); };
+$("#b-all-on").onclick = () => bulk(true);
+$("#b-all-off").onclick = () => bulk(false);
+$("#n-add").onclick = async () => {
+  await api("/api/brokers/add", { name: $("#n-name").value, email: $("#n-email").value, web: $("#n-web").value, language: $("#n-lang").value });
+  ["#n-name", "#n-email", "#n-web"].forEach(s => $(s).value = "");
+  toast("Entreprise ajoutée."); loaders.brokers();
+};
+
+/* ---------- suivi ---------- */
+let REQUESTS = [], currentSlug = null;
+const REQ_SCOPE_META = {
+  all: ["Suivi · Tous les échanges", "Data brokers et entreprises issues de votre boîte mail."],
+  brokers: ["Suivi · Data brokers", "Demandes envoyées aux courtiers en données et démarches manuelles."],
+  mailbox: ["Suivi · Ma boîte mail", "Demandes RGPD envoyées aux entreprises repérées dans votre boîte mail."],
+};
+loaders.requests = async () => {
+  const [title, sub] = REQ_SCOPE_META[reqScope] || REQ_SCOPE_META.all;
+  $("#req-title").textContent = title;
+  $("#req-sub").textContent = sub;
+  $("#req-scope-seg").querySelectorAll("button").forEach(b => b.classList.toggle("active", b.dataset.rscope === reqScope));
+  REQUESTS = (await api("/api/requests?scope=" + encodeURIComponent(reqScope))).requests;
+  renderRequests();
+  if (currentSlug) openThread(currentSlug);
+};
+$("#req-scope-seg").addEventListener("click", e => {
+  const b = e.target.closest("[data-rscope]");
+  if (!b) return;
+  show("requests", b.dataset.rscope);
+});
+function renderRequests() {
+  const q = $("#r-search").value.trim().toLowerCase(), f = $("#r-filter").value;
+  const match = r => !f || (f.startsWith("manual_") ? r.manual_status === f.slice(7) : r.status === f);
+  const list = REQUESTS.filter(r => match(r) && (!q || (r.broker_name + (r.email || "") + (r.reference || "")).toLowerCase().includes(q)));
+  $("#r-list").innerHTML = list.map(r => `<li class="${r.slug === currentSlug ? "sel" : ""}" style="cursor:pointer" data-open="${esc(r.slug)}">
+      <span class="grow"><strong class="ellipsis" style="display:block">${esc(r.broker_name)}</strong>
+      <span class="hint">${r.status === "queued" ? "En file d'attente" : (r.status ? r.n_messages + " email(s)" : MEDIUM[r.medium])} · ${fmtDate(r.last_activity)}${reqScope === "all" ? ` · ${r.origin === "mailbox" ? "Boîte mail" : "Broker"}` : ""}</span></span>
+      <span style="display:flex;flex-direction:column;gap:3px;align-items:flex-end">${r.status === "queued" ? `<span class="badge s-none">En file</span>` : (r.status ? badge(r.status) : "")}${r.manual_status ? mbadge(r.manual_status) : ""}</span></li>`).join("")
+    || `<li class="empty">${REQUESTS.length ? "Aucun résultat." : (reqScope === "mailbox" ? "Aucune entreprise validée dans Ma boîte mail pour l'instant." : "Aucune demande envoyée pour l'instant.")}</li>`;
+}
+$("#r-search").oninput = renderRequests;
+$("#r-filter").onchange = renderRequests;
+$("#r-list").addEventListener("click", e => { const li = e.target.closest("[data-open]"); if (li) openThread(li.dataset.open); });
+
+function buildActionCard(t, slug, last) {
+  const m = t.manual;
+  const msgsIn = t.messages.filter(x => x.direction === "in" && x.kind === "reply");
+  const lastReal = [...msgsIn].reverse().find(x => x.category !== "ack") || msgsIn[msgsIn.length - 1];
+  const cat = lastReal?.category || "";
+  const copyIdBtn = t.identity_text ? `<button type="button" class="btn small" id="btn-copy-id">Copier mes infos</button>` : "";
+  const summaryHtml = lastReal?.summary
+    ? `<div class="action-summary"><strong>Ce que dit l'entreprise :</strong> ${esc(lastReal.summary)}</div>`
+    : "";
+
+  // 1. Démarche manuelle seule (pas de mail envoyé)
+  if (!last && m) {
+    if (m.status === "id_wall") {
+      return `<div class="action-card bad">
+        <div class="action-kicker">Mur pièce d'identité · Recours CNIL prêt</div>
+        <div class="action-title">Le seul formulaire de ${esc(m.name)} exige une pièce d'identité</div>
+        <p class="action-desc">Cette entreprise ne publie pas d'adresse email et bloque l'exercice des droits derrière un envoi obligatoire de pièce d'identité (contraire aux art. 12.2 et 12.6 du RGPD). Pensez à joindre une capture d'écran du formulaire.</p>
+        <div class="row"><button class="btn small primary" data-complaint="${esc(m.slug)}">Préparer la plainte CNIL →</button><button class="btn small" data-mdone="${esc(m.slug)}">Marquer fait</button></div>
+      </div>`;
+    }
+    if (m.status === "done") {
+      return `<div class="action-card ok">
+        <div class="action-kicker">Terminé</div>
+        <div class="action-title">Démarche effectuée le ${fmtDate(m.done_at)}</div>
+        <p class="action-desc">${m.next_due ? `Un rappel reviendra automatiquement le ${fmtDate(m.next_due)}.` : "Aucune action requise pour l'instant."}</p>
+      </div>`;
+    }
+    if (m.medium === "letter") {
+      return `<div class="action-card warn">
+        <div class="action-kicker">Action manuelle · Courrier postal</div>
+        <div class="action-title">Envoyer le courrier d'effacement par la poste</div>
+        <ol class="action-steps">
+          <li>Cliquez sur <strong>Préparer le courrier</strong> puis imprimez et signez la lettre.</li>
+          <li>Envoyez-la à l'adresse ci-dessous (recommandé AR conseillé).</li>
+          <li>Revenez cliquer sur <strong>C'est fait</strong> pour enregistrer la date.</li>
+        </ol>
+        ${m.address ? `<pre class="out" style="margin-bottom:12px;background:var(--panel)">${esc(m.name)}\n${esc(m.address)}</pre>` : ""}
+        <div class="row"><button class="btn small primary" data-letter="${esc(m.slug)}">Préparer le courrier →</button><button class="btn small" data-mdone="${esc(m.slug)}">C'est fait ✓</button></div>
+      </div>`;
+    }
+    const u = safeUrl(m.url);
+    return `<div class="action-card warn">
+      <div class="action-kicker">Action manuelle · Formulaire web</div>
+      <div class="action-title">Remplir le formulaire de ${esc(m.name)}</div>
+      <ol class="action-steps">
+        <li>Ouvrez le formulaire officiel sur le site de l'entreprise.</li>
+        <li>Copiez vos informations en 1 clic si besoin pour le remplir rapidement.</li>
+        <li>S'il exige une photo de pièce d'identité, fermez l'onglet et cliquez sur <strong>Exige une pièce d'identité</strong>.</li>
+      </ol>
+      <div class="row">${u ? `<a class="btn small primary" href="${esc(u)}" target="_blank" rel="noopener noreferrer">Ouvrir le formulaire ↗</a>` : ""}${copyIdBtn}<button class="btn small" data-mdone="${esc(m.slug)}">C'est fait ✓</button><button class="btn small" data-midwall="${esc(m.slug)}">Exige une pièce d'identité</button></div>
+    </div>`;
+  }
+
+  // 2. Rebond (adresse invalide)
+  if (last.status === "bounced") {
+    const sug = t.suggestion || {};
+    const sugForm = safeUrl(sug.form_url);
+    const hasOv = t.override && t.override.email.toLowerCase() !== last.email.toLowerCase();
+    return `<div class="action-card bad" data-bounce-slug="${esc(slug)}">
+      <div class="action-kicker">Action requise · Adresse invalide</div>
+      <div class="action-title">Trouver le vrai email de ${esc(last.broker_name)}</div>
+      <p class="action-desc">${hasOv
+        ? `✓ Nouvelle adresse enregistrée (<strong>${esc(t.override.email)}</strong>) : la demande repartira automatiquement au prochain passage.`
+        : (sug.email ? `L'adresse <code>${esc(last.email)}</code> a rebondi. Une adresse de remplacement a été trouvée (${esc(sug.source || "site")}) : validez-la pour relancer.`
+          : `L'adresse <code>${esc(last.email)}</code> n'existe plus. Lancez la recherche automatique ou saisissez la bonne adresse ci-dessous.`)}</p>
+      <div class="row" style="gap:8px;margin-bottom:8px">
+        <input class="b-new-email" value="${esc(sug.email || (t.override && t.override.email) || "")}" placeholder="dpo@domaine.com" style="flex:1;min-width:210px;background:var(--panel)">
+        <button class="btn small primary" data-bapply="${esc(slug)}" data-bsource="${esc(sug.source || "corrigée")}">Enregistrer et relancer →</button>
+      </div>
+      <div class="row" style="gap:8px">
+        <button class="btn small" data-bfind="${esc(slug)}">Trouver le vrai mail</button>
+        ${sugForm ? `<button class="btn small" data-bform="${esc(slug)}" data-burl="${esc(sugForm)}">Passer en formulaire</button>` : ""}
+        <button class="link small" data-bdisable="${esc(slug)}">Désactiver cette entreprise</button>
+      </div>
+    </div>`;
+  }
+
+  // 3. Sans réponse ou refus -> Mise en demeure J+7 / Plainte CNIL
+  if (last.status === "no_response" || cat === "refused") {
+    const escBtn = (cat === "refused" && t.configured)
+      ? `<button class="btn small ${t.escalation_recommended ? "primary" : ""}" data-open-reply="4">Mise en demeure finale (7 jours) →</button>`
+      : "";
+    return `<div class="action-card bad">
+      <div class="action-kicker">Action recommandée · ${t.escalation_recommended ? "Refus répété · Mise en demeure / CNIL" : "Recours CNIL"}</div>
+      <div class="action-title">${cat === "refused" ? (t.escalation_recommended ? "L'entreprise maintient son refus" : "L'entreprise refuse la suppression") : "Aucune réponse dans le délai légal"}</div>
+      ${cat === "refused" ? summaryHtml : ""}
+      <p class="action-desc">${esc((cat === "refused" && lastReal?.action_hint) || "Votre dossier de plainte CNIL (chronologie + copie intégrale des échanges) est prêt à être copié sur le site de la CNIL.")}</p>
+      <div class="row">
+        ${escBtn}
+        <button class="btn small ${t.escalation_recommended && cat === "refused" ? "" : "primary"}" data-complaint="${esc(slug)}">Préparer la plainte CNIL →</button>
+        ${t.configured ? `<button class="btn small" data-open-reply="">Répondre</button>` : ""}
+        <button class="link small" data-mark="done">Clôturer quand même</button>
+      </div>
+    </div>`;
+  }
+
+  // 4. Réponse reçue -> guider selon la catégorie exacte
+  if (last.status === "replied") {
+    if (cat === "moved") {
+      const movedEmail = (lastReal?.action_url || "").replace(/^mailto:/i, "").trim();
+      return `<div class="action-card warn">
+        <div class="action-kicker">Action requise · Nouvelle adresse indiquée</div>
+        <div class="action-title">L'entreprise redirige vers une autre adresse sur son domaine</div>
+        ${summaryHtml}
+        <p class="action-desc">L'adresse vérifiée <code>${esc(movedEmail || "…")}</code> appartient au même domaine que <code>${esc(last.email)}</code>. Validez en 1 clic pour mettre à jour et relancer automatiquement.</p>
+        <div class="row" style="gap:8px">
+          <input id="moved-email-input" value="${esc(movedEmail)}" placeholder="dpo@domaine.com" style="flex:1;min-width:200px;background:var(--panel)">
+          <button class="btn small primary" id="btn-moved-apply" data-moved-slug="${esc(slug)}">Mettre à jour l'adresse et relancer →</button>
+        </div>
+      </div>`;
+    }
+    if (cat === "confirm_link") {
+      const linkUrl = safeUrl(lastReal?.action_url);
+      return `<div class="action-card warn">
+        <div class="action-kicker">Action requise · Lien de confirmation</div>
+        <div class="action-title">Cliquez sur le lien pour valider votre demande</div>
+        ${summaryHtml}
+        <p class="action-desc">${esc(lastReal?.action_hint || "Ces liens expirent souvent sous 24 à 72 heures. Cliquez dessus pour confirmer l'effacement, puis marquez la demande terminée.")}</p>
+        <div class="row">
+          ${linkUrl ? `<a class="btn small primary" href="${esc(linkUrl)}" target="_blank" rel="noopener noreferrer">Cliquer le lien de confirmation ↗</a>` : ""}
+          <button class="btn small ${linkUrl ? "" : "primary"}" data-mark="done">Marquer terminée ✓</button>
+          ${t.configured ? `<button class="btn small" data-open-reply="">Répondre</button>` : ""}
+        </div>
+      </div>`;
+    }
+    if (cat === "more_info") {
+      return `<div class="action-card warn">
+        <div class="action-kicker">Action requise · Informations complémentaires</div>
+        <div class="action-title">L'entreprise demande des précisions pour traiter la demande</div>
+        ${summaryHtml}
+        <p class="action-desc">${esc(lastReal?.action_hint || "Si elle demande un identifiant publicitaire ou un numéro client que vous n'avez pas, répondez en 1 clic pour exiger l'effacement de tout ce qui est lié à votre email.")}</p>
+        <div class="row">
+          ${t.configured ? `<button class="btn small primary" data-open-reply="3">Répondre (effacer via mon email) →</button><button class="btn small" data-open-reply="">Répondre autrement</button>` : ""}
+          <button class="link small" data-mark="done">Marquer terminée</button>
+        </div>
+      </div>`;
+    }
+    if (cat === "id") {
+      return `<div class="action-card warn">
+        <div class="action-kicker">Action requise · ${t.escalation_recommended ? "Insistance pièce d'identité · Mise en demeure" : "Pièce d'identité demandée"}</div>
+        <div class="action-title">${t.escalation_recommended ? "L'entreprise insiste pour obtenir une pièce d'identité" : "Vous n'êtes probablement pas obligé d'envoyer votre carte d'identité"}</div>
+        ${summaryHtml}
+        <p class="action-desc">Selon l'article 12.6 du RGPD et la CNIL, écrire depuis l'adresse email concernée suffit si l'entreprise n'a pas d'autre doute. Répondez en 1 clic pour contester, ou joignez une pièce filigranée sur <a href="https://filigrane.beta.gouv.fr/" target="_blank" rel="noopener noreferrer">filigrane.beta.gouv.fr</a>.</p>
+        <div class="row">
+          ${t.configured && t.escalation_recommended ? `<button class="btn small primary" data-open-reply="4">Mise en demeure finale (7 jours) →</button>` : ""}
+          ${t.configured ? `<button class="btn small ${t.escalation_recommended ? "" : "primary"}" data-open-reply="0">Contester en 1 clic (art. 12.6) →</button><button class="btn small" data-open-reply="">Répondre autrement</button>` : ""}
+          ${t.escalation_recommended ? `<button class="btn small" data-complaint="${esc(slug)}">Dossier CNIL</button>` : ""}
+          <button class="link small" data-mark="done">Marquer terminée</button>
+        </div>
+      </div>`;
+    }
+    if (cat === "form" || (m && m.status === "todo")) {
+      const formUrl = safeUrl(m?.url || lastReal?.action_url);
+      return `<div class="action-card warn">
+        <div class="action-kicker">Action requise · Formulaire demandé</div>
+        <div class="action-title">${formUrl ? "Remplir le formulaire ou maintenir votre demande par email" : "L'outil a détecté une mention de formulaire (sans lien direct)"}</div>
+        ${summaryHtml}
+        <p class="action-desc">${formUrl
+          ? "Choix 1 : ouvrez leur formulaire, remplissez-le puis cliquez sur « C'est fait ». Choix 2 : refusez le formulaire imposé par email (art. 12.2 RGPD). S'il exige une pièce d'identité, cliquez sur « Exige une ID »."
+          : "Relisez le message ci-dessous : s'il s'agit juste d'un accusé de réception (« demande prise en charge »), cliquez sur « Pas un formulaire » pour remettre la demande en attente."}</p>
+        <div class="row">
+          ${formUrl ? `<a class="btn small primary" href="${esc(formUrl)}" target="_blank" rel="noopener noreferrer">Ouvrir le formulaire ↗</a>${copyIdBtn}${m ? `<button class="btn small" data-mdone="${esc(m.slug)}">C'est fait ✓</button>` : `<button class="btn small" data-mark="done">Marquer terminée ✓</button>`}` : ""}
+          ${t.configured ? `<button class="btn small ${formUrl ? "" : "primary"}" data-open-reply="1">Maintenir par email (art. 12.2)</button>` : ""}
+          ${m ? `<button class="btn small" data-midwall="${esc(m.slug)}">Exige une ID</button>` : ""}
+          ${m && m.origin === "reply" ? `<button class="btn small" data-mdismiss="${esc(slug)}">Pas un formulaire (remettre en attente)</button>` : ""}
+          ${!formUrl && m ? `<button class="link small" data-mdone="${esc(m.slug)}">Marquer fait</button>` : ""}
+        </div>
+      </div>`;
+    }
+    return `<div class="action-card warn">
+      <div class="action-kicker">Action requise · Réponse à relire</div>
+      <div class="action-title">Relisez le dernier message ci-dessous</div>
+      ${summaryHtml}
+      <p class="action-desc">${esc(lastReal?.action_hint || "S'il déclare l'effacement de vos données, cliquez sur Marquer terminée. Sinon, répondez dans le fil ou apprenez cette tournure au moteur local.")}</p>
+      <div class="row">
+        <button class="btn small primary" data-mark="done">Marquer terminée ✓</button>
+        ${t.configured ? `<button class="btn small" data-open-reply="">Répondre dans le fil</button>` : ""}
+      </div>
+    </div>`;
+  }
+
+  // 5. Terminée
+  if (last.status === "done") {
+    return `<div class="action-card ok">
+      <div class="action-kicker">Terminée</div>
+      <div class="action-title">Demande clôturée${last.closed_at ? " le " + fmtDate(last.closed_at) : ""}</div>
+      ${summaryHtml}
+      <p class="action-desc">${esc(last.note || "Suppression déclarée par l'entreprise ou démarche complétée (note : seule la déclaration de l'entreprise fait foi). Un renouvellement sera proposé automatiquement à échéance.")}</p>
+      ${t.configured ? `<div class="row"><button class="btn small" data-open-reply="">Envoyer un message</button></div>` : ""}
+    </div>`;
+  }
+
+  // 6. En attente / relancée
+  return `<div class="action-card info">
+    <div class="action-kicker">Suivi automatique en cours</div>
+    <div class="action-title">Rien à faire pour l'instant</div>
+    ${lastReal ? summaryHtml : ""}
+    <p class="action-desc">${last.status === "reminded"
+      ? `Relance envoyée le ${fmtDate(last.reminder_at)}. Si l'entreprise reste silencieuse, un dossier CNIL vous sera proposé automatiquement.`
+      : `Demande envoyée le ${fmtDate(last.sent_at)}. Ghost-in-town surveille les réponses et relancera automatiquement sans retour sous 35 jours.`}</p>
+    ${t.configured ? `<div class="row"><button class="btn small" data-open-reply="">Écrire un complément</button></div>` : ""}
+  </div>`;
+}
+
+async function openThread(slug) {
+  currentSlug = slug;
+  if (!REQUESTS.length) REQUESTS = (await api("/api/requests?scope=" + encodeURIComponent(reqScope))).requests;
+  renderRequests();
+  const t = await api("/api/thread?slug=" + encodeURIComponent(slug));
+  const m = t.manual;
+  const last = t.rounds.length ? t.rounds[t.rounds.length - 1] : null;
+  const actionCard = buildActionCard(t, slug, last);
+
+  if (!last) {
+    $("#thread-panel").innerHTML = m
+      ? `<div class="row" style="justify-content:space-between;margin-bottom:4px"><h2 style="margin:0">${esc(m.name)}</h2>${mbadge(m.status)}</div>
+         <p class="hint" style="margin:0 0 14px">Démarche manuelle · ${MEDIUM[m.medium]}</p>
+         ${actionCard}
+         ${m.events && m.events.length ? `<details><summary>Historique (${m.events.length})</summary><ul class="list" style="margin-top:8px">${m.events.slice().reverse().map(ev => `<li><span class="hint" style="min-width:86px">${fmtDate(ev.at)}</span><span class="grow">${esc(MEVENT[ev.kind] || ev.kind)}${ev.note ? ' <span class="hint">— ' + esc(ev.note) + "</span>" : ""}</span></li>`).join("")}</ul></details>` : ""}`
+      : `<p class="empty">Aucune demande envoyée à cette entreprise.</p>`;
+    const cp = $("#btn-copy-id");
+    if (cp) cp.onclick = async () => { try { await navigator.clipboard.writeText(t.identity_text); toast("Vos informations ont été copiées."); } catch (e) { toast("Copie impossible."); } };
+    return;
+  }
+
+  const replyPanel = t.configured ? `
+    <div id="reply-box" class="panel hidden" style="margin-bottom:16px;background:var(--card)">
+      <div class="row" style="justify-content:space-between;margin-bottom:8px">
+        <strong>Répondre dans le fil</strong>
+        <button type="button" class="link small" id="reply-cancel">Fermer</button>
+      </div>
+      <div class="row" style="margin-bottom:8px;gap:6px">
+        ${(t.templates || []).map((tpl, idx) => `<button type="button" class="btn small" data-tpl="${idx}">${esc(tpl.label)}</button>`).join("")}
+      </div>
+      <input id="reply-subj" placeholder="Objet (laisser vide pour garder le sujet du fil)" style="margin-bottom:8px;background:var(--panel)">
+      <textarea id="reply-body" style="min-height:130px;background:var(--panel)" placeholder="Votre réponse…"></textarea>
+      <div class="row" style="margin-top:10px"><button type="button" class="btn primary small" id="reply-send">Envoyer la réponse →</button><span class="hint">Enregistré dans l'historique et l'annexe CNIL.</span></div>
+    </div>` : "";
+
+  // Afficher les messages du plus récent au plus ancien : la réponse à lire est immédiatement visible !
+  const orderedMsgs = t.messages.slice().reverse();
+  $("#thread-panel").innerHTML = `
+    <div class="row" style="justify-content:space-between;align-items:flex-start;margin-bottom:12px">
+      <div>
+        <div class="row" style="gap:8px;margin-bottom:4px"><h2 style="margin:0">${esc(last.broker_name)}</h2>${badge(last.status)}</div>
+        <div class="hint">${esc(last.email)} · réf. ${esc(last.reference)}</div>
+      </div>
+      <div class="row" style="gap:6px">
+        ${t.messages.some(x => x.kind === "reply") ? `<button type="button" class="btn small" id="btn-reanalyze-thread" title="Relancer la compréhension et la classification des réponses de ce fil">Ré-analyser</button>` : ""}
+        <select id="status-quick" title="Changer le statut manuellement" style="width:auto;padding:5px 10px;font-size:12.5px;border-radius:999px">
+          <option value="">Statut…</option>
+          <option value="done">Marquer terminée</option>
+          <option value="replied">Réponse à traiter</option>
+          <option value="no_response">Sans réponse</option>
+          <option value="bounced">Adresse invalide</option>
+        </select>
+      </div>
+    </div>
+    ${actionCard}
+    ${replyPanel}
+    ${t.messages.some(x => x.kind === "reply") ? `<details style="margin-bottom:14px"><summary>Apprendre au moteur local (sans IA)</summary>
+      <div class="row" style="margin-top:8px;gap:8px">
+        <input id="teach-phrase" placeholder="2 à 12 mots exacts de la réponse (sans nom, chiffre, email ni lien)" style="flex:1;min-width:220px">
+        <select id="teach-cat" style="width:auto">${Object.entries(t.labels).filter(([k]) => k !== "other").map(([k, v]) => `<option value="${esc(k)}">${esc(v)}</option>`).join("")}</select>
+        <button type="button" class="btn small primary" id="teach-save">Apprendre et ré-analyser</button>
+      </div>
+    </details>` : ""}
+    <h3>Échanges (${orderedMsgs.length})</h3>
+    <div class="thread">${orderedMsgs.map((msg, idx) => `<div class="msg ${msg.kind === "bounce" ? "bounce" : msg.direction}">
+      <header><strong>${esc(KIND[msg.kind] || msg.kind)}</strong>${msg.direction === "in" && msg.kind === "reply"
+        ? `<select class="msg-cat" data-mid="${msg.id}" style="width:auto;padding:2px 8px;font-size:12px;border-radius:999px">${Object.entries(t.labels).map(([k, v]) => `<option value="${esc(k)}" ${msg.category === k ? "selected" : ""}>${esc(v)}</option>`).join("")}</select>${msg.analyzed_by ? `<span class="badge s-none" title="Source de l'analyse">${esc(AI_LABELS[msg.analyzed_by] || msg.analyzed_by)}</span>` : ""}`
+        : (msg.category ? `<span class="badge ${CATCLASS[msg.category] || "s-replied"}">${esc(t.labels[msg.category] || msg.category)}</span>` : "")}<span class="meta">${fmtDate(msg.at)} · ${msg.direction === "out" ? "à " + esc(msg.recipient) : "de " + esc(msg.sender)}</span></header>
+      <div style="font-weight:550">${esc(msg.subject)}</div>
+      <details ${idx === 0 && msg.direction === "in" ? "open" : ""}><summary>Contenu</summary><pre>${esc(msg.body)}</pre></details></div>`).join("")}
+    </div>`;
+
+  const cp = $("#btn-copy-id");
+  if (cp) cp.onclick = async () => { try { await navigator.clipboard.writeText(t.identity_text); toast("Vos informations ont été copiées."); } catch (e) { toast("Copie impossible."); } };
+
+  const openReply = tplIdx => {
+    const box = $("#reply-box"); if (!box) return;
+    box.classList.remove("hidden");
+    if (tplIdx !== "" && tplIdx !== undefined && t.templates[Number(tplIdx)]) {
+      $("#reply-body").value = t.templates[Number(tplIdx)].body;
+    }
+    $("#reply-body").focus();
+  };
+  $("#thread-panel").querySelectorAll("[data-open-reply]").forEach(btn => btn.onclick = () => openReply(btn.dataset.openReply));
+  const cancelBtn = $("#reply-cancel");
+  if (cancelBtn) cancelBtn.onclick = () => $("#reply-box").classList.add("hidden");
+
+  $("#thread-panel").querySelectorAll("[data-tpl]").forEach(btn => btn.onclick = () => {
+    const tpl = t.templates[Number(btn.dataset.tpl)];
+    if (tpl) $("#reply-body").value = tpl.body;
+  });
+  const sendBtn = $("#reply-send");
+  if (sendBtn) sendBtn.onclick = async () => {
+    const body = $("#reply-body").value.trim();
+    if (!body) return toast("Écrivez un message avant d'envoyer.");
+    if (!confirm(`Envoyer cette réponse à ${last.broker_name} ?`)) return;
+    sendBtn.disabled = true;
+    try {
+      await api("/api/thread/reply", { slug, subject: $("#reply-subj").value.trim(), body });
+      toast("Réponse envoyée et enregistrée dans le fil.");
+      openThread(slug);
+    } finally { sendBtn.disabled = false; }
+  };
+  $("#thread-panel").querySelectorAll(".msg-cat").forEach(sel => sel.onchange = async () => {
+    await api("/api/message/category", { id: Number(sel.dataset.mid), category: sel.value });
+    toast("Catégorie mise à jour.");
+    openThread(slug);
+  });
+  $("#thread-panel").querySelectorAll("[data-mdismiss]").forEach(btn => btn.onclick = async () => {
+    await api("/api/manual/dismiss", { slug: btn.dataset.mdismiss });
+    toast("Faux positif retiré : demande remise en attente.");
+    loaders.requests();
+  });
+  const markStatus = async st => {
+    const note = st === "done" ? prompt("Note (facultatif), ex. « suppression confirmée » :", "") : null;
+    if (note === null && st === "done") return;
+    await api("/api/mark", { reference: last.reference, status: st, note });
+    toast("Statut mis à jour."); loaders.requests();
+  };
+  $("#thread-panel").querySelectorAll("[data-mark]").forEach(b => b.onclick = () => markStatus(b.dataset.mark));
+  $("#status-quick").onchange = e => { if (e.target.value) { markStatus(e.target.value); e.target.value = ""; } };
+  const movedBtn = $("#btn-moved-apply");
+  if (movedBtn) movedBtn.onclick = async () => {
+    const email = $("#moved-email-input")?.value?.trim() || "";
+    if (!email) return toast("Saisissez une adresse email valide.");
+    await api("/api/moved/apply", { slug: movedBtn.dataset.movedSlug, email });
+    toast("Nouvelle adresse enregistrée : la demande repartira au prochain passage.");
+    loaders.requests();
+  };
+  const teachBtn = $("#teach-save");
+  if (teachBtn) teachBtn.onclick = async () => {
+    const phrase = $("#teach-phrase")?.value?.trim() || "";
+    const category = $("#teach-cat")?.value || "";
+    if (!phrase) return toast("Saisissez 2 à 12 mots tirés de la réponse.");
+    await api("/api/learned/add", { category, phrase, reanalyze_slug: slug });
+    toast("Règle locale enregistrée et fil ré-analysé.");
+    loaders.requests();
+  };
+  const reanBtn = $("#btn-reanalyze-thread");
+  if (reanBtn) reanBtn.onclick = async () => {
+    reanBtn.disabled = true; reanBtn.textContent = "Analyse…";
+    try {
+      const r = await api("/api/reanalyze", { slug });
+      toast(`${r.analyzed} réponse(s) ré-analysée(s) (${r.changed} changement(s)).`);
+      loaders.requests();
+    } finally { reanBtn.disabled = false; }
+  };
+}
+
+/* ---------- bilans ---------- */
+let REPORT_TEXT = "";
+const REP_SCOPE_META = {
+  all: ["Bilan global", "Vue consolidée des data brokers et des entreprises de votre boîte mail."],
+  brokers: ["Bilans · Data brokers", "Activité mensuelle et rendement sur les courtiers en données et démarches manuelles."],
+  mailbox: ["Bilan · Ma boîte mail", "Nettoyage de votre boîte : entreprises détectées, demandes RGPD, newsletters et comptes fermés."],
+};
+loaders.reports = async () => {
+  const [title, sub] = REP_SCOPE_META[repScope] || REP_SCOPE_META.all;
+  $("#rep-title").textContent = title;
+  $("#rep-sub").textContent = sub;
+  $("#rep-scope-seg").querySelectorAll("button").forEach(b => b.classList.toggle("active", b.dataset.mscope === repScope));
+  const { months } = await api("/api/reports");
+  const sel = $("#m-select"), cur = sel.value;
+  sel.innerHTML = months.map(m => `<option value="${esc(m.key)}">${esc(m.label.charAt(0).toUpperCase() + m.label.slice(1))}</option>`).join("");
+  if (cur && months.some(m => m.key === cur)) sel.value = cur;
+  loadReport();
+};
+$("#rep-scope-seg").addEventListener("click", e => {
+  const b = e.target.closest("[data-mscope]");
+  if (!b) return;
+  show("reports", b.dataset.mscope);
+});
+$("#m-select").onchange = () => loadReport();
+$("#m-copy").onclick = async () => { try { await navigator.clipboard.writeText(REPORT_TEXT); toast("Bilan copié."); } catch (e) { toast("Copie impossible."); } };
+async function loadReport() {
+  const r = await api(`/api/report?month=${encodeURIComponent($("#m-select").value)}&scope=${encodeURIComponent(repScope)}`);
+  REPORT_TEXT = r.text;
+  const kpi = [["Envoyées", r.requests_sent], ["Relances", r.reminders_sent],
+               ["Réponses", r.brokers_replied, `${r.replies_received} email(s)`],
+               ["Traitées", r.confirmed.length], ["Sans réponse", r.no_response.length], ["Rebonds", r.bounces]];
+  if (repScope !== "mailbox") kpi.push(["Manuelles", r.manual_done.length]);
+  const li = (items, f) => items.length ? `<ul class="list">${items.map(f).join("")}</ul>` : `<p class="empty">Aucune.</p>`;
+  const mb = r.mailbox_stats;
+  const mbOverview = (mb && repScope === "mailbox") ? `
+    <div class="kpi-row">
+      <div class="tile"><div class="l">Détectées</div><div class="n">${mb.detected}</div><div class="bar-note">${mb.kept} gardée(s)</div></div>
+      <div class="tile"><div class="l">Validées RGPD</div><div class="n">${mb.validated}</div><div class="bar-note">${mb.queued} en file d'attente</div></div>
+      <div class="tile"><div class="l">Newsletters</div><div class="n">${mb.unsub_done}</div><div class="bar-note">désinscrites sur ${mb.unsub_available}</div></div>
+      <div class="tile"><div class="l">Comptes fermés</div><div class="n">${mb.accounts_done}</div><div class="bar-note">sur ${mb.accounts_probable} probable(s)</div></div>
+    </div>` : "";
+  const mbSectors = (mb && repScope === "mailbox" && mb.by_sector.length) ? `
+    <div class="panel" style="margin-top:16px"><h2>Avancement par secteur (Ma boîte mail)</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Secteur</th><th>Détectées</th><th>Gardées</th><th>RGPD lancées</th><th>Terminées</th><th>Newsletters désinscrites</th></tr></thead>
+        <tbody>${mb.by_sector.map(s => `<tr><td><strong>${esc(s.sector)}</strong></td><td>${s.total}</td><td>${s.kept}</td><td>${s.contacted}</td><td>${s.done}</td><td>${s.unsub}</td></tr>`).join("")}</tbody>
+      </table></div></div>` : "";
+  const manualCards = repScope === "mailbox" ? "" : `
+      <div class="panel"><h2>Démarches faites vous-même</h2>${li(r.manual_done, d => `<li><span class="hint" style="min-width:86px">${fmtDate(d.at)}</span><span class="grow"><button class="link" data-thread="${esc(d.slug)}">${esc(d.name)}</button> <span class="badge s-none">${MEDIUM[d.medium]}</span>${d.note ? ' <span class="hint">— ' + esc(d.note) + "</span>" : ""}</span></li>`)}</div>
+      <div class="panel"><h2>À faire vous-même</h2>${r.manual_new.length ? `<p class="hint">Nouvelles : ${r.manual_new.map(n => esc(n.name)).join(", ")}</p>` : ""}${li(r.todo_manual, t => `<li><span class="grow"><button class="link" data-thread="${esc(t.slug)}">${esc(t.name)}</button> <span class="badge m-todo">${MEDIUM[t.medium]}</span></span>${manualAction(t, true)}</li>`)}</div>`;
+  $("#report").innerHTML = `
+    ${mbOverview}
+    <div class="kpi-row">${kpi.map(([l, n, sub]) => `<div class="tile"><div class="l">${l}</div><div class="n">${n}</div>${sub ? `<div class="bar-note">${esc(sub)}</div>` : ""}</div>`).join("")}</div>
+    <div class="grid cols-2">
+      <div class="panel"><h2>Emails reçus ce mois-ci</h2>${li(r.replies, m => `<li><span class="hint" style="min-width:86px">${fmtDate(m.at)}</span><span class="grow ellipsis"><button class="link" data-thread="${esc(m.slug)}">${esc(m.broker_name)}</button> — ${esc(m.subject)}</span></li>`)}</div>
+      <div class="panel"><h2>Situation actuelle (${r.brokers_contacted})</h2>
+        <ul class="list">${Object.entries(r.snapshot).map(([k, v]) => `<li><span class="grow">${esc(k)}</span><strong>${v}</strong></li>`).join("") || '<li class="empty">—</li>'}</ul></div>
+      <div class="panel"><h2>Demandes traitées</h2>${li(r.confirmed, c => `<li><span class="grow"><button class="link" data-thread="${esc(c.slug)}">${esc(c.broker_name)}</button>${c.note ? `<div class="hint">${esc(c.note)}</div>` : ""}</span><span class="hint">${esc(c.reference)}</span></li>`)}</div>
+      <div class="panel"><h2>Restées sans réponse</h2>${li(r.no_response, c => `<li><span class="grow">${esc(c.broker_name)}</span><a href="${CNIL}" target="_blank" rel="noopener noreferrer">CNIL</a></li>`)}</div>
+      ${manualCards}
+    </div>
+    ${mbSectors}
+    ${(r.effectiveness && r.effectiveness.length) ? `<div class="panel" style="margin-top:16px"><h2>Efficacité par catégorie</h2><div class="table-wrap"><table><thead><tr><th>Catégorie</th><th>Contactées</th><th>Terminées</th><th>À traiter</th><th>En attente</th><th>Rebonds</th><th>Sans réponse</th></tr></thead><tbody>${r.effectiveness.map(e => `<tr><td><strong>${esc(e.label)}</strong></td><td>${e.total}</td><td>${e.done} (${Math.round(100 * e.done / e.total)}%)</td><td>${e.replied}</td><td>${e.waiting}</td><td>${e.bounced}</td><td>${e.no_response}</td></tr>`).join("")}</tbody></table></div></div>` : ""}`;
+}
+
+/* ---------- paramètres ---------- */
+let AI_DEFAULTS = { ollama: "llama3.2", gemini: "gemini-3.5-flash-lite", openai_compat: "gpt-4o-mini" };
+function updateAiFields() {
+  const prov = $("#ai-provider")?.value || "none";
+  $("#ai-model-wrap").classList.toggle("hidden", prov === "none");
+  $("#ai-endpoint-wrap").classList.toggle("hidden", prov !== "ollama" && prov !== "openai_compat");
+  $("#ai-key-wrap").classList.toggle("hidden", prov !== "gemini" && prov !== "openai_compat");
+  $("#s-ai-test").classList.toggle("hidden", prov === "none");
+  if (AI_DEFAULTS[prov]) $("#ai-model").placeholder = `par défaut : ${AI_DEFAULTS[prov]}`;
+  if (prov === "ollama") $("#ai-endpoint").placeholder = "http://127.0.0.1:11434";
+  else if (prov === "openai_compat") $("#ai-endpoint").placeholder = "https://api.openai.com (ou https://api.mistral.ai, http://127.0.0.1:1234…)";
+}
+$("#ai-provider").onchange = updateAiFields;
+
+loaders.settings = async () => {
+  const s = await api("/api/settings");
+  const form = $("#settings-form");
+  for (const [section, values] of Object.entries(s)) for (const [k, v] of Object.entries(values)) {
+    const el = form.elements[`${section}.${k}`]; if (!el) continue;
+    if (el.type === "checkbox") el.checked = !!v; else el.value = Array.isArray(v) ? v.join("\n") : (v ?? "");
+  }
+  form.elements["mail.password"].value = "";
+  const userMail = (s.mail.username || "").trim() || "votre@gmail.com";
+  $("#pw-cmdkey").textContent = `cmdkey /generic:Ghost-in-town /user:${userMail} /pass`;
+  $("#pw-mac-cmd").textContent = `security add-generic-password -U -s Ghost-in-town -a ${userMail} -w`;
+  $("#pw-state").textContent = { config: "(enregistré dans config.toml)", env: "(variable d'environnement)",
+    windows: "(trouvé dans le gestionnaire d'identification Windows)",
+    keychain: "(trouvé dans le Trousseau d'accès macOS)" }[s.mail.password_source] || "(non renseigné)";
+  $("#pw-clear").classList.toggle("hidden", s.mail.password_source !== "config");
+  if (s.ai) {
+    if (s.ai.default_models) AI_DEFAULTS = s.ai.default_models;
+    form.elements["ai.api_key"].value = "";
+    $("#ai-key-state").textContent = { config: "(enregistrée dans config.toml)", env: "(variable GHOST_AI_API_KEY)",
+      windows: "(Gestionnaire d'identification Windows)",
+      keychain: "(Trousseau d'accès macOS)" }[s.ai.api_key_source] || "(non renseignée)";
+    $("#ai-key-clear").classList.toggle("hidden", s.ai.api_key_source !== "config");
+    updateAiFields();
+  }
+  loadLearnedRules();
+};
+let LEARNED_SHARE = [];
+async function loadLearnedRules() {
+  const data = await api("/api/learned");
+  LEARNED_SHARE = data.shareable || [];
+  const rules = data.rules || [];
+  $("#learned-cnt").textContent = rules.length;
+  $("#learned-list").innerHTML = rules.map(r =>
+    `<li><span class="badge s-none">${esc(r.category)}</span><span class="grow">« ${esc(r.phrase)} »</span><button type="button" class="link small" data-ldel="${r.id}">supprimer</button></li>`
+  ).join("") || `<li class="empty">Aucune règle apprise pour l'instant.</li>`;
+}
+$("#learned-list").addEventListener("click", async e => {
+  const b = e.target.closest("[data-ldel]");
+  if (!b) return;
+  await api("/api/learned/delete", { id: Number(b.dataset.ldel) });
+  toast("Règle supprimée.");
+  loadLearnedRules();
+});
+$("#learned-copy").onclick = async () => {
+  if (!LEARNED_SHARE.length) return toast("Aucune règle à partager.");
+  try { await navigator.clipboard.writeText(LEARNED_SHARE.join("\n")); toast("Règles copiées (sans donnée personnelle)."); }
+  catch (e) { toast("Copie impossible."); }
+};
+$("#pw-clear").onclick = async () => {
+  if (!confirm("Effacer le mot de passe stocké en clair dans config.toml ?")) return;
+  await api("/api/settings", { mail: { clear_password: true } });
+  toast("Mot de passe supprimé de config.toml.");
+  loaders.settings();
+};
+$("#pw-copy-cmd").onclick = async () => {
+  const userMail = ($("#settings-form").elements["mail.username"]?.value || "").trim() || "votre@gmail.com";
+  const cmd = `cmdkey /generic:Ghost-in-town /user:${userMail} /pass`;
+  $("#pw-cmdkey").textContent = cmd;
+  try { await navigator.clipboard.writeText(cmd); toast("Commande Windows copiée (PowerShell ou cmd)."); }
+  catch (e) { toast("Copie impossible."); }
+};
+$("#pw-copy-mac").onclick = async () => {
+  const userMail = ($("#settings-form").elements["mail.username"]?.value || "").trim() || "votre@gmail.com";
+  const cmd = `security add-generic-password -U -s Ghost-in-town -a ${userMail} -w`;
+  $("#pw-mac-cmd").textContent = cmd;
+  try { await navigator.clipboard.writeText(cmd); toast("Commande macOS copiée (Terminal)."); }
+  catch (e) { toast("Copie impossible."); }
+};
+$("#ai-key-clear").onclick = async () => {
+  if (!confirm("Effacer la clé API IA stockée dans config.toml ?")) return;
+  await api("/api/settings", { ai: { clear_api_key: true } });
+  toast("Clé API supprimée de config.toml.");
+  loaders.settings();
+};
+$("#s-ai-test").onclick = async () => {
+  $("#s-ai-result").textContent = "Test de l'IA en cours…";
+  const r = await api("/api/ai/test", formData());
+  $("#s-ai-result").textContent = r.ok
+    ? `✓ IA opérationnelle (${r.result.category} : « ${r.result.summary} »).`
+    : "✗ " + r.error;
+};
+$("#s-reanalyze-all").onclick = async () => {
+  if (!confirm("Ré-analyser toutes les réponses déjà reçues avec le moteur configuré ? (Les demandes déjà clôturées manuellement ne seront pas rouvertes.)")) return;
+  $("#s-reanalyze-all").disabled = true;
+  $("#s-ai-result").textContent = "Ré-analyse en cours…";
+  try {
+    const r = await api("/api/reanalyze", {});
+    $("#s-ai-result").textContent = `✓ ${r.analyzed} réponse(s) analysée(s), ${r.changed} classification(s) corrigée(s).`;
+    toast(`${r.analyzed} réponse(s) ré-analysée(s).`);
+  } finally { $("#s-reanalyze-all").disabled = false; }
+};
+function formData() {
+  const out = {}, form = $("#settings-form");
+  for (const el of form.elements) {
+    if (!el.name) continue;
+    const [section, key] = el.name.split(".");
+    out[section] = out[section] || {};
+    out[section][key] = el.type === "checkbox" ? el.checked : el.tagName === "TEXTAREA" ? el.value.split("\n") : el.value;
+  }
+  return out;
+}
+$("#settings-form").onsubmit = async e => {
+  e.preventDefault();
+  const r = await api("/api/settings", formData());
+  $("#s-saved").textContent = r.configured ? "Enregistré." : "Enregistré (informations obligatoires manquantes).";
+  loaders.settings();
+};
+$("#s-test").onclick = async () => {
+  $("#s-test-result").textContent = "Test en cours…";
+  const r = await api("/api/settings/test", formData());
+  $("#s-test-result").textContent = r.ok ? "✓ Connexion réussie (envoi et lecture)." : "✗ " + r.error;
+};
+$("#s-backup").onclick = async () => {
+  const data = await api("/api/backup");
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json;charset=utf-8" });
+  const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: `ghost-in-town-backup-${new Date().toISOString().slice(0, 10)}.json` });
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+
+/* ---------- ma boîte mail ---------- */
+let MB = null, mbTimer = null;
+const mbNl = new Set();
+const PROBA = { forte: "s-bounced", moyenne: "s-replied", faible: "s-none" };
+const GSTATUS = { ...STATUS, queued: "En file d'attente" };
+loaders.mailbox = async () => { MB = await api("/api/mailbox"); renderMailbox(); if (MB.job.running) pollMailbox(); };
+function pollMailbox() {
+  if (mbTimer) return;
+  mbTimer = setInterval(async () => {
+    const j = await api("/api/mailbox/job"); renderMbJob(j);
+    if (!j.running) { clearInterval(mbTimer); mbTimer = null; loaders.mailbox(); }
+  }, 1500);
+}
+function renderMbJob(j) {
+  const txt = j.running ? "⏳ " + (j.message || "En cours…") : (j.error ? "✗ " + j.error : (j.message ? "✓ " + j.message : ""));
+  $("#mb-job").textContent = j.kind !== "contacts" ? txt : "";
+  $("#mb-job3").textContent = j.kind === "contacts" ? txt : "";
+  $("#mb-scan").disabled = j.running;
+}
+const mbState = c => c.ghost_status ? `<button class="link" ${c.thread_slug ? `data-thread="${esc(c.thread_slug)}"` : ""}>${`<span class="badge s-${esc(c.ghost_status === "queued" ? "none" : c.ghost_status)}">${esc(GSTATUS[c.ghost_status] || c.ghost_status)}</span>`}</button>`
+  : (c.already_contacted ? `<span class="badge s-none">contactée le ${fmtDate(c.already_contacted)}</span>` : "");
+const SHIELD = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V6z"/></svg>`;
+const shield = (reason, label = "Sensible") => `<span class="shield" title="${esc(reason)}">${SHIELD}${label}</span>`;
+function mbVisible() {
+  const q = $("#mb-search").value.trim().toLowerCase(), f = $("#mb-filter").value, sec = $("#mb-sector").value, age = $("#mb-age").value;
+  const now = Date.now();
+  return MB.companies.filter(c => {
+    if (q && !(c.name + " " + c.domain + " " + c.sector).toLowerCase().includes(q)) return false;
+    if (sec && c.sector !== sec) return false;
+    if (age && c.last) {
+      const days = (now - new Date(c.last + "T12:00").getTime()) / 86400000;
+      if (age === "dormant2" && days < 730) return false;
+      if (age === "dormant1" && days < 365) return false;
+      if (age === "recent6" && days > 183) return false;
+    }
+    return f === "all" || (f === "todo" && c.can_add && !c.already_contacted && !c.ghost_status) || f === c.proba && !c.keep
+      || (f === "sensitive" && c.sensitive) || (f === "keep" && c.keep) || (f === "added" && (c.added_slug || c.ghost_status || c.already_contacted));
+  });
+}
+function renderMailbox() {
+  $("#mb-setup").classList.toggle("hidden", MB.configured);
+  $("#nav-cnt-mailbox").textContent = MB.companies.length || "";
+  renderMbJob(MB.job);
+  $("#mb-last").textContent = MB.last_scan ? `Dernière analyse : ${fmtDate(MB.last_scan.at)}, ${MB.last_scan.messages} emails lus, ${MB.companies.length} entreprises.`
+    + (MB.prefs_file ? " Préférences personnelles chargées." : "") : "Aucune analyse pour l'instant.";
+  renderMbRows(); renderMbSummary(); renderMbFollowup(); renderMbNewsletters(); renderMbAccounts();
+}
+function renderMbFollowup() {
+  const items = MB.followup || [];
+  const counts = { action: 0, waiting: 0, done: 0 };
+  items.forEach(x => counts[x.group] = (counts[x.group] || 0) + 1);
+  $("#mb-fu-count").textContent = items.length ? `· ${counts.action} à traiter · ${counts.waiting} en attente · ${counts.done} terminée(s)` : "";
+  if (!items.length) {
+    $("#mb-followup").innerHTML = `<p class="empty">Aucune entreprise validée depuis votre boîte mail pour l'instant.</p>`;
+    return;
+  }
+  const labels = { action: "À vous de jouer", waiting: "En attente de réponse", done: "Terminées" };
+  let html = "";
+  for (const grp of ["action", "waiting", "done"]) {
+    const list = items.filter(x => x.group === grp);
+    if (!list.length) continue;
+    html += `<h3>${labels[grp]} (${list.length})</h3><ul class="list">` +
+      list.map(x => {
+        const rep = x.reply ? `<div class="hint"><strong>${esc(x.reply.label)}</strong> (${fmtDate(x.reply.at)}) : ${esc(x.reply.excerpt)}</div>` : "";
+        let act = `<button class="btn small" data-thread="${esc(x.slug)}">Ouvrir le fil</button>`;
+        if (x.action_kind === "bounce") act = `<button class="btn small primary" data-bfind="${esc(x.slug)}">Trouver le vrai mail</button> ` + act;
+        else if (x.action_kind === "cnil") act = `<button class="btn small" data-complaint="${esc(x.slug)}">Plainte CNIL</button> ` + act;
+        else if (x.action_kind === "confirm_link" && safeUrl(x.form_url)) act = `<a class="btn small primary" href="${esc(safeUrl(x.form_url))}" target="_blank" rel="noopener noreferrer">Confirmer ↗</a> ` + act;
+        else if (x.action_kind === "form" && safeUrl(x.form_url)) act = `<a class="btn small" href="${esc(safeUrl(x.form_url))}" target="_blank" rel="noopener noreferrer">Formulaire ↗</a> ` + act;
+        return `<li style="flex-wrap:wrap"><span class="grow" style="min-width:240px"><strong>${esc(x.name)}</strong> ${badge(x.status === "queued" ? null : x.status)}<div class="hint">${esc(x.action)}</div>${rep}</span><span class="row" style="gap:6px">${act}</span></li>`;
+      }).join("") + `</ul>`;
+  }
+  $("#mb-followup").innerHTML = html;
+}
+function renderMbRows() {
+  const list = mbVisible(), sel = MB.companies.filter(c => c.selected).length;
+  const sectorsSeen = [...new Set(MB.companies.map(c => c.sector))], cur = $("#mb-sector").value;
+  $("#mb-sector").innerHTML = `<option value="">Toutes les catégories</option>` + sectorsSeen.map(x => `<option ${x === cur ? "selected" : ""}>${esc(x)}</option>`).join("");
+  $("#mb-count").textContent = `${list.length} affichée(s) sur ${MB.companies.length} · ${sel} cochée(s) · ${MB.companies.filter(c => c.sensitive).length} sensible(s)`;
+  let html = "", group = null;
+  for (const c of list) {
+    if (c.sector !== group) {
+      group = c.sector;
+      const members = list.filter(x => x.sector === group);
+      html += `<tr class="mb-group"><td colspan="7">${esc(group)} <span class="hint">· ${members.length}</span>
+        ${c.sensitive ? " " + shield(c.sensitive, "Catégorie sensible") : `<button class="link small" data-mbgroup="${esc(group)}" style="margin-left:8px">cocher le groupe</button>`}</td></tr>`;
+    }
+    const clues = [c.account_hits && `${c.account_hits} compte`, c.purchase_hits && `${c.purchase_hits} achat`,
+      c.newsletter_hits && `${c.newsletter_hits} newsletter`, c.google_login && "connexion Google"].filter(Boolean).join(" · ");
+    const expU = safeUrl(c.export_url), delU = safeUrl(c.delete_url);
+    const platLinks = (expU || delU)
+      ? `<div class="hint">${expU ? `<a href="${esc(expU)}" target="_blank" rel="noopener noreferrer">Exporter ↗</a>` : ""}${expU && delU ? " · " : ""}${delU ? `<a href="${esc(delU)}" target="_blank" rel="noopener noreferrer">Fermer compte ↗</a>` : ""}</div>`
+      : "";
+    html += `<tr class="${c.keep ? "off" : ""} ${c.sensitive ? "sensitive" : ""}" data-d="${esc(c.domain)}">
+      <td><input type="checkbox" class="mb-sel" ${c.selected ? "checked" : ""} ${c.can_add ? "" : "disabled"}></td>
+      <td><input type="checkbox" class="mb-keep" ${c.keep ? "checked" : ""} ${c.added_slug ? "disabled" : ""}></td>
+      <td><strong>${esc(c.name)}</strong>${c.sensitive ? " " + shield(c.sensitive) : ""}<div class="hint">${esc(c.domain)}</div>${platLinks}
+        <div class="hint ellipsis" style="max-width:280px" title="${esc(c.subjects.join("\n"))}">${esc(c.subjects[0] || "")}</div></td>
+      <td>${c.count}<div class="hint">${fmtDate(c.last)}</div></td>
+      <td><span class="badge ${PROBA[c.proba] || "s-none"}">${esc(c.proba)}</span><div class="hint">${esc(clues)}</div></td>
+      <td><input class="mb-contact" value="${esc(c.contact)}" style="min-width:220px" ${c.added_slug ? "disabled" : ""}>
+        <div class="hint">${esc(c.contact_edited ? "modifiée par vous" : c.contact_source)}${c.contact_ok ? "" : " · ⚠ adresse invalide"}</div></td>
+      <td>${mbState(c)}</td></tr>`;
+  }
+  $("#mb-rows").innerHTML = html || `<tr><td colspan="7" class="empty">${MB.last_scan ? "Aucune entreprise ne correspond." : "Lancez d'abord une analyse."}</td></tr>`;
+}
+function renderMbSummary() {
+  const sel = MB.companies.filter(c => c.selected), bad = sel.filter(c => !c.contact_ok), guessed = sel.filter(c => !c.contact_edited && c.contact_source === "devinée");
+  $("#mb-summary").innerHTML = `<strong>${sel.length - bad.length}</strong> entreprise(s) prête(s). `
+    + `À ${MB.daily_limit} demandes/jour, l'envoi prendra environ ${Math.max(1, Math.ceil((sel.length - bad.length) / MB.daily_limit))} jour(s).`
+    + (guessed.length ? `<br><span class="hint">⚠ ${guessed.length} adresse(s) devinée(s).</span> <button class="btn small" id="mb-find" ${MB.job.running ? "disabled" : ""}>Chercher les vraies adresses</button>` : "")
+    + (bad.length ? `<br><span class="hint">⚠ Ignorées, adresse invalide : ${bad.map(c => esc(c.name)).join(", ")}.</span>` : "");
+  $("#mb-letter").textContent = `Objet : ${MB.letter.subject}\n\n${MB.letter.body}`;
+}
+async function mbUpdate(domains, fields) {
+  await api("/api/mailbox/update", { domains, fields });
+  MB = await api("/api/mailbox"); renderMailbox();
+}
+$("#mb-rows").addEventListener("change", e => {
+  const d = e.target.closest("tr")?.dataset.d; if (!d) return;
+  if (e.target.classList.contains("mb-sel")) {
+    const c = MB.companies.find(x => x.domain === d);
+    if (e.target.checked && c.sensitive && !confirm(`${c.name} est un compte sensible.\n\n${c.sensitive}\n\nLui envoyer quand même la demande d'effacement ?`)) { e.target.checked = false; return; }
+    mbUpdate([d], { selected: e.target.checked });
+  }
+  if (e.target.classList.contains("mb-keep")) mbUpdate([d], e.target.checked ? { keep: true, selected: false } : { keep: false });
+  if (e.target.classList.contains("mb-contact")) mbUpdate([d], { contact: e.target.value });
+});
+$("#mb-search").oninput = renderMbRows;
+$("#mb-filter").onchange = renderMbRows;
+$("#mb-sector").onchange = renderMbRows;
+$("#mb-age").onchange = renderMbRows;
+$("#mb-rows").addEventListener("click", e => {
+  const g = e.target.dataset.mbgroup;
+  if (g) mbUpdate(mbVisible().filter(c => c.sector === g && c.can_add && !c.sensitive).map(c => c.domain), { selected: true });
+});
+$("#mb-all-on").onclick = () => {
+  const skipped = mbVisible().filter(c => c.can_add && c.sensitive && !c.selected).length;
+  mbUpdate(mbVisible().filter(c => c.can_add && !c.sensitive).map(c => c.domain), { selected: true });
+  if (skipped) toast(`${skipped} compte(s) sensible(s) laissé(s) de côté.`);
+};
+$("#mb-all-off").onclick = () => mbUpdate(mbVisible().map(c => c.domain), { selected: false });
+document.addEventListener("click", async e => {
+  if (e.target.id !== "mb-find") return;
+  e.target.disabled = true;
+  await api("/api/mailbox/find-contacts", {}); pollMailbox();
+});
+$("#mb-scan").onclick = async () => { await api("/api/mailbox/scan", { limit: Number($("#mb-limit").value) }); pollMailbox(); };
+$("#mb-add").onclick = async () => {
+  const domains = MB.companies.filter(c => c.selected && c.contact_ok).map(c => c.domain);
+  if (!domains.length) return toast("Aucune entreprise cochée.");
+  const r = await api("/api/mailbox/add", { domains, confirm: $("#mb-confirm").value });
+  $("#mb-confirm").value = "";
+  toast(`${r.added.length} entreprise(s) ajoutée(s).`);
+  loaders.mailbox();
+};
+const METHOD = { "one-click": "Automatique (un clic)", mailto: "Automatique (email)", lien: "Lien à ouvrir" };
+function renderMbNewsletters() {
+  const list = MB.companies.filter(c => c.unsub && !c.keep).sort((a, b) => b.newsletter_hits - a.newsletter_hits);
+  $("#mb-nl-rows").innerHTML = list.map(c => {
+    const u = c.unsub, r = c.unsubscribed;
+    const link = safeUrl(u.https) ? `<a class="btn small" href="${esc(safeUrl(u.https))}" target="_blank" rel="noopener noreferrer">Ouvrir ↗</a>` : "";
+    return `<tr data-d="${esc(c.domain)}"><td>${u.method !== "lien" ? `<input type="checkbox" class="mb-nl" ${mbNl.has(c.domain) ? "checked" : ""}>` : ""}</td>
+      <td><strong>${esc(c.name)}</strong><div class="hint">${esc(c.domain)}</div></td><td>${c.newsletter_hits}<div class="hint">${fmtDate(c.last)}</div></td>
+      <td>${METHOD[u.method]} ${u.method === "lien" ? link : ""}</td>
+      <td>${r ? (r.ok ? `<span class="badge s-done">Désinscrit le ${fmtDate(r.at)}</span>` : `<span class="badge s-replied">${esc(r.detail)}</span> ${link}`) : ""}</td></tr>`;
+  }).join("") || `<tr><td colspan="5" class="empty">Aucune newsletter détectée.</td></tr>`;
+}
+$("#mb-nl-rows").addEventListener("change", e => {
+  if (!e.target.classList.contains("mb-nl")) return;
+  const d = e.target.closest("tr").dataset.d; e.target.checked ? mbNl.add(d) : mbNl.delete(d);
+});
+$("#mb-nl-all").onclick = () => { MB.companies.filter(c => c.unsub && !c.keep && c.unsub.method !== "lien" && !(c.unsubscribed && c.unsubscribed.ok)).forEach(c => mbNl.add(c.domain)); renderMbNewsletters(); };
+$("#mb-nl-none").onclick = () => { mbNl.clear(); renderMbNewsletters(); };
+$("#mb-nl-go").onclick = async () => {
+  if (!mbNl.size) return toast("Aucun expéditeur coché.");
+  await api("/api/mailbox/unsubscribe", { domains: [...mbNl], confirm: $("#mb-nl-confirm").value });
+  $("#mb-nl-confirm").value = ""; mbNl.clear(); pollMailbox();
+};
+function renderMbAccounts() {
+  const ga = MB.google_access;
+  $("#mb-google").innerHTML = `Applications liées à votre compte Google : vérifiez les accès sur
+    <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">myaccount.google.com/permissions</a>`
+    + (ga.length ? ` (alertes : ${ga.map(g => esc(g.name)).join(", ")}).` : ".");
+  const all = MB.companies.filter(c => !c.keep && c.proba !== "faible");
+  const sectorsSeen = [...new Set(all.map(c => c.sector))];
+  const curSec = $("#mb-acc-sector").value;
+  $("#mb-acc-sector").innerHTML = `<option value="">Toutes les catégories</option>`
+    + sectorsSeen.map(x => `<option ${x === curSec ? "selected" : ""}>${esc(x)}</option>`).join("");
+  const activeSec = sectorsSeen.includes(curSec) ? curSec : "";
+  const list = activeSec ? all.filter(c => c.sector === activeSec) : all;
+  const doneTotal = all.filter(c => c.account_done).length;
+  $("#mb-acc-count").textContent = all.length ? `· ${list.length} affiché(s) sur ${all.length} · ${doneTotal} fait(s)` : "";
+  let html = "", group = null;
+  for (const c of list) {
+    if (c.sector !== group) {
+      group = c.sector;
+      const members = list.filter(x => x.sector === group);
+      const doneInGrp = members.filter(x => x.account_done).length;
+      html += `<tr class="mb-group"><td colspan="6">${esc(group)} <span class="hint">· ${members.length}${doneInGrp ? ` · ${doneInGrp} fait(s)` : ""}</span>
+        ${c.sensitive ? " " + shield(c.sensitive, "Catégorie sensible") : ""}</td></tr>`;
+    }
+    const clues = [c.account_hits && `${c.account_hits} compte`, c.purchase_hits && `${c.purchase_hits} achat`, c.google_login && "Google"].filter(Boolean).join(" · ");
+    const search = "https://www.google.com/search?q=" + encodeURIComponent("supprimer compte " + c.name);
+    const delLink = safeUrl(c.deletion_link || c.delete_url);
+    const expLink = safeUrl(c.export_url);
+    html += `<tr class="${c.sensitive ? "sensitive" : ""}" data-d="${esc(c.domain)}"><td><input type="checkbox" class="mb-done" ${c.account_done ? "checked" : ""}></td>
+      <td><strong>${esc(c.name)}</strong>${c.sensitive ? " " + shield(c.sensitive) : ""}<div class="hint">${esc(c.domain)}</div></td>
+      <td><span class="badge ${PROBA[c.proba] || "s-none"}">${esc(c.proba)}</span></td><td class="hint">${esc(clues)}</td>
+      <td><a href="${esc(delLink || search)}" target="_blank" rel="noopener noreferrer">${delLink ? "Page de suppression" : "Chercher comment"}</a>${expLink ? `<div class="hint"><a href="${esc(expLink)}" target="_blank" rel="noopener noreferrer">Exporter ↗</a></div>` : ""}</td>
+      <td>${mbState(c)}</td></tr>`;
+  }
+  $("#mb-acc-rows").innerHTML = html || `<tr><td colspan="6" class="empty">—</td></tr>`;
+}
+$("#mb-acc-sector").onchange = renderMbAccounts;
+$("#mb-acc-rows").addEventListener("change", e => {
+  if (e.target.classList.contains("mb-done")) mbUpdate([e.target.closest("tr").dataset.d], { account_done: e.target.checked });
+});
+async function mbDownload(kind) {
+  const r = await api("/api/mailbox/export");
+  const blob = new Blob([kind === "csv" ? r.csv : r.md], { type: kind === "csv" ? "text/csv" : "text/markdown" });
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob);
+  a.download = "comptes-a-supprimer." + kind; a.click(); URL.revokeObjectURL(a.href);
+}
+$("#mb-dl-csv").onclick = () => mbDownload("csv");
+$("#mb-dl-md").onclick = () => mbDownload("md");
+
+/* ---------- démarrage ---------- */
+let start = "dashboard";
+try { start = localStorage.getItem("ghost.view") || start; } catch (e) {}
+show(start);
+api("/api/state").then(updateSidebarCounts).catch(() => {});
+api("/api/run").then(r => { if (r.running) { renderRun(r); pollRun(); } }).catch(() => {});
+</script>
+</body>
+</html>
